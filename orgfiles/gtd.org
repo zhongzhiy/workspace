@@ -1,64 +1,147 @@
 #+TITLE: GTD 任务管理
 #+TODO: TODO(t) NEXT(n) DOING(i) | DONE(d) CANCELED(c)
-#+TAGS: CONDING(c) READING(r) errands(e) ROUTINE(h)
-#+COLUMNS: %25ITEM %TODO %3PRIORITY %TAGS %Effort(预估){:} %CLOCKSUM(耗时)
+#+TAGS: CODING(c) READING(r) ERRANDS(e) ROUTINE(h) ALGORITHM(a) ONLINE(o) CAMPUS(u)
 
-* 🎯 当前项目 (Projectsj
-** Java Spring Boot 学习
-*** DONE 阅读 IoC (控制反转) 相关的开发与教程                   :READING:CONDING:
-    CLOSED: [2026-09-15 Tue 12:43]
-*** DONE 阅读 Java 数据库模块教程并手敲代码演练                 :READING:CONDING:
-    SCHEDULED: <2026-09-16 Wed 14:00> CLOSED: [2026-09-16 Wed 14:35]
 
-** 算法与刷题
-*** DONE 刷完atcoder DP 题单
-    CLOSED: [2026-08-02 Sun 10:01]
-    - Note taken on [2026-08-01 Sat 08:19] \\
-      还剩最后8个
-**** TODO [[file:./insert_dp.md][插入DP 题目]] :CONDING:
-*** TODO [[file:./pcTodo/pre_suf.md][前后缀预处理技巧处理]] :CONDING:
-*** TODO [[file:./pcTodo/aifuson.md][艾弗森括号的应用]] :CONDING:
-*** TODO [[file:./pcTodo/vand.md][范德蒙德恒等式相关讲解]] :CONDING:
-*** TODO [[file:./pcTodo/k_th.md][第k小相关例题]] :CONDING:
-*** TODO 学习树上启发式合并 :CONDING:
-**** DONE 整理3个例题, [[file:./dus_on_tree.md][dus on tree]]
-     CLOSED: [2026-08-17 Mon 20:03]
-*** TODO 写3维背包和四维背包问题                                        :CONDING:
-*** TODO 补题 abc (从 refile 移入) :CONDING:
 
-* 📅 日常与习惯 (Habits & ROUTINEs)
-** TODO 每天刷题3+ :ROUTINE:CONDING:
-   SCHEDULED: <2026-09-14 Mon 20:00 .+1d>
-*** TODO 补题 24年 杭州
-    :LOGBOOK:
-    CLOCK: [2026-09-21 Mon 13:39]--[2026-09-21 Mon 17:56] => 4:17
-    :END:
-** TODO 复习 Anki :ROUTINE:READING:
-   SCHEDULED: <2026-09-14 Mon 20:00 .+1d>
-   :LOGBOOK:
-   - Note taken on [2026-07-28 Tue 08:37] \\
-     review 30 mins to 1h
-** TODO 早睡觉 (23:00前) :ROUTINE:
-   SCHEDULED: <2026-09-14 Mon 23:00 .+1d>
-** TODO 每周复盘与反思 :ROUTINE:
-   SCHEDULED: <2026-09-20 Sun 22:00 .+1w>
-
-** TODO 学 *计算机网络* 网课 :ROUTINE:
+* 🎯 进行中项目 (Projects)
+** TODO 操作系统期中考试
+** TODO 计算机网络网课研读与笔记
 *** DONE 计网第二章2.1
-    SCHEDULED: <2026-09-17 Thu> CLOSED: [2026-09-18 Fri 22:40]
-*** 计网第二章2.2
-    SCHEDULED: <2026-09-18 Fri 20:00>
+    CLOSED: [2026-09-18 Fri 22:40] SCHEDULED: <2026-09-17 Thu>
+
+*** DONE 计网第二章2.2
+    SCHEDULED: <2026-09-18 Fri 20:00> CLOSED: [2026-09-23 Wed 15:44]
     :LOGBOOK:
     CLOCK: [2026-09-22 Tue 10:08]--[2026-09-22 Tue 10:50] => 0:42
     CLOCK: [2026-09-19 Sat 22:08]--[2026-09-19 Sat 22:16] => 0:08
     :END:
+
 *** DONE 计网第二章2.3-2.5
-CLOSED: [2026-09-22 Tue 16:58]
+    CLOSED: [2026-09-22 Tue 16:58]
     :LOGBOOK:
     CLOCK: [2026-09-22 Tue 16:30]--[2026-09-22 Tue 16:57] => 0:27
     CLOCK: [2026-09-22 Tue 10:51]--[2026-09-22 Tue 12:05] => 1:14
     :END:
-*** DOING 复习计网第一章和第二章2.1
-***** [[file:./cpNet/chapter2.md][计网第二章note]]
-** TODO 练琴                                                           :ROUTINE:
-* 🛒 杂项与单步任务 (Single Actions)
+
+*** NEXT 复习计网第一章和第二章2.1
+**** [[file:./cpNet/chapter2.md][计网第二章note]]
+*** DONE 计网第二章2.6 P2P应用
+    CLOSED: [2026-09-23 Wed 16:54]
+    :LOGBOOK:
+    CLOCK: [2026-09-23 Wed 15:45]--[2026-09-23 Wed 16:54] => 1:09
+    :END:
+
+*** DONE 计网第二章2.7 CON
+    CLOSED: [2026-09-24 Thu 10:44]
+    :LOGBOOK:
+    CLOCK: [2026-09-24 Thu 10:36]--[2026-09-24 Thu 10:44] => 0:08
+    CLOCK: [2026-09-23 Wed 16:55]--[2026-09-23 Wed 17:27] => 0:32
+    :END:
+
+*** TODO 计网第二章2.8 TCP 套接字编程
+    :LOGBOOK:
+    CLOCK: [2026-09-24 Thu 18:17]--[2026-09-24 Thu 18:41] => 0:24
+    CLOCK: [2026-09-24 Thu 17:02]--[2026-09-24 Thu 17:15] => 0:13
+    CLOCK: [2026-09-24 Thu 10:45]--[2026-09-24 Thu 11:13] => 0:28
+    :END:
+
+*** DONE 计网第三章 3.1-3.3
+CLOSED: [2026-10-02 Fri 19:25]
+
+:LOGBOOK:
+CLOCK: [2026-09-30 Wed 16:23]--[2026-09-30 Wed 17:13] => 0:50
+CLOCK: [2026-09-28 Mon 16:38]--[2026-09-28 Mon 17:08] => 0:30
+:END:
+*** NEXT 计网第三章 3.4 可靠数据传输方式
+:LOGBOOK:
+CLOCK: [2026-10-13 Tue 20:55]--[2026-10-13 Tue 21:51] => 0:56
+CLOCK: [2026-10-02 Fri 19:26]--[2026-10-02 Fri 20:43] => 1:17
+:END:
+
+** TODO 初级go工程师训练营
+*** TODO 第二周 gin gorm 入门
+**** TODO 第二周作业, 编写edit, prefile 代码
+:LOGBOOK:
+CLOCK: [2026-11-20 Fri 19:09]--[2026-11-20 Fri 20:53] => 1:44
+CLOCK: [2026-11-20 Fri 15:32]--[2026-11-20 Fri 17:13] => 1:41
+:END:
+*** TODO 第三周 gorm, jwt 入门
+EADLINE: <2026-11-18 Wed 20:00>
+:LOGBOOK:
+CLOCK: [2026-11-22 Sun 10:10]--[2026-11-22 Sun 12:00] => 
+CLOCK: [2026-11-21 Sat 18:07]--[2026-11-21 Sat 22:21] => 4:14
+CLOCK: [2026-11-21 Sat 16:53]--[2026-11-21 Sat 17:18] => 0:25
+CLOCK: [2026-11-20 Fri 20:54]--[2026-11-20 Fri 22:11] => 1:17
+CLOCK: [2026-11-19 Thu 19:00]--[2026-11-20 Fri 00:00] => 5:00
+CLOCK: [2026-11-19 Thu 16:40]--[2026-11-19 Thu 17:35] => 0:55
+CLOCK: [2026-11-19 Thu 14:14]--[2026-11-19 Thu 15:35] => 1:21
+CLOCK: [2026-11-18 Wed 22:45]--[2026-11-19 Thu 00:35] => 1:50
+CLOCK: [2026-11-18 Wed 19:20]--[2026-11-18 Wed 22:20] => 3:00
+:END:
+* ⚡ 单步行动 (Next Actions)
+** DONE 基于模型的软件开发
+CLOSED: [2026-11-18 Wed 00:16]
+* 🔄 持续领域与习惯 (Habits & Routines)
+** TODO 每日八股
+*** TODO Mysql 基础篇
+** TODO [#A] 每日复习 Anki                                     :ROUTINE:READING:
+   SCHEDULED: <2026-11-19 Thu 20:00 .+1d> DEADLINE: <2026-10-16 Mon 22:00>
+   :PROPERTIES:
+   :LAST_REPEAT: [2026-11-18 Wed 00:16]
+:Effort: 30min
+   :END:
+   :LOGBOOK:
+- State "DONE"       from "TODO"       [2026-11-18 Wed 00:16]
+   CLOCK: [2026-09-27 Sun 18:53]--[2026-09-27 Sun 20:12] => 1:19
+   CLOCK: [2026-09-25 Fri 14:17]--[2026-09-25 Fri 14:52] => 0:35
+   - State "DONE"       from "TODO"       [2026-09-25 Fri 13:56]
+   :END:
+   :LOGBOOK:
+   - Note taken on [2026-07-28 Tue 08:37] \\
+     review 30 mins to 1h
+   :END:
+
+*** DONE 复习算法 [10-16]
+SCHEDULED: <2026-10-16 Fri 17:10> DEADLINE: <2026-10-16 Fri 17:35> CLOSED: [2026-10-16 Fri 19:52]
+:LOGBOOK:
+CLOCK: [2026-10-16 Fri 17:26]--[2026-10-16 Fri 17:42] => 0:16
+:END:
+** TODO 每日练琴 30min                                                 :ROUTINE:
+   SCHEDULED: <2026-10-20 Tue 22:00 .+1d>
+:PROPERTIES:
+:LAST_REPEAT: [2026-10-19 Mon 22:25]
+:END:
+   :LOGBOOK:
+- State "DONE"       from "TODO"       [2026-10-19 Mon 22:25]
+   CLOCK: [2026-09-27 Sun 13:58]--[2026-09-27 Sun 14:23] => 0:25
+   :END:
+
+*** DONE 制作五线谱闪卡
+CLOSED: [2026-10-14 Wed 16:28]
+:LOGBOOK:
+CLOCK: [2026-10-14 Wed 15:19]--[2026-10-14 Wed 16:28] => 1:09
+:END:
+** NEXT 早睡觉 (23:00前)                                              :ROUTINE:
+:LOGBOOK:
+RECORDED: [2026-10-03 Sat 01:16]
+:END:
+
+*** TODO 每日八股
+
+** TODO [#A] 每周复盘与反思                                            :ROUTINE:
+   SCHEDULED: <2026-10-26 Mon 21:00 .+1w>
+   :PROPERTIES:
+   :LAST_REPEAT: [2026-10-19 Mon 22:25]
+   :END:
+   :LOGBOOK:
+- State "DONE"       from "NEXT"       [2026-10-19 Mon 22:25]
+   - State "DONE"       from "TODO"       [2026-09-27 Sun 20:50]
+   :END:
+   - 复盘执行流程:
+     1. [ ] 清空 inbox.org (分流到项目、单步行动或将来也许)
+     2. [ ] 检查本周工时分布 (按 <leader>oT 或运行 :OrgTimeline)
+     3. [ ] 将已全部搞定的项目整树归档 (在项目标题按 <leader>oA)
+     4. [ ] 将已完成的单步琐事逐条归档 (<leader>oA)
+     5. [ ] 确定下周核心推进的 2~3 个活跃项目
+

@@ -1,7 +1,14 @@
-* 弄一下zed中写typst
- 记录时间: [2026-09-16 Wed 14:41]
+#+TITLE: 收集箱 (Inbox)
 
-* 恢复GitHub学生认证
-* 整理obsidian文档
-* 写给校内交易平台
-* 写给校内评价平台
+# 💡 大脑缓存区：所有临时冒出来的想法、待办、链接第一时间按 <Leader>oc 记录在这里。
+# 每周回顾（或每天清空）时，将其按 <Leader>or (Refile) 移入 gtd.org 或 someday.org。
+* TODO 基于模型的软件开发, 考试, 项目
+  SCHEDULED: <2026-11-14 Sat>
+  :LOGBOOK:
+  - 记录时间: [2026-11-14 Sat 01:42]
+  :END:
+* TODO 操作系统复习期中考试
+  SCHEDULED: <2026-11-14 Sat>
+  :LOGBOOK:
+  - 记录时间: [2026-11-14 Sat 01:42]
+  :END:

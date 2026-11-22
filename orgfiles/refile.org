@@ -1,2 +1,14 @@
 # refile 目前已清空，所有任务已分类转移至 gtd.org
 # 你可以将平时大脑中冒出的想法临时记录在这里或 inbox.org，在每周回顾时再分类。
+
+
+*** TODO 恢复 GitHub 学生认证                                         :ONLINE:
+*** TODO 去嘉立创打印二次元图片                                       :ONLINE:
+*** TODO 配置 Zed 编辑器中编写 Typst                                  :ONLINE:
+    :LOGBOOK:
+    - 记录时间: [2026-09-16 Wed 14:41]
+    :END:
+*** TODO 整理 Obsidian 知识库文档                                     :ONLINE:
+** 🏫 校园与生活 (@campus)
+*** TODO 向图书馆借一本哈农钢琴指法练习                                :CAMPUS:
+

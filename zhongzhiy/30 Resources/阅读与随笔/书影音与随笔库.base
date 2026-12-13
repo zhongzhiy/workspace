@@ -1,0 +1,68 @@
+filters:
+  and:
+    - file.inFolder("30 Resources/阅读与随笔")
+    - 'file.ext == "md"'
+    - 'file.basename != "阅读与随笔 MOC"'
+
+formulas:
+  updated: 'file.mtime.format("YYYY-MM-DD")'
+  category: 'file.folder.replace("30 Resources/阅读与随笔/", "")'
+
+properties:
+  file.name:
+    displayName: "标题"
+  formula.category:
+    displayName: "分类"
+  file.tags:
+    displayName: "标签"
+  note.date:
+    displayName: "记录日期"
+  formula.updated:
+    displayName: "更新日期"
+
+views:
+  - type: table
+    name: "全部书影音与随笔"
+    groupBy:
+      property: formula.category
+      direction: ASC
+    sort:
+      - property: file.mtime
+        direction: DESC
+    order:
+      - file.name
+      - file.tags
+      - date
+      - formula.updated
+
+  - type: kanban
+    name: "按目录看板"
+    groupBy:
+      property: file.folder
+      direction: ASC
+    groupOrder:
+      - "30 Resources/阅读与随笔/书影音评"
+      - "30 Resources/阅读与随笔/随笔"
+      - "30 Resources/阅读与随笔/摘录"
+      - "30 Resources/阅读与随笔/Kindle"
+    sort:
+      - property: file.mtime
+        direction: DESC
+    order:
+      - file.name
+      - file.tags
+      - formula.updated
+
+  - type: table
+    name: "书影音评"
+    filters:
+      and:
+        - file.inFolder("30 Resources/阅读与随笔/书影音评")
+    sort:
+      - property: file.mtime
+        direction: DESC
+    order:
+      - file.name
+      - file.tags
+      - date
+      - formula.updated

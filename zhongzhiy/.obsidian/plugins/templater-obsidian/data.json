@@ -1,6 +1,6 @@
 {
   "command_timeout": 5,
-  "templates_folder": "daily",
+  "templates_folder": "40 Archive/template",
   "templates_pairs": [
     [
       "",
@@ -31,8 +31,6 @@
   "enabled_templates_hotkeys": [
     ""
   ],
-  "startup_templates": [
-    "chance/日记模板.md"
-  ],
+  "startup_templates": [],
   "intellisense_render": 1
 }

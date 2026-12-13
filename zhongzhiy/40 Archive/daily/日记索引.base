@@ -1,0 +1,49 @@
+filters:
+  and:
+    - file.inFolder("40 Archive/daily")
+    - '/^\d{4}-\d{2}-\d{2}$/.matches(file.basename)'
+
+formulas:
+  day_of_week: 'date(file.basename).format("dddd")'
+  year_month: 'date(file.basename).format("YYYY-MM")'
+  word_estimate: '(file.size / 3).round(0)'
+
+properties:
+  file.name:
+    displayName: "日期"
+  formula.day_of_week:
+    displayName: "星期"
+  formula.year_month:
+    displayName: "月份"
+  formula.word_estimate:
+    displayName: "约字数"
+  file.mtime:
+    displayName: "最后修改"
+
+views:
+  - type: table
+    name: "最近 30 篇日记"
+    limit: 30
+    sort:
+      - property: file.basename
+        direction: DESC
+    order:
+      - file.name
+      - formula.day_of_week
+      - formula.word_estimate
+      - file.mtime
+
+  - type: table
+    name: "按月归档"
+    groupBy:
+      property: formula.year_month
+      direction: DESC
+    sort:
+      - property: file.basename
+        direction: DESC
+    order:
+      - file.name
+      - formula.day_of_week
+      - formula.word_estimate
+    summaries:
+      formula.word_estimate: Sum

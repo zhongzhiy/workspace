@@ -1,0 +1,44 @@
+#+FILE: wechat-api
+
+* 微信登录
+** 退出登录
+1. session 很简单, 删除 Cookie 和 sessioin 本身
+2. jwt 是无状态的, 比较麻烦, 只能考虑 Redis 这种缓存在分布式中
+*** 使用 Redis 记录不可用的 token
+因为这样记录的 token 少
+
+使用 =ssid= 机制
+#+begin_src  mermaid :file diagrams/logout-with-ssid.png
+  sequenceDiagram
+  participant A as 用户
+  participant B as Webook
+  participant C as Redis
+  A ->>B: login
+  B-->>A: OK, token=xxx
+  A->>B: access resource, token=xxx
+  B ->>C: is ssid in Redis?
+  C-->>B: no in
+  B -->>A: OK
+  A ->> B: logout
+  B->>C: ssid invalid
+  C-->>B: OK
+  B-->>A: OK
+  A->>B: access resource, token=xxx
+  B ->>C: is ssid in Redis?
+  C-->>B: in the Redis
+  B-->>A: please login again
+#+end_src
+
+#+RESULTS:
+[[file:diagrams/logout-with-ssid.png]]
+
+在登录的时候生成长短 token, 同时在两个 token 里都带上 ssid(这里用uuid生成)
+
+*** 登录校验的时候验证 ssid
+**** 面试降级策略
+- 在 Redis 没有崩溃的时候就会严格执行 ssid 的校验, 判定用户没有主动退出
+- 如果 Redis 崩溃了, 就不会严格执行 ssid 的校验
+原因是: 相比退出登录的少数情况, 大多数已经登录的用户不会因为 Redis 不可用而收到影响
+
+*** =RefreshToken=
+

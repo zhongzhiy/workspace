@@ -1,0 +1,29 @@
+#+TITLE: Journal 2026-12
+#+CATEGORY: journal
+* Thursday, 2026-12-10
+:PROPERTIES:
+:CREATED:  20261210
+:END:
+** 搞了一天 org.nvim
+* Friday, 2026-12-11
+:PROPERTIES:
+:CREATED:  20261211
+:END:
+** 19:28 使用日记插件
+休息几分钟
+* Saturday, 2026-12-12
+:PROPERTIES:
+:CREATED:  20261212
+:END:
+** 01:06 越探索 org.nvim 越感觉强大, 
+太优雅了, 全部纯文本, 不过这个代码量太大了,
+以后有机会我真的会好好体验emacs的
+** 23:49 看到 x 上有个假的 =deepseek= 网站, 感觉很有意思, 我要让 ai 手搓一个
+* Sunday, 2026-12-13
+:PROPERTIES:
+:CREATED:  20261213
+:END:
+** 21:26 让 gemini 帮我设置了笔记本和手机的 org 文件和 obsidian 文件同步, 采用 dropbox 同步
+** 21:27 今天下午玩了 GTA6 , 如果四处乱逛很容易疲倦, 如果没有什么焦虑的事情, 玩起来很沉浸
+
+

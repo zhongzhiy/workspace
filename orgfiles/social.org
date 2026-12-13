@@ -1,0 +1,13 @@
+#+TITLE: My journal
+#+NICK: zhiecho
+#+DESCRIPTION: I am 20% vim + 40% nvim + 40% zed(vim mode) lover
+
+* Posts
+
+** 2026-12-13T02:22:28+0800
+
+This is my first post on Org Social.
+
+/home/zzy/Documents/workspace/orgfiles
+/usr/bin/bash: line 1: data: command not found
+/home/zzy/Documents/workspace/orgfiles/social.org

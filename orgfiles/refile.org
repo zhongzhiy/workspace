@@ -1,14 +1,30 @@
+#+FILETAGS: REFILE
+#+SEQ_TODO: TODO(t) NEXT(n) | DONE(d!)
+#+SEQ_TODO: WAITING(w@/!) HOLD(h@/!) | CANCELLED(c@)
 # refile 目前已清空，所有任务已分类转移至 gtd.org
 # 你可以将平时大脑中冒出的想法临时记录在这里或 inbox.org，在每周回顾时再分类。
-
-
-*** TODO 恢复 GitHub 学生认证                                         :ONLINE:
-*** TODO 去嘉立创打印二次元图片                                       :ONLINE:
-*** TODO 配置 Zed 编辑器中编写 Typst                                  :ONLINE:
-    :LOGBOOK:
-    - 记录时间: [2026-09-16 Wed 14:41]
-    :END:
-*** TODO 整理 Obsidian 知识库文档                                     :ONLINE:
-** 🏫 校园与生活 (@campus)
-*** TODO 向图书馆借一本哈农钢琴指法练习                                :CAMPUS:
-
+* TODO 下载 wps 比赛平台反代 token
+:LOGBOOK:
+CLOCK: [2026-12-11 Fri 22:07]--[2026-12-11 Fri 22:07] =>  0:00
+:END:
+[2026-12-11 Fri 00:00]
+[[file:~/Documents/workspace/orgfiles/gtd.org::*L17: Part 2][L17: Part 2]]
+* TODO 把鞋子刷了
+[2026-12-12 Sat 12:13]
+[[file:~/Documents/workspace/orgfiles/gtd.org::*L18 Watch : Integate Config module][L18 Watch : Integate Config module]]
+* NEXT 用 go 写两道 LeetCode
+SCHEDULED: <2026-12-12 Sat>
+[2026-12-12 Sat 00:00]
+[[file:~/Documents/workspace/orgfiles/gtd.org::*L18 Watch : Integate Config module][L18 Watch : Integate Config module]]
+* NEXT 下载 omarchy 主题
+:LOGBOOK:
+CLOCK: [2026-12-12 Sat 12:59]--[2026-12-12 Sat 13:12] =>  0:13
+:END:
+[2026-12-12 Sat 12:59]
+[[file:~/Documents/workspace/orgfiles/gtd.org::*L17: Part 2][L17: Part 2]]
+* TODO 改用 org 的lsp
+[2026-12-12 Sat 22:02]
+[[file:~/Documents/workspace/orgfiles/gtd.org::*3.5 面向连接的传输：TCP][3.5 面向连接的传输：TCP]]
+* TODO 这个[[https://github.com/DanielDe/org-web]] 可以考虑为和手机同步 org 的方案之一
+[2026-12-13 Sun 01:09]
+[[file:~/Documents/workspace/orgfiles/gtd.org::*L17: Part 2][L17: Part 2]]

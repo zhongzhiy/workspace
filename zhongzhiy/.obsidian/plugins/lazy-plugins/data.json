@@ -9,26 +9,14 @@
     "showDescriptions": true,
     "enableDependencies": false,
     "plugins": {
-      "advanced-canvas": {
-        "startupType": "disabled"
-      },
       "obsidian-auto-link-title": {
         "startupType": "short"
       },
       "calendar": {
         "startupType": "instant"
       },
-      "obsidian-copy-block-link": {
-        "startupType": "disabled"
-      },
       "dataview": {
         "startupType": "short"
-      },
-      "new-tab-default-page": {
-        "startupType": "disabled"
-      },
-      "epub-importer": {
-        "startupType": "disabled"
       },
       "obsidian-excalidraw-plugin": {
         "startupType": "short"
@@ -36,101 +24,23 @@
       "folder-notes": {
         "startupType": "long"
       },
-      "obsidian-git": {
-        "startupType": "disabled"
-      },
       "highlightr-plugin": {
         "startupType": "instant"
-      },
-      "image-converter": {
-        "startupType": "disabled"
       },
       "obsidian-latex-suite": {
         "startupType": "instant"
       },
-      "media-extended": {
-        "startupType": "disabled"
-      },
-      "obsidian-mindmap-nextgen": {
-        "startupType": "disabled"
-      },
       "obsidian-minimal-settings": {
         "startupType": "instant"
-      },
-      "note-refactor-obsidian": {
-        "startupType": "disabled"
-      },
-      "pdf-plus": {
-        "startupType": "disabled"
-      },
-      "recent-files-obsidian": {
-        "startupType": "disabled"
-      },
-      "obsidian-spaced-repetition-recall": {
-        "startupType": "disabled"
-      },
-      "obsidian-style-settings": {
-        "startupType": "disabled"
-      },
-      "obsidian-tasks-plugin": {
-        "startupType": "disabled"
       },
       "templater-obsidian": {
         "startupType": "instant"
       },
-      "time-ruler": {
-        "startupType": "disabled"
-      },
-      "remotely-save": {
-        "startupType": "disabled"
-      },
-      "note-canvas": {
-        "startupType": "disabled"
-      },
-      "quickadd": {
-        "startupType": "disabled"
-      },
       "obsidian-plugin-toc": {
         "startupType": "short"
       },
-      "obsidian-advanced-slides": {
-        "startupType": "disabled"
-      },
-      "slides-extended": {
-        "startupType": "disabled"
-      },
-      "obsidian-custom-frames": {
-        "startupType": "disabled"
-      },
-      "obsidian-to-anki-plugin": {
-        "startupType": "disabled"
-      },
-      "obsidian-vimrc-support": {
-        "startupType": "disabled"
-      },
-      "obsidian-day-planner": {
-        "startupType": "disabled"
-      },
-      "typst-for-obsidian": {
-        "startupType": "disabled"
-      },
-      "terminal": {
-        "startupType": "instant"
-      },
-      "share-note": {
-        "startupType": "disabled"
-      },
       "code-styler": {
         "startupType": "instant"
-      },
-      "obsidian42-brat": {
-        "startupType": "disabled"
-      },
-      "inline-math": {
-        "startupType": "disabled"
-      },
-      "typst-mate": {
-        "startupType": "disabled"
       },
       "extract-highlights-plugin": {
         "startupType": "instant"
@@ -138,8 +48,11 @@
       "obsidian-kindle-plugin": {
         "startupType": "instant"
       },
-      "kindle-highlights-import": {
-        "startupType": "disabled"
+      "org-reader": {
+        "startupType": "instant"
+      },
+      "orgmode-cm6": {
+        "startupType": "instant"
       }
     },
     "loadOrder": []
@@ -152,26 +65,14 @@
     "showDescriptions": true,
     "enableDependencies": false,
     "plugins": {
-      "advanced-canvas": {
-        "startupType": "disabled"
-      },
       "obsidian-auto-link-title": {
         "startupType": "short"
       },
       "calendar": {
         "startupType": "instant"
       },
-      "obsidian-copy-block-link": {
-        "startupType": "disabled"
-      },
       "dataview": {
         "startupType": "short"
-      },
-      "new-tab-default-page": {
-        "startupType": "disabled"
-      },
-      "epub-importer": {
-        "startupType": "disabled"
       },
       "obsidian-excalidraw-plugin": {
         "startupType": "short"
@@ -179,101 +80,23 @@
       "folder-notes": {
         "startupType": "long"
       },
-      "obsidian-git": {
-        "startupType": "disabled"
-      },
       "highlightr-plugin": {
         "startupType": "instant"
-      },
-      "image-converter": {
-        "startupType": "disabled"
       },
       "obsidian-latex-suite": {
         "startupType": "instant"
       },
-      "media-extended": {
-        "startupType": "disabled"
-      },
-      "obsidian-mindmap-nextgen": {
-        "startupType": "disabled"
-      },
       "obsidian-minimal-settings": {
         "startupType": "instant"
       },
-      "note-refactor-obsidian": {
-        "startupType": "disabled"
-      },
-      "pdf-plus": {
-        "startupType": "disabled"
-      },
-      "recent-files-obsidian": {
-        "startupType": "disabled"
-      },
-      "obsidian-spaced-repetition-recall": {
-        "startupType": "disabled"
-      },
-      "obsidian-style-settings": {
-        "startupType": "disabled"
-      },
-      "obsidian-tasks-plugin": {
-        "startupType": "disabled"
-      },
       "templater-obsidian": {
-        "startupType": "disabled"
-      },
-      "time-ruler": {
-        "startupType": "disabled"
-      },
-      "remotely-save": {
-        "startupType": "disabled"
-      },
-      "note-canvas": {
-        "startupType": "disabled"
-      },
-      "quickadd": {
         "startupType": "disabled"
       },
       "obsidian-plugin-toc": {
         "startupType": "short"
       },
-      "obsidian-advanced-slides": {
-        "startupType": "disabled"
-      },
-      "slides-extended": {
-        "startupType": "disabled"
-      },
-      "obsidian-custom-frames": {
-        "startupType": "disabled"
-      },
-      "obsidian-to-anki-plugin": {
-        "startupType": "disabled"
-      },
-      "obsidian-vimrc-support": {
-        "startupType": "disabled"
-      },
-      "obsidian-day-planner": {
-        "startupType": "disabled"
-      },
-      "typst-for-obsidian": {
-        "startupType": "disabled"
-      },
-      "terminal": {
-        "startupType": "instant"
-      },
-      "share-note": {
-        "startupType": "disabled"
-      },
       "code-styler": {
         "startupType": "instant"
-      },
-      "obsidian42-brat": {
-        "startupType": "disabled"
-      },
-      "inline-math": {
-        "startupType": "disabled"
-      },
-      "typst-mate": {
-        "startupType": "disabled"
       },
       "extract-highlights-plugin": {
         "startupType": "instant"
@@ -281,8 +104,11 @@
       "obsidian-kindle-plugin": {
         "startupType": "instant"
       },
-      "kindle-highlights-import": {
-        "startupType": "disabled"
+      "org-reader": {
+        "startupType": "instant"
+      },
+      "orgmode-cm6": {
+        "startupType": "instant"
       }
     },
     "loadOrder": []

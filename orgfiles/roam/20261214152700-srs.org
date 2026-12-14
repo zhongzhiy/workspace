@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       7d95af54-9cd6-4d52-aae9-f18bf7a4592e
+:ROAM_ALIASES: 间隔重复
+:END:
+#+title: srs
+#+filetags: :moc:
+

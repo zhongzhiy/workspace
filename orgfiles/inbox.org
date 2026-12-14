@@ -3,4 +3,3 @@
 # 💡 大脑缓存区：所有临时冒出来的想法、待办、链接第一时间按 <Leader>oc 记录在这里。
 # 每周回顾（或每天清空）时，将其按 <Leader>or (Refile) 移入 gtd.org 或 someday.org。
 
-* try

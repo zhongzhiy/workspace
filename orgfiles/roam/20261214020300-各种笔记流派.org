@@ -1,0 +1,8 @@
+:PROPERTIES:
+:ID:       a1e6c7d4-8b3b-409b-b42b-6e72fc4e6f32
+:ROAM_REFS: https://share.gemini.google/IGQCwDo0dgrl
+:END:
+#+title: 各种笔记流派
+#+filetags: :draft:
+
+- tags :: [[id:840f4e8e-952a-4d68-87ec-896d4d2eb652][note]]

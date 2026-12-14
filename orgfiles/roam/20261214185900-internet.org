@@ -1,0 +1,6 @@
+:PROPERTIES:
+:ID:       b06d73df-6ab2-4066-a5e8-bfb4fcf8e828
+:END:
+#+title: internet
+#+filetags: :moc:
+

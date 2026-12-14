@@ -1,0 +1,13 @@
+:PROPERTIES:
+:ID:       1294fb01-8497-4360-b1ec-44ed1bbd45aa
+:END:
+#+title: 笔记就是思考过程本身
+#+filetags: :draft:
+#+BEGIN_QUOTE
+Notes aren’t a record of my thinking process. They are my thinking
+process. – Richard Feynman
+#+END_QUOTE
+
+- tags :: [[id:840f4e8e-952a-4d68-87ec-896d4d2eb652][note]], [[id:b03216d4-3b1d-4d48-84be-35c3bc8027de][thinking]], 
+只有在写下笔记的时候, 我才知道自己的思考多么混乱,
+也就是在写笔记本身的过程中反应了我的思考过程

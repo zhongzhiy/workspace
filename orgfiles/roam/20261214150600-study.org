@@ -1,0 +1,5 @@
+:PROPERTIES:
+:ID:       dd98a813-9cf6-48ee-97f8-51f7f8955698
+:END:
+#+title: study
+

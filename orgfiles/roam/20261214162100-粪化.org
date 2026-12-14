@@ -1,0 +1,10 @@
+:PROPERTIES:
+:ID:       693a3996-4fc7-48ae-8165-e5124bbcf43b
+:ROAM_ALIASES: enshification
+:ROAM_REFS: https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html
+:END:
+#+title: 粪化
+#+filetags: :ref:draft:
+
+- tags: [[id:b06d73df-6ab2-4066-a5e8-bfb4fcf8e828][internet]]
+2012年12月，科技企业家、前白宫数字战略办公室顾问阿尼尔·达什发表了《我们失去的网络》。文中他指出，用户曾能完整导出数据，在竞争服务间迁移，并在自己的域名下拥有身份，而非依附于他人公司的用户名。这引发了巨大反响，并促使他在哈佛大学伯克曼中心进行演讲。博主兼科幻作家科里·多克托罗后来为新互联网起了一个流传开来的名字：粪化。该词被美国方言学会评为2023年度词汇，它围绕双边平台随时间推移质量下降的趋势，因为焦点从平台内容转向了平台服务的商业利益。

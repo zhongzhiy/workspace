@@ -1,0 +1,15 @@
+:PROPERTIES:
+:ID:       011a4019-6d33-4023-8921-1a170dfd4e1d
+:ROAM_ALIASES: cardnote
+:END:
+#+title: 卡片笔记提要
+#+filetags: :draft:
+
+- tags :: [[id:840f4e8e-952a-4d68-87ec-896d4d2eb652][note]]
+
+| 标记          | 内容                                                                | 操作 |
+|---------------+---------------------------------------------------------------------+------|
+| 文件 原生 tag | 标签只用来标状态或形态: draft 草稿,evergreen 常青,moc 索引,ref 文献 | omt  |
+| 连接 tags     | note, think, learn                                                  | omi  |
+| 建立别名      |                                                                     | oma  |
+

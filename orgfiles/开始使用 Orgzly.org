@@ -38,11 +38,14 @@ CLOSED: [2025-03-13 Thu 08:37]
 
 顺序无关紧要，数量会自动更新。
 
-** 可以为笔记设置一个计划时间
-SCHEDULED: <2015-02-20 Fri 15:15>
+** DONE 可以为笔记设置一个计划时间
+CLOSED: [2026-12-15 Tue 19:03] SCHEDULED: <2015-02-20 Fri 15:15>
 
 *** 可以为时间设定一个重复器
-SCHEDULED: <2015-02-16 Mon .+2d>
+SCHEDULED: <2026-12-17 Thu .+2d>
+:PROPERTIES:
+:LAST_REPEAT: [2026-12-15 Tue 19:03]
+:END:
 
 ** 还可以设定一个截止时间
 DEADLINE: <2015-02-20 Fri>

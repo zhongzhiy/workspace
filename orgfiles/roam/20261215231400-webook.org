@@ -2,5 +2,7 @@
 :ID:       d1625420-a492-42bb-8f9b-5f152f2ea3a6
 :END:
 #+title: webook
+#+filetags: :draft: :moc:
++tags: [[id:d0c360cb-3aff-4fd6-9b07-8143e3e035b6][project]]
 
-#+tags: [[id:d0c360cb-3aff-4fd6-9b07-8143e3e035b6][project]]
+

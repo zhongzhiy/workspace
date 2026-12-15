@@ -2,5 +2,6 @@
 :ID:       d0c360cb-3aff-4fd6-9b07-8143e3e035b6
 :END:
 #+title: project
+#+filetags: :moc:
 
 

@@ -1,7 +1,8 @@
 #+TITLE: GTD
 #+SEQ_TODO: TODO(t) NEXT(n) | DONE(d!)
 #+SEQ_TODO: WAITING(w@/!) HOLD(h@/!) | CANCELLED(c@)
-#+TAGS: 
+#+TAGS: { @focus(f) @quick(q) @errand(e) @phone(p) }
+#+TAGS: read(r) buy(b) idea(i) review(v)
 #+COLUMNS: %30ITEM(任务) %TODO(状态) %3PRIORITY(优先级) %Effort(预估){:} %CLOCKSUM(已用)
 
 * project

@@ -30,4 +30,3 @@ CLOSED: [2026-12-10 Thu 22:30]
 
 ** DONE [[https://example.com/post2][已读文章标题]]
 CLOSED: [2026-12-15 Tue 21:00]
-核心收获：xxx。

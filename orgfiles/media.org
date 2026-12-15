@@ -1,0 +1,33 @@
+#+TITLE: 书影音与阅读记录
+#+SEQ_TODO: WISH(w) DOING(i) | DONE(d!) DROPPED(x@)
+#+TAGS: favorite(f) tech(t)
+#+COLUMNS: %38ITEM %8TODO %7RATING %14CREATOR %TAGS
+
+* 电影                                                               :movie:
+** DONE 星际穿越                                                  :favorite:
+CLOSED: [2026-12-10 Thu 22:30]
+:PROPERTIES:
+:CREATOR:  Christopher Nolan
+:RATING:   5/5
+:END:
+配乐和画面极佳，重看依然震撼。
+
+** WISH 沙丘 2
+
+* 小说与书籍                                                         :novel:
+** DOING 某本小说
+:PROPERTIES:
+:CREATOR:  作者名
+:PROGRESS: 40%
+:END:
+目前节奏不错，第三章伏笔挺有意思。
+
+* 文章                                                             :article:
+** WISH [[https://example.com/post][某篇技术文章标题]]                :tech:
+:PROPERTIES:
+:ADDED:    [2026-12-16 Wed]
+:END:
+
+** DONE [[https://example.com/post2][已读文章标题]]
+CLOSED: [2026-12-15 Tue 21:00]
+核心收获：xxx。

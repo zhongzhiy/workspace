@@ -1,7 +1,7 @@
 #+TITLE: GTD
 #+SEQ_TODO: TODO(t) NEXT(n) | DONE(d!)
 #+SEQ_TODO: WAITING(w@/!) HOLD(h@/!) | CANCELLED(c@)
-#+TAGS: CODING(c) READING(r) ERRANDS(e) ROUTINE(h) ALGORITHM(a) ONLINE(o) CAMPUS(u)
+#+TAGS: 
 #+COLUMNS: %30ITEM(任务) %TODO(状态) %3PRIORITY(优先级) %Effort(预估){:} %CLOCKSUM(已用)
 
 * project
@@ -141,11 +141,20 @@ CLOCK: [2026-12-14 Mon 23:40]--[2026-12-15 Tue 00:39] =>  0:59
 :END:
 
 ** NEXT 每周复盘记账到 hledger [/]
-SCHEDULED: <2026-12-13 Sun +1w>
+SCHEDULED: <2026-12-13 Sun +1w/2d>
+:PROPERTIES:
+:REPEAT_TO_STATE: NEXT
+:END:
 
 - [ ] 中国银行
 - [ ] 微信
 - [ ] 支付宝
 - [ ] 拼多多
 - [ ] 饭卡流水
+
+** NEXT 每周 review GTD
+SCHEDULED: <2026-12-20 Sun +1w/2d>
+:PROPERTIES:
+:REPEAT_TO_STATE: NEXT
+:END:
 

@@ -148,6 +148,9 @@ SCHEDULED: <2026-12-13 Sun .+1w>
 :PROPERTIES:
 :REPEAT_TO_STATE: NEXT
 :END:
+:LOGBOOK:
+CLOCK: [2026-12-16 Wed 00:33]
+:END:
 
 - [ ] 中国银行
 - [ ] 微信

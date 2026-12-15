@@ -9,6 +9,7 @@
 :PROPERTIES:
 :CATEGORY: GO
 :END:
+
 *** DONE L17 Watch : Wechat API [100%] :ATTACH:
 :PROPERTIES:
 :ID:       703d4811-9adf-4477-a81a-116e182a3254
@@ -65,6 +66,7 @@ SCHEDULED: <2026-12-15 Tue>
 
 *** TODO L21 Watch : Post Function
 SCHEDULED: <2026-12-16 Wed>
+
 ** TODO 学习计算机网络, 备战考试 [%]
 DEADLINE: <2026-12-28 Mon -3d>
 
@@ -109,6 +111,7 @@ CLOCK: [2026-12-12 Sat 19:53]--[2026-12-12 Sat 19:54] =>  0:01
 *** TODO 9.3 命名数据网络（下）
 ** TODO 练习钢琴, 备战考试
 DEADLINE: <2026-12-29 Tue 12:20 -3d>
+
 *** DONE 扎红头绳
 SCHEDULED: <2026-12-14 Mon 19:00-21:00>
 :LOGBOOK:
@@ -117,6 +120,10 @@ CLOCK: [2026-12-14 Mon 19:21]--[2026-12-14 Mon 21:01] => 1:40
 
 *** NEXT 弦子舞
 SCHEDULED: <2026-12-15 Tue>
+:LOGBOOK:
+CLOCK: [2026-12-15 Tue 20:38]
+:END:
+
 * habit
 ** NEXT Anki 复习
 SCHEDULED: <2026-12-16 Wed .+1d>
@@ -138,5 +145,4 @@ SCHEDULED: <2026-12-13 Sun +1w>
 - [ ] 支付宝
 - [ ] 拼多多
 - [ ] 饭卡流水
-  
 

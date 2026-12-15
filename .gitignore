@@ -32,3 +32,4 @@ output.txt
 **/.stversions/
 
 **/diagrams/
+pc/**/*pdf

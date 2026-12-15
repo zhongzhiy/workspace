@@ -5,7 +5,7 @@
 #+COLUMNS: %30ITEM(任务) %TODO(状态) %3PRIORITY(优先级) %Effort(预估){:} %CLOCKSUM(已用)
 
 * project
-** TODO [#A] 学习 go 初级工程师训练营 [50%]
+** TODO [#A] 学习 go 初级工程师训练营 [60%]
 :PROPERTIES:
 :CATEGORY: GO
 :END:
@@ -42,23 +42,26 @@ CLOCK: [2026-12-12 Sat 13:33]--[2026-12-12 Sat 14:35] =>  1:02
 - [X] Part 1
 - [X] Part 2
 
-*** NEXT L19 Watch : Integrate log module(1) [50%]
+*** DONE L19 Watch : Integrate log module(1) [100%]
 SCHEDULED: <2026-12-15 Tue>
 :PROPERTIES:
 :Effort:   3:00
 :END:
+- State "DONE"       from "NEXT"       [2026-12-15 Tue 22:52]
 :LOGBOOK:
+CLOCK: [2026-12-15 Tue 22:38]--[2026-12-15 Tue 22:51] =>  0:13
+CLOCK: [2026-12-15 Tue 21:15]--[2026-12-15 Tue 22:20] =>  1:05
 CLOCK: [2026-12-15 Tue 16:17]--[2026-12-15 Tue 17:24] =>  1:07
 CLOCK: [2026-12-15 Tue 16:04]--[2026-12-15 Tue 16:11] =>  0:07
 CLOCK: [2026-12-15 Tue 14:03]--[2026-12-15 Tue 14:52] =>  0:49
 CLOCK: [2026-12-14 Mon 23:37]--[2026-12-14 Mon 23:40] =>  0:03
 :END:
 - [X] Part 1
-- [ ] Part 2
+- [X] Part 2
 
 **** NEXT L19: Part 1
 **** TODO L19: Part 2
-*** TODO L20 Watch : Integrateate log module(2)
+*** NEXT L20 Watch : Integrateate log module(2)
 SCHEDULED: <2026-12-15 Tue>
 :PROPERTIES:
 :Effort:   3:00
@@ -109,20 +112,14 @@ CLOCK: [2026-12-12 Sat 19:53]--[2026-12-12 Sat 19:54] =>  0:01
 *** TODO 9.1 软件定义网络
 *** TODO 9.2 命名数据网络（上）
 *** TODO 9.3 命名数据网络（下）
-** TODO 练习钢琴, 备战考试
-DEADLINE: <2026-12-29 Tue 12:20 -3d>
-
-*** DONE 扎红头绳
-SCHEDULED: <2026-12-14 Mon 19:00-21:00>
+** NEXT 练习钢琴, 备战考试 [50%]
+SCHEDULED: <2026-12-16 Wed 19:00-21:00 +1d> DEADLINE: <2026-12-29 Tue 12:20 -3d>
 :LOGBOOK:
 CLOCK: [2026-12-14 Mon 19:21]--[2026-12-14 Mon 21:01] => 1:40
-:END:
-
-*** DONE 弦子舞
-CLOSED: [2026-12-15 Tue 21:05] SCHEDULED: <2026-12-15 Tue>
-:LOGBOOK:
 CLOCK: [2026-12-15 Tue 20:38]--[2026-12-15 Tue 21:14] =>  0:36
-END:
+:END:
+- [X] 扎红头绳
+- [ ] 弦子舞
 
 * habit
 ** NEXT Anki 复习

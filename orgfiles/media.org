@@ -12,15 +12,15 @@ CLOSED: [2026-12-10 Thu 22:30]
 :END:
 配乐和画面极佳，重看依然震撼。
 
-** WISH 沙丘 2
 
 * 小说与书籍                                                         :novel:
-** DOING 某本小说
+** DOING 卡拉马佐夫兄弟
 :PROPERTIES:
-:CREATOR:  作者名
-:PROGRESS: 40%
+:CREATOR:  陀思妥耶夫斯基
+:PROGRESS: 10%
 :END:
-目前节奏不错，第三章伏笔挺有意思。
+
+** DOING 变形记
 
 * 文章                                                             :article:
 ** WISH [[https://example.com/post][某篇技术文章标题]]                :tech:

@@ -33,3 +33,11 @@ output.txt
 
 **/diagrams/
 pc/**/*pdf
+
+# Editor swap / backup / lock files
+*.swp
+*.swo
+*.swn
+*~
+.#*
+\#*#

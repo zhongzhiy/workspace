@@ -11,7 +11,7 @@
 :CATEGORY: GO
 :END:
 
-*** DONE L17 Watch : Wechat API [100%] :ATTACH:
+*** DONE L17 Watch : Wechat API [100%]                       :ATTACH:ARCHIVE:
 :PROPERTIES:
 :ID:       703d4811-9adf-4477-a81a-116e182a3254
 :END:
@@ -32,7 +32,7 @@ CLOCK: [2026-12-11 Fri 19:47]--[2026-12-11 Fri 22:07] =>  2:20
 
 笔记: [[attachment:17-wechat-api.org]]
 
-*** DONE L18 Watch : Integate Config module [100%]
+*** DONE L18 Watch : Integate Config module [100%]                  :ARCHIVE:
 SCHEDULED: <2026-12-12 Sat>
 - State "DONE"       from "NEXT"       [2026-12-14 Mon 23:16]
 :LOGBOOK:
@@ -42,8 +42,9 @@ CLOCK: [2026-12-12 Sat 13:33]--[2026-12-12 Sat 14:35] =>  1:02
 :END:
 - [X] Part 1
 - [X] Part 2
+note: [[id:fac5e5a7-f157-42b8-a7f5-6ec6730854b0][18-接入配置模块]]
 
-*** DONE L19 Watch : Integrate log module(1) [100%]
+*** DONE L19 Watch : Integrate log module(1) [100%]                 :ARCHIVE:
 SCHEDULED: <2026-12-15 Tue>
 :PROPERTIES:
 :Effort:   3:00
@@ -128,6 +129,7 @@ CLOCK: [2026-12-15 Tue 20:38]--[2026-12-15 Tue 21:14] =>  0:36
 - [X] 扎红头绳
 - [ ] 弦子舞
 
+** TODO 备考编译原理
 * habit
 ** NEXT Anki 复习
 SCHEDULED: <2026-12-16 Wed .+1d>

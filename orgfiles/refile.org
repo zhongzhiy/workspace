@@ -9,4 +9,6 @@ DEADLINE: <2026-12-16 Wed 13:30>
 * TODO 搞用 ai 写小说
 
 [2026-12-15 Tue 00:00]
-
+* TODO 学 lazyvim 的快捷键
+[2026-12-15 Tue 23:29]
+[[file:~/Documents/workspace/orgfiles/gtd.org::*学习 go 初级工程师训练营][学习 go 初级工程师训练营]]

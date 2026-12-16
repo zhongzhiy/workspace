@@ -117,12 +117,13 @@ CLOCK: [2026-12-12 Sat 19:53]--[2026-12-12 Sat 19:54] =>  0:01
 *** TODO 9.2 命名数据网络（上）
 *** TODO 9.3 命名数据网络（下）
 ** NEXT 练习钢琴, 备战考试 [50%]
-DEADLINE: <2026-12-29 Tue 12:20 -3d> SCHEDULED: <2026-12-16 Thu 19:00-21:00 +1d>
+DEADLINE: <2026-12-29 Tue 12:20 -3d> SCHEDULED: <2026-12-17 Thu 19:00-21:00 +1d>
 :PROPERTIES:
 :STYLE:    habit
 :REPEAT_TO_STATE: NEXT
-:LAST_REPEAT: [2026-12-15 Tue 22:56]
+:LAST_REPEAT: [2026-12-16 Wed 21:23]
 :END:
+- State "DONE"       from "NEXT"       [2026-12-16 Wed 21:23]
 - State "DONE"       from "NEXT"       [2026-12-15 Tue 22:56]
 :LOGBOOK:
 CLOCK: [2026-12-16 Wed 19:52]--[2026-12-16 Wed 21:18] => 1:26

@@ -1,5 +1,13 @@
 :PROPERTIES:
 :ID:       287830ef-a75d-4273-ae00-7c9f55176bf4
+:ROAM_REFS: https://news.ycombinator.com/item?id=50906074
 :END:
 #+title: the human proxy
+#+filetags: :ref:draft:
++tags: [[id:b03216d4-3b1d-4d48-84be-35c3bc8027de][thinking]], [[id:e60521b9-ce66-40f6-a927-074528ba27bb][ai]]
+
+#+begin_quote
+I'm a junior dev, and my productivity has gone crazy with new AI developments, but it's also just expected growth. How do I make sure I'm not just a human proxy for my agents and can actually learn and grow the correct skills I need to stay in this field or just become smarter in general. I find myself glazing past AI logs and not really retianing any new information
+#+end_quote
+
 

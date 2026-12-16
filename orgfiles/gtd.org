@@ -1,4 +1,5 @@
 #+TITLE: GTD
+#+AUTHOR: zhiyong zhong
 #+SEQ_TODO: TODO(t) NEXT(n) | DONE(d!)
 #+SEQ_TODO: WAITING(w@/!) HOLD(h@/!) | CANCELLED(c@)
 #+TAGS: { @focus(f) @quick(q) @errand(e) @phone(p) }

@@ -4,6 +4,7 @@
 #+TAGS: { @focus(f) @quick(q) @errand(e) @phone(p) }
 #+TAGS: read(r) buy(b) idea(i) review(v)
 #+COLUMNS: %30ITEM(任务) %TODO(状态) %3PRIORITY(优先级) %Effort(预估){:} %CLOCKSUM(已用)
+#+STARTUP:content
 
 * project
 ** TODO [#A] 学习 go 初级工程师训练营 [60%]

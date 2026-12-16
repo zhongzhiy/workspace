@@ -12,7 +12,7 @@
 :CATEGORY: GO
 :END:
 
-*** DONE L17 Watch : Wechat API [100%]                       :ATTACH:ARCHIVE:
+*** DONE L17 Watch : Wechat API [100%] :ATTACH:ARCHIVE:
 :PROPERTIES:
 :ID:       703d4811-9adf-4477-a81a-116e182a3254
 :END:
@@ -33,7 +33,7 @@ CLOCK: [2026-12-11 Fri 19:47]--[2026-12-11 Fri 22:07] =>  2:20
 
 笔记: [[attachment:17-wechat-api.org]]
 
-*** DONE L18 Watch : Integate Config module [100%]                  :ARCHIVE:
+*** DONE L18 Watch : Integate Config module [100%] :ARCHIVE:
 SCHEDULED: <2026-12-12 Sat>
 - State "DONE"       from "NEXT"       [2026-12-14 Mon 23:16]
 :LOGBOOK:
@@ -45,7 +45,7 @@ CLOCK: [2026-12-12 Sat 13:33]--[2026-12-12 Sat 14:35] =>  1:02
 - [X] Part 2
 note: [[id:fac5e5a7-f157-42b8-a7f5-6ec6730854b0][18-接入配置模块]]
 
-*** DONE L19 Watch : Integrate log module(1) [100%]                 :ARCHIVE:
+*** DONE L19 Watch : Integrate log module(1) [100%] :ARCHIVE:
 SCHEDULED: <2026-12-15 Tue>
 :PROPERTIES:
 :Effort:   3:00
@@ -117,7 +117,7 @@ CLOCK: [2026-12-12 Sat 19:53]--[2026-12-12 Sat 19:54] =>  0:01
 *** TODO 9.2 命名数据网络（上）
 *** TODO 9.3 命名数据网络（下）
 ** NEXT 练习钢琴, 备战考试 [50%]
-SCHEDULED: <2026-12-16 Thu 19:00-21:00 +1d> DEADLINE: <2026-12-29 Tue 12:20 -3d>
+DEADLINE: <2026-12-29 Tue 12:20 -3d> SCHEDULED: <2026-12-16 Thu 19:00-21:00 +1d>
 :PROPERTIES:
 :STYLE:    habit
 :REPEAT_TO_STATE: NEXT
@@ -125,6 +125,7 @@ SCHEDULED: <2026-12-16 Thu 19:00-21:00 +1d> DEADLINE: <2026-12-29 Tue 12:20 -3d>
 :END:
 - State "DONE"       from "NEXT"       [2026-12-15 Tue 22:56]
 :LOGBOOK:
+CLOCK: [2026-12-16 Wed 19:52]--[2026-12-16 Wed 21:18] => 1:26
 CLOCK: [2026-12-14 Mon 19:21]--[2026-12-14 Mon 21:01] => 1:40
 CLOCK: [2026-12-15 Tue 20:38]--[2026-12-15 Tue 21:14] =>  0:36
 :END:

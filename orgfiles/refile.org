@@ -1,6 +1,8 @@
 #+TITLE: refile
+#+SEQ_TODO: TODO(t) NEXT(n) | DONE(d!)
+#+SEQ_TODO: WAITING(w@/!) HOLD(h@/!) | CANCELLED(c@)
 #+FILETAGS: refile
-* TODO 借书 时间民族音乐
+* NEXT 借书 时间民族音乐
 DEADLINE: <2026-12-16 Wed 13:30>
 
 [2026-12-15 Tue 00:00]

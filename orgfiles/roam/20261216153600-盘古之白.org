@@ -1,5 +1,32 @@
 :PROPERTIES:
 :ID:       69137e1c-14ef-403d-b330-7d910d42babd
+:ROAM_REFS: https://eddy.lu/posts/pangu/#%e4%b8%ba%e4%bb%80%e4%b9%88%e6%88%91%e8%a6%81%e5%86%99%e8%bf%99%e7%af%87%e6%97%a0%e8%81%8a%e7%9a%84%e6%96%87%e7%ab%a0
 :END:
 #+title: 盘古之白
+#+filetags: :ref:
++tags: [[id:b03216d4-3b1d-4d48-84be-35c3bc8027de][thinking]], [[id:0fc03ea4-24ee-4d53-85fc-c0010129e318][write]]
 
+在中文排版中需要增加空格的情况:
+- 中文和英文之间需要增加空格
+  #+begin_quote
+    good: 在大国 iCloud 里, 数据存储有没有 privacy 呢?
+    bad:  在大国iCloud里, 数据存储有没有privacy 呢?
+  #+end_quote
+  
+- 中文和数字之间需要增加空格
+  #+begin_quote
+    good: 今天写了 100 行代码.
+    bad: 今天写了 100行代码.
+  #+end_quote
+
+- 数字和单位之间需要增加空格, 例外: 度数/百分比与数字之间不需要
+  #+begin_quote
+    good: 家宽才 100 Mbps, SSD 一共
+    bad:  家宽才 100 Mbps, SSD 一共  
+  #+end_quote
+
+- 全角标点和其他字符之间不需要加空格
+- 中文与行内代码/链接直接加空格
+  #+begin_quote
+  运行 =git pull= 拉取更新
+  #+end_quote

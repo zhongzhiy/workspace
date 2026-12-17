@@ -155,7 +155,7 @@ CLOCK: [2026-12-16 Wed 22:20]--[2026-12-16 Wed 22:46] =>  0:26
 CLOCK: [2026-12-14 Mon 23:40]--[2026-12-15 Tue 00:39] =>  0:59
 :END:
 
-** NEXT 每周复盘记账到 hledger [5/5]
+** NEXT 每周复盘记账到 hledger [0/5]
 SCHEDULED: <2026-12-23 Wed .+1w>
 :PROPERTIES:
 :REPEAT_TO_STATE: NEXT
@@ -166,11 +166,11 @@ SCHEDULED: <2026-12-23 Wed .+1w>
 CLOCK: [2026-12-16 Wed 00:33]--[2026-12-16 Wed 01:34] =>  1:01
 :END:
 
-- [X] 中国银行
-- [X] 微信
-- [X] 支付宝
-- [X] 拼多多
-- [X] 饭卡流水
+- [ ] 中国银行
+- [ ] 微信
+- [ ] 支付宝
+- [ ] 拼多多
+- [ ] 饭卡流水
 
 ** NEXT 每周 review GTD
 SCHEDULED: <2026-12-20 Sun .+1w>

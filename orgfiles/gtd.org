@@ -83,7 +83,7 @@ SCHEDULED: <2026-12-15 Tue>
 :Effort:   5:00
 :END:
 :LOGBOOK:
-CLOCK: [2026-12-17 Thu 21:28]
+CLOCK: [2026-12-17 Thu 21:28]--[2026-12-17 Thu 22:00] =>  0:32
 CLOCK: [2026-12-17 Thu 18:57]--[2026-12-17 Thu 19:31] =>  0:34
 CLOCK: [2026-12-17 Thu 13:35]--[2026-12-17 Thu 15:32] =>  1:57
 CLOCK: [2026-12-16 Wed 22:46]--[2026-12-17 Thu 01:54] =>  3:08
@@ -93,18 +93,22 @@ CLOCK: [2026-12-16 Wed 22:46]--[2026-12-17 Thu 01:54] =>  3:08
 *** TODO L21 Watch : Post Function
 SCHEDULED: <2026-12-16 Wed>
 
-** TODO 学习计算机网络, 备战考试 [%]
+** TODO 学习计算机网络, 备战考试 [3%]
 DEADLINE: <2026-12-28 Mon -3d>
-
-*** NEXT 3.5 面向连接的传输：TCP
-SCHEDULED: <2026-12-15 Tue>
 :LOGBOOK:
+:END:
+
+*** DONE 3.5 面向连接的传输：TCP                                    :ARCHIVE:
+SCHEDULED: <2026-12-15 Tue>
+- State "DONE"       from "NEXT"       [2026-12-18 Fri 01:04]
+:LOGBOOK:
+CLOCK: [2026-12-17 Thu 23:26]--[2026-12-18 Fri 01:03] =>  1:37
 CLOCK: [2026-12-16 Wed 14:56]--[2026-12-16 Wed 15:40] =>  0:44
 CLOCK: [2026-12-12 Sat 20:35]--[2026-12-12 Sat 22:54] =>  2:19
 CLOCK: [2026-12-12 Sat 19:53]--[2026-12-12 Sat 19:54] =>  0:01
 :END:
 
-*** TODO 3.6 拥塞控制原理
+*** NEXT 3.6 拥塞控制原理
 *** TODO 3.7 TCP拥塞
 *** TODO 4.1导论
 *** TODO 4.2 路由器组成

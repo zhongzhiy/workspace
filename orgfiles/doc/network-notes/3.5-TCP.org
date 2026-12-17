@@ -66,7 +66,25 @@
 #+end_src
 
 #+RESULTS:
-[[file:diagrams/mermaid-0b878df8.png]]
+[[file:diagrams/mermaid-2d5a3700.png]]
 
-** 两次建立的缺点
+** 解决两次建立的缺点: 半连接和接受老数据问题
+- 三次连接不可能出现半连接 
+- 初始序号可以解决滞留老数据问题
+
+* TCP: 关闭连接
+对称释放, 并不完美
+
+#+begin_src mermaid
+  sequenceDiagram
+  A->>B:关闭 
+  B-->>A:收到关闭
+  Note right of A: A 就完成了关闭
+  B->>A: 关闭 
+  A-->>B: 收到关闭 
+  Note left of B: B 也完成了关闭
+#+end_src
+
+** 白军问题
+最后一段总是可能失效
 

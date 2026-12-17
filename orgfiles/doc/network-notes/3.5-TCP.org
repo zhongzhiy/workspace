@@ -55,17 +55,18 @@
 
 * TCP 三次握手
 #+begin_src mermaid
+  --- 
+  title: tcp 三次握手 
+  ---
   sequenceDiagram
-  participant A as ssa
-  participant B as bbb
   
-  A->>|请求连接|B 
-  B-->>|ACK 捎带确认请求|A 
-  A->>|收到确认|B
+  A->>B :请求连接
+  B-->>A:ACK 捎带确认请求
+  A->>B:收到确认
 #+end_src
 
 #+RESULTS:
-[[file:diagrams/mermaid-dd77a377.png]]
+[[file:diagrams/mermaid-0b878df8.png]]
 
 ** 两次建立的缺点
 

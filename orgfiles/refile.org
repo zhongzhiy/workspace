@@ -11,7 +11,7 @@ DEADLINE: <2026-12-16 Wed 13:30>
 
 * NEXT 搞用 ai 写小说
 :LOGBOOK:
-CLOCK: [2026-12-17 Thu 17:24]
+CLOCK: [2026-12-17 Thu 17:24]--[2026-12-17 Thu 17:27] =>  0:03
 :END:
 
 [2026-12-15 Tue 00:00]
@@ -33,6 +33,7 @@ https://eddy.lu/posts/pangu/#%e4%b8%ba%e4%bb%80%e4%b9%88%e6%88%91%e8%a6%81%e5%86
 CLOCK: [2026-12-16 Wed 21:31]--[2026-12-16 Wed 22:16] =>  0:45
 :END:
 [2026-12-16 Wed 21:31]
+
 * DONE 迁移博客到 hugo
 - State "DONE"       from "NEXT"       [2026-12-17 Thu 17:23]
 :LOGBOOK:

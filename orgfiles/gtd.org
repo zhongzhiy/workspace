@@ -9,6 +9,19 @@
 
 * project
 ** TODO [#A] 学习 go 初级工程师训练营 [60%]
+#+BEGIN: clocktable :scope subtree :maxlevel 3
+#+CAPTION: Clock summary at [2026-12-17 Thu 21:27]
+| Headline                                     | Time    |       |      |      |
+|----------------------------------------------+---------+-------+------+------|
+| *Total time*                                 | *16:50* |       |      |      |
+|----------------------------------------------+---------+-------+------+------|
+| \_  学习 go 初级工程师训练营 [60%]           |         | 16:50 |      |      |
+| \_    L17 Watch : Wechat API [100%]          |         |       | 3:48 |      |
+| \_      L17: Part 2                          |         |       |      | 3:48 |
+| \_    L18 Watch : Integate Config module...  |         |       | 3:59 |      |
+| \_    L19 Watch : Integrate log module(1)... |         |       | 3:24 |      |
+| \_    L20 Watch : Integrateate log...        |         |       | 5:39 |      |
+#+END:
 :PROPERTIES:
 :CATEGORY: GO
 :END:
@@ -71,6 +84,7 @@ SCHEDULED: <2026-12-15 Tue>
 :Effort:   3:00
 :END:
 :LOGBOOK:
+CLOCK: [2026-12-17 Thu 18:57]--[2026-12-17 Thu 19:31] =>  0:34
 CLOCK: [2026-12-17 Thu 13:35]--[2026-12-17 Thu 15:32] =>  1:57
 CLOCK: [2026-12-16 Wed 22:46]--[2026-12-17 Thu 01:54] =>  3:08
 :END:
@@ -123,15 +137,18 @@ CLOCK: [2026-12-12 Sat 19:53]--[2026-12-12 Sat 19:54] =>  0:01
 *** TODO 9.2 命名数据网络（上）
 *** TODO 9.3 命名数据网络（下）
 ** NEXT 练习钢琴, 备战考试 [50%]
-DEADLINE: <2026-12-29 Tue 12:20 -3d> SCHEDULED: <2026-12-17 Thu 19:00-21:00 +1d>
+DEADLINE: <2026-12-29 Tue 12:20 -3d> SCHEDULED: <2026-12-18 Fri 19:00-21:00 +1d>
 :PROPERTIES:
 :STYLE:    habit
 :REPEAT_TO_STATE: NEXT
-:LAST_REPEAT: [2026-12-16 Wed 21:23]
+:LAST_REPEAT: [2026-12-17 Thu 21:25]
 :END:
+- State "DONE"       from "NEXT"       [2026-12-17 Thu 21:25]
 - State "DONE"       from "NEXT"       [2026-12-16 Wed 21:23]
 - State "DONE"       from "NEXT"       [2026-12-15 Tue 22:56]
 :LOGBOOK:
+CLOCK: [2026-12-17 Thu 19:40]--[2026-12-17 Thu 21:10] =>  1:30
+CLOCK: [2026-12-17 Thu 19:32]--[2026-12-17 Thu 21:25] =>  1:53
 CLOCK: [2026-12-16 Wed 19:52]--[2026-12-16 Wed 21:18] => 1:26
 CLOCK: [2026-12-14 Mon 19:21]--[2026-12-14 Mon 21:01] => 1:40
 CLOCK: [2026-12-15 Tue 20:38]--[2026-12-15 Tue 21:14] =>  0:36

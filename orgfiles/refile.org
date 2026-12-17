@@ -41,3 +41,11 @@ CLOCK: [2026-12-17 Thu 15:47]--[2026-12-17 Thu 17:23] =>  1:36
 :END:
 [2026-12-16 Wed 22:14]
 [[https://gohugo.io/][hugo]]
+
+* TODO Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded | Hacker News :CLIP:
+[2026-12-18 Fri 01:57]
+https://news.ycombinator.com/item?id=50823234
+
+#+begin_quote
+Code is cheap, ideas are scarce, long term persistence aka trust is the rarest resource in the universe. Probably 99.99999% of vibe coded projects will be dead within 6 months of launch. And no, most of their users won't vibe code fixes or enhancements for them.
+#+end_quote

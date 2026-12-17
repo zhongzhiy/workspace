@@ -10,9 +10,13 @@ DEADLINE: <2026-12-16 Wed 13:30>
 [2026-12-15 Tue 00:00]
 
 * NEXT 搞用 ai 写小说
+:LOGBOOK:
+CLOCK: [2026-12-17 Thu 17:24]
+:END:
 
 [2026-12-15 Tue 00:00]
-* NEXT 学 lazyvim 的快捷键
+* DONE 学 lazyvim 的快捷键
+- State "DONE"       from "NEXT"       [2026-12-17 Thu 17:23]
 [2026-12-15 Tue 23:29]
 * TODO 不入流的文体｜关于「盘古之白」和「直角引号」 | ed :CLIP:
 [2026-12-16 Wed 15:35]
@@ -29,9 +33,10 @@ https://eddy.lu/posts/pangu/#%e4%b8%ba%e4%bb%80%e4%b9%88%e6%88%91%e8%a6%81%e5%86
 CLOCK: [2026-12-16 Wed 21:31]--[2026-12-16 Wed 22:16] =>  0:45
 :END:
 [2026-12-16 Wed 21:31]
-* NEXT 迁移博客到 hugo
+* DONE 迁移博客到 hugo
+- State "DONE"       from "NEXT"       [2026-12-17 Thu 17:23]
 :LOGBOOK:
-CLOCK: [2026-12-17 Thu 15:47]
+CLOCK: [2026-12-17 Thu 15:47]--[2026-12-17 Thu 17:23] =>  1:36
 :END:
 [2026-12-16 Wed 22:14]
 [[https://gohugo.io/][hugo]]

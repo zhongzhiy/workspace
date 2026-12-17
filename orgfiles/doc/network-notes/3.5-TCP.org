@@ -35,3 +35,37 @@
 ** Q: 怎么设置合理的 RTT 超时
 - 比RTT要长
 自适应
+
+** 快速重传算法
+指的是,在超时前重传的机制, 包括:
+- 发送方:
+  - 为最老发送的数据启动计时器
+  - 
+# TODO 
+#
+* 流量控制 
+目的: 
+** 捎带技术
+* TCP 连接管理
+*** 建立连接的本质:
+- 知道要和对方建立
+- 准备好资源你
+- 控制变量要置位
+
+
+* TCP 三次握手
+#+begin_src mermaid
+  sequenceDiagram
+  participant A as ssa
+  participant B as bbb
+  
+  A->>|请求连接|B 
+  B-->>|ACK 捎带确认请求|A 
+  A->>|收到确认|B
+#+end_src
+
+#+RESULTS:
+[[file:diagrams/mermaid-dd77a377.png]]
+
+** 两次建立的缺点
+

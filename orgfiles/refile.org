@@ -30,5 +30,8 @@ CLOCK: [2026-12-16 Wed 21:31]--[2026-12-16 Wed 22:16] =>  0:45
 :END:
 [2026-12-16 Wed 21:31]
 * NEXT 迁移博客到 hugo
+:LOGBOOK:
+CLOCK: [2026-12-17 Thu 15:47]
+:END:
 [2026-12-16 Wed 22:14]
 [[https://gohugo.io/][hugo]]

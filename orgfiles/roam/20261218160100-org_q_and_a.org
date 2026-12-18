@@ -38,13 +38,15 @@ title: mermaid 标题
 [[file:diagrams/mermaid-ad7a00c8.png]]
 
 * Q: 画简单 ascii 图 
-#+begin_src bash 
 #+begin_src bash :results verbatim
 d2 --stdout-format txt - - 2>/dev/null <<'EOF'
 Reader -> 文章列表
 Creator -> 文章列表
 EOF
 #+end_src
+
+#+begin_src bash :results verbatim
+tree -L 2 --noreport ~/Work/tries/2026-11-17-webook/note
 #+end_src
 
 

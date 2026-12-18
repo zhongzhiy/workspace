@@ -49,3 +49,18 @@ https://news.ycombinator.com/item?id=50823234
 #+begin_quote
 Code is cheap, ideas are scarce, long term persistence aka trust is the rarest resource in the universe. Probably 99.99999% of vibe coded projects will be dead within 6 months of launch. And no, most of their users won't vibe code fixes or enhancements for them.
 #+end_quote
+
+* NEXT 给笔记改名
+:LOGBOOK:
+CLOCK: [2026-12-18 Fri 15:36]
+:END:
+[2026-12-18 Fri 00:00]
+[[file:~/Documents/workspace/orgfiles/gtd.org::*L20 Watch : Integrateate log module(2)][L20 Watch : Integrateate log module(2)]]
+
+* TODO 写避免沉迷堕落的反思检查
+[2026-12-18 Fri 15:38]
+[[file:~/Documents/workspace/orgfiles/gtd.org::*每周复盘记账到 hledger][每周复盘记账到 hledger]]
+
+* TODO 写 emacs !
+[2026-12-18 Fri 15:39]
+[[file:~/Documents/workspace/orgfiles/gtd.org::*每周复盘记账到 hledger][每周复盘记账到 hledger]]

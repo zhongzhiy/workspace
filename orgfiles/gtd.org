@@ -192,12 +192,12 @@ SCHEDULED: <2026-12-23 Wed .+1w>
 :LOGBOOK:
 CLOCK: [2026-12-16 Wed 00:33]--[2026-12-16 Wed 01:34] =>  1:01
 :END:
-
 - [ ] 中国银行
 - [ ] 微信
 - [ ] 支付宝
 - [ ] 拼多多
 - [ ] 饭卡流水
+使用 =reset_checkbox_state_subtree= 清空
 
 ** NEXT 每周 review GTD
 SCHEDULED: <2026-12-20 Sun .+1w>

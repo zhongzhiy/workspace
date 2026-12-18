@@ -109,10 +109,15 @@ CLOCK: [2026-12-12 Sat 19:53]--[2026-12-12 Sat 19:54] =>  0:01
 :END:
 
 *** NEXT 3.6 拥塞控制原理
+SCHEDULED: <2026-12-18 Fri>
 *** TODO 3.7 TCP拥塞
+SCHEDULED: <2026-12-18 Fri>
 *** TODO 4.1导论
+SCHEDULED: <2026-12-19 Sat>
 *** TODO 4.2 路由器组成
+SCHEDULED: <2026-12-19 Sat>
 *** TODO 4.3 IP Internet Protocol
+SCHEDULED: <2026-12-20 Sun>
 *** TODO 4.4 通用转发和SDN
 *** TODO 5.1 导论
 *** TODO 5.2 路由选择算法
@@ -141,12 +146,13 @@ CLOCK: [2026-12-12 Sat 19:53]--[2026-12-12 Sat 19:54] =>  0:01
 *** TODO 9.2 命名数据网络（上）
 *** TODO 9.3 命名数据网络（下）
 ** NEXT 练习钢琴, 备战考试 [50%]
-DEADLINE: <2026-12-29 Tue 12:20 -3d> SCHEDULED: <2026-12-18 Fri 19:00-21:00 +1d>
+DEADLINE: <2026-12-29 Tue 12:20 -3d> SCHEDULED: <2026-12-19 Sat 19:00-21:00 +1d>
 :PROPERTIES:
 :STYLE:    habit
 :REPEAT_TO_STATE: NEXT
-:LAST_REPEAT: [2026-12-17 Thu 21:25]
+:LAST_REPEAT: [2026-12-18 Fri 15:32]
 :END:
+- State "DONE"       from "NEXT"       [2026-12-18 Fri 15:32]
 - State "DONE"       from "NEXT"       [2026-12-17 Thu 21:25]
 - State "DONE"       from "NEXT"       [2026-12-16 Wed 21:23]
 - State "DONE"       from "NEXT"       [2026-12-15 Tue 22:56]

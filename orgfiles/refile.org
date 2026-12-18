@@ -50,14 +50,6 @@ https://news.ycombinator.com/item?id=50823234
 Code is cheap, ideas are scarce, long term persistence aka trust is the rarest resource in the universe. Probably 99.99999% of vibe coded projects will be dead within 6 months of launch. And no, most of their users won't vibe code fixes or enhancements for them.
 #+end_quote
 
-* DONE 整理最近的 org 问题                                          :ARCHIVE:
-- State "DONE"       from "NEXT"       [2026-12-18 Fri 17:01]
-:LOGBOOK:
-CLOCK: [2026-12-18 Fri 15:36]--[2026-12-18 Fri 17:00] =>  1:24
-:END:
-[2026-12-18 Fri 00:00]
-[[id:3683b7e2-88fb-4d2d-abc7-b5a6f74fb0cf][org Q and A]]
-
 * TODO 写避免沉迷堕落的反思检查
 [2026-12-18 Fri 15:38]
 

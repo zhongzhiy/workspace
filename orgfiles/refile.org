@@ -58,3 +58,10 @@ Code is cheap, ideas are scarce, long term persistence aka trust is the rarest r
 
 * TODO [[https://emacs-china.org/t/topic/5355/7][重新思考了一下 orgmode 文学编程 - Org-mode - Emacs China]] :CLIP:
 [2026-12-18 Fri 15:52]
+
+* NEXT 调研 ai 视频
+:LOGBOOK:
+CLOCK: [2026-12-18 Fri 23:28]
+:END:
+[2026-12-18 Fri 23:28]
+[[file:~/Documents/workspace/orgfiles/gtd.org::*备考编译原理][备考编译原理]]

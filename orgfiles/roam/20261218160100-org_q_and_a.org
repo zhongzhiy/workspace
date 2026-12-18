@@ -90,15 +90,7 @@ tree -L 2 --noreport ~/Work/tries/2026-11-17-webook/note
 * Q: 页面打开默认状态 
 =#+STARTUP:overall / content / showall= 
 * Q: 引入其他子树 
-使用 transclusion 插件
-| 快捷键                    | 作用                                                           |   |   |   |   |   |   |
-|---------------------------+----------------------------------------------------------------+---+---+---+---+---+---|
-| =<Space>oul=              | 光标放在普通 [[id:...]] 或 [[file:...]] 链接上，一键转成 #+transclude: |   |   |   |   |   |   |
-| =<CR>= 或 =<Space>oue=    | 在嵌入行上打开浮窗直接编辑源卡片（:w 保存即写回原文件）        |   |   |   |   |   |   |
-| =<Space>ou< / <Space>ou>= | 快速升降嵌入内容的标题级别（:level - 1 / + 1）                 |   |   |   |   |   |   |
-| =<Space>oua / <Space>oud= | 将该条真正插入到当前 buffer（可参与大纲折叠与搜索）/ 移出      |   |   |   |   |   |   |
-| =<Space>ouc=              | Detach：把引用彻底变成一份独立拷贝（不再跟随原文件同步）       |   |   |   |   |   |   |
-| =<Space>out=              | 一键切换当前文件的虚拟嵌入预览显示                             |   |   |   |   |   |   |
+=<leader>ou=
 * Q: 
 #+begin_example
 两套直接能套用的排版范式
@@ -213,5 +205,26 @@ tree -L 2 --noreport ~/Work/tries/2026-11-17-webook/note
 #+RESULTS:
 
 ** 动态占位符
+#+BEGIN_SRC go :noweb-ref article-fields
+  Id int64
+  Title string
+#+END_SRC
+...后面在补上一块代码
+#+BEGIN_SRC go :noweb-ref article-fields
+  Author Author
+#+END_SRC
 
+组装的时候:
+#+BEGIN_SRC go :noweb yes
+  import domain 
+  type Aritcle struct {
+  <<article-fields>>
+  }
+#+END_SRC
+** 参数含义
+| 参数            | 含义                   |
+|-----------------+------------------------|
+| ~:noweb yes~      | 导出展开               |
+| ~:noweb tangle~   | 导出不展开             |
+| ~:tangle file.go~ | 生成完整文件在指定位置 |
 

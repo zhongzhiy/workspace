@@ -39,10 +39,14 @@ title: mermaid 标题
 
 * Q: 画简单 ascii 图 
 #+begin_src bash 
-
+#+begin_src bash :results verbatim
+d2 --stdout-format txt - - 2>/dev/null <<'EOF'
+Reader -> 文章列表
+Creator -> 文章列表
+EOF
+#+end_src
 #+end_src
 
-#+RESULTS:
 
 * Q: Statistics Cookie 调整
 ** 两种格式 
@@ -74,3 +78,23 @@ title: mermaid 标题
 - =:maxlevel 3= ：统计细分到第几级标题
 - =:formula %= ：自动增加一列耗时百分比
 - =:step day / week= ：按天或按周分段输出多张表
+* Q: Habits 习惯养成
+- 使用 =style= 加入习惯
+- 完成后归位 TODO 
+#+begin_example
+:STYLE: babit 
+:REPEAT_TO_STATE: NEXT
+#+end_example
+* Q: 页面打开默认状态 
+=#+STARTUP:overall / content / showall= 
+* Q: 引入其他子树 
+使用 transclusion 插件
+| 快捷键                    | 作用                                                           |   |   |   |   |   |   |
+|---------------------------+----------------------------------------------------------------+---+---+---+---+---+---|
+| =<Space>oul=              | 光标放在普通 [[id:...]] 或 [[file:...]] 链接上，一键转成 #+transclude: |   |   |   |   |   |   |
+| =<CR>= 或 =<Space>oue=    | 在嵌入行上打开浮窗直接编辑源卡片（:w 保存即写回原文件）        |   |   |   |   |   |   |
+| =<Space>ou< / <Space>ou>= | 快速升降嵌入内容的标题级别（:level - 1 / + 1）                 |   |   |   |   |   |   |
+| =<Space>oua / <Space>oud= | 将该条真正插入到当前 buffer（可参与大纲折叠与搜索）/ 移出      |   |   |   |   |   |   |
+| =<Space>ouc=              | Detach：把引用彻底变成一份独立拷贝（不再跟随原文件同步）       |   |   |   |   |   |   |
+| =<Space>out=              | 一键切换当前文件的虚拟嵌入预览显示                             |   |   |   |   |   |   |
+

@@ -10,7 +10,7 @@
 * project
 ** TODO [#A] 学习 go 初级工程师训练营 [80%]
 #+BEGIN: clocktable :scope subtree :maxlevel 3
-#+CAPTION: Clock summary at [2026-12-18 Fri 21:26]
+#+CAPTION: Clock summary at [2026-12-18 Fri 21:28]
 | Headline                                     | Time  |       |      |
 |----------------------------------------------+-------+-------+------|
 | *Total time*                                   | *19:26* |       |      |
@@ -79,6 +79,11 @@ CLOCK: [2026-12-14 Mon 23:37]--[2026-12-14 Mon 23:40] =>  0:03
 **** TODO L19: Part 2
 *** DONE L20 Watch : Integrateate log module(2) [100%]              :ARCHIVE:
 #+BEGIN: clocktable :scope subtree 
+#+CAPTION: Clock summary at [2026-12-18 Fri 22:15]
+| Headline   | Time |
+|------------+------|
+| *Total time* | *8:58* |
+|------------+------|
 #+END:
 SCHEDULED: <2026-12-15 Tue>
 :PROPERTIES:
@@ -86,7 +91,7 @@ SCHEDULED: <2026-12-15 Tue>
 :END:
 - State "DONE"       from "NEXT"       [2026-12-18 Fri 20:54]
 :LOGBOOK:
-CLOCK: [2026-12-18 Fri 21:27]
+CLOCK: [2026-12-18 Fri 21:27]--[2026-12-18 Fri 22:10] =>  0:43
 CLOCK: [2026-12-18 Fri 19:02]--[2026-12-18 Fri 20:54] =>  1:52
 CLOCK: [2026-12-18 Fri 18:50]--[2026-12-18 Fri 19:02] =>  0:12
 CLOCK: [2026-12-17 Thu 21:28]--[2026-12-17 Thu 22:00] =>  0:32
@@ -98,7 +103,12 @@ CLOCK: [2026-12-16 Wed 22:46]--[2026-12-17 Thu 01:54] =>  3:08
 - [X] Part 2
 *** NEXT L21 Watch : Post Function
 SCHEDULED: <2026-12-16 Wed>
+:LOGBOOK:
+CLOCK: [2026-12-18 Fri 22:10]--[2026-12-18 Fri 22:30] =>  0:20
+:END:
 
+- [ ] Part 1
+- [ ] Part 2
 ** TODO 学习计算机网络, 备战考试 [3%]
 DEADLINE: <2026-12-28 Mon -3d>
 :LOGBOOK:
@@ -175,15 +185,17 @@ CLOCK: [2026-12-15 Tue 20:38]--[2026-12-15 Tue 21:14] =>  0:36
 ** TODO 备考编译原理
 * habit
 ** NEXT Anki 复习
-SCHEDULED: <2026-12-17 Thu .+1d>
+SCHEDULED: <2026-12-19 Sat .+1d>
 :PROPERTIES:
 :REPEAT_TO_STATE: NEXT
 :STYLE:    habit
-:LAST_REPEAT: [2026-12-16 Wed 22:46]
+:LAST_REPEAT: [2026-12-18 Fri 23:11]
 :END:
+- State "DONE"       from "NEXT"       [2026-12-18 Fri 23:11]
 - State "DONE"       from "NEXT"       [2026-12-16 Wed 22:46]
 - State "DONE"       from "NEXT"       [2026-12-15 Tue 00:39]
 :LOGBOOK:
+CLOCK: [2026-12-18 Fri 22:30]--[2026-12-18 Fri 23:11] =>  0:41
 CLOCK: [2026-12-16 Wed 22:20]--[2026-12-16 Wed 22:46] =>  0:26
 CLOCK: [2026-12-14 Mon 23:40]--[2026-12-15 Tue 00:39] =>  0:59
 :END:

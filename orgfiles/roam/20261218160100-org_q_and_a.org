@@ -187,3 +187,31 @@ tree -L 2 --noreport ~/Work/tries/2026-11-17-webook/note
 #+end_example
 * Q: 隐藏/启动顶部粘性标题栏
 =Org context_toggle=
+
+* Q: 文学编程 Noweb
+** 基本用法
+*** 核心字段
+#+NAME: article-basic-fields
+#+BEGIN_SRC go
+  Id int64
+  Title stirng
+#+END_SRC
+*** 时间字段
+#+NAME: article-time-fields
+#+BEGIN_SRC go
+  Ctime int64 
+  Utime int64
+#+END_SRC
+*** 汇总目标
+#+BEGIN_SRC go :noweb yes 
+  package domain
+  type Article struct {
+  <<article-basic-fields>>
+  <<article-time-fields>>
+  }
+#+END_SRC
+#+RESULTS:
+
+** 动态占位符
+
+

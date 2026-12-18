@@ -64,3 +64,6 @@ CLOCK: [2026-12-18 Fri 15:36]
 * TODO 写 emacs !
 [2026-12-18 Fri 15:39]
 [[file:~/Documents/workspace/orgfiles/gtd.org::*每周复盘记账到 hledger][每周复盘记账到 hledger]]
+
+* TODO [[https://emacs-china.org/t/topic/5355/7][重新思考了一下 orgmode 文学编程 - Org-mode - Emacs China]] :CLIP:
+[2026-12-18 Fri 15:52]

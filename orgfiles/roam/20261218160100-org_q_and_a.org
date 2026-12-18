@@ -3,3 +3,46 @@
 :END:
 #+title: org Q and A
 
+* Q: 给代码块添加名字 
+- 内部标识: 在代码块上使用 =#+NAME: name= , 这个名字可以直接在其他地方引用 
+
+- 展示标题: 或者在代码块上使用 =#+caption: name= 可以展示这个标题
+#+NAME: cals
+#+begin_src python
+  return 1 + 2
+#+end_src
+
+#+begin_src python :var n=cals
+  return n * 2
+#+end_src
+
+#+CALL: cals()
+
+* Q: 给 =mermaid= 添加标题等配置
+#+begin_src mermaid
+---
+title: mermaid 标题 
+---
+#+end_src
+
+* Q: 画简单 ascii 图 
+#+begin_src bash 
+
+#+end_src
+
+* Q: Statistics Cookie 调整
+** 两种格式 
+- =[%]= 百分比 
+- =[/]= 分数 
+** =:COOKIE_DATA= 控制统计什么
+默认统计复选框, 否则直接数 TODO 个数 
+#+begin_src 
+:PROPERTIES:
+:COOKIE_DATA: todo recursive
+:END:
+#+end_src
+- =todo= 只统计 TODO 状态的任务
+- =checkbox= 只统计复选框的任务
+- recursive 递归统计子树的所有层级
+
+

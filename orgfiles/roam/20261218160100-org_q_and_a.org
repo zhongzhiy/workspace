@@ -12,11 +12,20 @@
   return 1 + 2
 #+end_src
 
+#+RESULTS: cals
+: 3
+
 #+begin_src python :var n=cals
   return n * 2
 #+end_src
 
+#+RESULTS:
+: 6
+
 #+CALL: cals()
+
+#+RESULTS:
+: 3
 
 * Q: 给 =mermaid= 添加标题等配置
 #+begin_src mermaid
@@ -25,10 +34,15 @@ title: mermaid 标题
 ---
 #+end_src
 
+#+RESULTS:
+[[file:diagrams/mermaid-ad7a00c8.png]]
+
 * Q: 画简单 ascii 图 
 #+begin_src bash 
 
 #+end_src
+
+#+RESULTS:
 
 * Q: Statistics Cookie 调整
 ** 两种格式 
@@ -45,4 +59,11 @@ title: mermaid 标题
 - =checkbox= 只统计复选框的任务
 - recursive 递归统计子树的所有层级
 
+* Q: 代码块常用参数
+| 参数              | 作用                                                                        |
+|-------------------+-----------------------------------------------------------------------------|
+| =:results output= | 捕获 =print=等标准输出                                                      |
+| ~:export~         | 控制导出内容: =code= 只导出代码/ =result= 只导出结果/ =both/none= 全要/不要 |
+| ~:var n=i~        | 传入变量                                                                    |
+| ~:file path~      | 把输出写入文件(画图指定路径)                                                |
 

@@ -8,18 +8,18 @@
 #+STARTUP:content
 
 * project
-** TODO [#A] 学习 go 初级工程师训练营 [60%]
+** TODO [#A] 学习 go 初级工程师训练营 [80%]
 #+BEGIN: clocktable :scope subtree :maxlevel 3
-#+CAPTION: Clock summary at [2026-12-17 Thu 21:27]
-| Headline                                     | Time    |       |      |
-|----------------------------------------------+---------+-------+------|
-| *Total time*                                 | *16:50* |       |      |
-|----------------------------------------------+---------+-------+------|
-| \_  学习 go 初级工程师训练营 [60%]           |         | 16:50 |      |
-| \_    L17 Watch : Wechat API [100%]          |         |       | 3:48 |
-| \_    L18 Watch : Integate Config module...  |         |       | 3:59 |
-| \_    L19 Watch : Integrate log module(1)... |         |       | 3:24 |
-| \_    L20 Watch : Integrateate log...        |         |       | 5:39 |
+#+CAPTION: Clock summary at [2026-12-18 Fri 21:26]
+| Headline                                     | Time  |       |      |
+|----------------------------------------------+-------+-------+------|
+| *Total time*                                   | *19:26* |       |      |
+|----------------------------------------------+-------+-------+------|
+| \_  学习 go 初级工程师训练营 [80%]           |       | 19:26 |      |
+| \_    L17 Watch : Wechat API [100%]          |       |       | 3:48 |
+| \_    L18 Watch : Integate Config module...  |       |       | 3:59 |
+| \_    L19 Watch : Integrate log module(1)... |       |       | 3:24 |
+| \_    L20 Watch : Integrateate log...        |       |       | 8:15 |
 #+END:
 :PROPERTIES:
 :CATEGORY: GO
@@ -77,13 +77,17 @@ CLOCK: [2026-12-14 Mon 23:37]--[2026-12-14 Mon 23:40] =>  0:03
 
 **** NEXT L19: Part 1
 **** TODO L19: Part 2
-*** NEXT L20 Watch : Integrateate log module(2) [50%]
+*** DONE L20 Watch : Integrateate log module(2) [100%]              :ARCHIVE:
+#+BEGIN: clocktable :scope subtree 
+#+END:
 SCHEDULED: <2026-12-15 Tue>
 :PROPERTIES:
 :Effort:   5:00
 :END:
+- State "DONE"       from "NEXT"       [2026-12-18 Fri 20:54]
 :LOGBOOK:
-CLOCK: [2026-12-18 Fri 19:02]
+CLOCK: [2026-12-18 Fri 21:27]
+CLOCK: [2026-12-18 Fri 19:02]--[2026-12-18 Fri 20:54] =>  1:52
 CLOCK: [2026-12-18 Fri 18:50]--[2026-12-18 Fri 19:02] =>  0:12
 CLOCK: [2026-12-17 Thu 21:28]--[2026-12-17 Thu 22:00] =>  0:32
 CLOCK: [2026-12-17 Thu 18:57]--[2026-12-17 Thu 19:31] =>  0:34
@@ -91,8 +95,8 @@ CLOCK: [2026-12-17 Thu 13:35]--[2026-12-17 Thu 15:32] =>  1:57
 CLOCK: [2026-12-16 Wed 22:46]--[2026-12-17 Thu 01:54] =>  3:08
 :END:
 - [X] Part 1
-- [ ] Part 2
-*** TODO L21 Watch : Post Function
+- [X] Part 2
+*** NEXT L21 Watch : Post Function
 SCHEDULED: <2026-12-16 Wed>
 
 ** TODO 学习计算机网络, 备战考试 [3%]

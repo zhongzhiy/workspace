@@ -6,7 +6,7 @@
 #+title: 手机成瘾
 #+filetags: :ref:
 
-+tags: [[id:dd98a813-9cf6-48ee-97f8-51f7f8955698][study]], [[id:b03216d4-3b1d-4d48-84be-35c3bc8027de][thinking]]
+- tags: [[id:dd98a813-9cf6-48ee-97f8-51f7f8955698][study]], [[id:b03216d4-3b1d-4d48-84be-35c3bc8027de][thinking]]
 
 看到很多经过思考的观点:
 1. 并非是 *手机成瘾*, 而是由于使用互联网 

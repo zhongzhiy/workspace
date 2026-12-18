@@ -47,6 +47,17 @@ CLOCK: [2026-12-18 Fri 15:36]--[2026-12-18 Fri 17:00] =>  1:24
 :END:
 [2026-12-18 Fri 00:00]
 [[id:3683b7e2-88fb-4d2d-abc7-b5a6f74fb0cf][org Q and A]]
-
+已在 lua/plugins/org.lua 中启用全套现代排版渲染与顶部粘性标题栏，并记录到系统变更日志：
+1. 已启用项（lua/plugins/org.lua:12 与 ui 配置段）：
+   • ellipsis = " ▾"：折叠标题末尾显示  ▾。
+   • ui.indent_mode = true（indent_indentation_per_level = 2）：虚拟缩进对齐正文（不改动磁盘 .org 原文件）。
+   • ui.bullets = { "◉", "○", "✸", "✿" }：各级标题图标。
+   • ui.checkboxes = { " 󰄱 ", " 󰡖 ", " 󰄲 " }：3 格宽复选框图标覆盖 [ ] / [-] / [X]（不会出现双层方框）。
+   • ui.hide_emphasis_markers = true：隐藏 *粗体*、/斜体/、~代码~、=等宽= 的标记符号。
+   • ui.hidden_keywords = { "title", "subtitle", "author", "date" }：隐藏文件头 #+TITLE: 等前缀。
+   • ui.context = { enabled = true, max_lines = 3 }：启用顶部粘性标题栏（最多 3 层）。
+2. 验证与留档：
+   • 无头 Neovim 验证通过（退出码 0，无报错，ok=true，各项配置均正确加载）。
+   • 已在 ~/Documents/system-changelog/CHANGELOG.md:10-15
 
 

@@ -185,3 +185,5 @@ tree -L 2 --noreport ~/Work/tries/2026-11-17-webook/note
                                      │ *结论*：...
  代码标识符、路由、命令、文件名      │ =xxx=（不和 *...* 嵌套）
 #+end_example
+* Q: 隐藏/启动顶部粘性标题栏
+=Org context_toggle=

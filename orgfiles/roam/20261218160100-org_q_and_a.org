@@ -62,8 +62,15 @@ title: mermaid 标题
 * Q: 代码块常用参数
 | 参数              | 作用                                                                        |
 |-------------------+-----------------------------------------------------------------------------|
-| =:results output= | 捕获 =print=等标准输出                                                      |
+| =:results output= | 捕获 =print= 等标准输出                                                     |
 | ~:export~         | 控制导出内容: =code= 只导出代码/ =result= 只导出结果/ =both/none= 全要/不要 |
 | ~:var n=i~        | 传入变量                                                                    |
 | ~:file path~      | 把输出写入文件(画图指定路径)                                                |
+* Q: Clock Table 参数 
+最实用的几个参数（直接加在 #+BEGIN: clocktable 后面，再按 <C-c><C-c> 刷新）：
 
+- =:scope agenda= ：汇总所有 Agenda 文件的计时（不只当前文件）
+- =:block today / thisweek / thismonth / 2026-12= ：只看指定时间段（光标在 #+BEGIN: 行按 <S-Left> / <S-Right> 可直接切前/后一个周期）
+- =:maxlevel 3= ：统计细分到第几级标题
+- =:formula %= ：自动增加一列耗时百分比
+- =:step day / week= ：按天或按周分段输出多张表

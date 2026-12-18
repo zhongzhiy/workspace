@@ -20,7 +20,13 @@ CLOSED: [2026-12-10 Thu 22:30]
 :PROGRESS: 10%
 :END:
 
-** DOING 变形记
+** DROPPED 变形记
+- State "DROPPED"    from "DOING"      [2026-12-18 Fri 17:10]
+** DOING 城堡
+:PROPERTIES:
+:CREATOR:  卡夫卡
+:PROGRESS: 10%
+:END:
 
 * 文章                                                             :article:
 ** WISH [[https://example.com/post][某篇技术文章标题]]                :tech:

@@ -1,6 +1,23 @@
 :PROPERTIES:
 :ID:       380dc66b-f987-4b84-8676-fee2996871ca
-:ROAM_REFS: "Phone addiction"
+:ROAM_REFS: https://news.ycombinator.com/item?id=25616472
+:ROAM_ALIASES: "phone addition"
 :END:
 #+title: 手机成瘾
+#+filetags: :ref:
+
++tags: [[id:dd98a813-9cf6-48ee-97f8-51f7f8955698][study]], [[id:b03216d4-3b1d-4d48-84be-35c3bc8027de][thinking]]
+
+看到很多经过思考的观点:
+1. 并非是 *手机成瘾*, 而是由于使用互联网 
+  #+BEGIN_QUOTE
+  Phones aren't addictive on their own, and I can prove it in one step: just disable any ability to connect to the internet for a whole week and tell me your phone usage during that time.
+  #+END_QUOTE
+2. 沉迷手机可能是源于对真正驱动自身事物感到迷茫
+   #+BEGIN_QUOTE
+   I have come to think that the key point of cutting down on this browsing addiction was to have something better and more interesting to do. Something you can show to friends or to yourself afterwards, some tangible and original, whatever that is (from a GitHub project to a sculpture or an article on an interesting topic). It might just be, in the end, a motivation problem.
+
+    As argued by many in the comments section, forceful, explicit counter-measure (like hiding your phone or installing a block app) can be good temporary solutions but aren't efficient in the long-term. The problem may live deeper in ourselves, as some fundamental lack -- my point is maybe we're inclined to do this because we're kind of lost as regards to what really drives us.
+   #+END_QUOTE
+3. 设置灰白界面能降低使用欲望
 

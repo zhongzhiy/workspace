@@ -2,6 +2,7 @@
 :ID:       4b7dfbce-90b7-4096-89f7-c06977b97789
 :END:
 #+title: chezmoi 配置
+#+filetags: :ref:draft:
 #+DATE: 2026-12-19
 
 

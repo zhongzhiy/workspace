@@ -62,3 +62,10 @@ Code is cheap, ideas are scarce, long term persistence aka trust is the rarest r
 * DONE 调研 ai 视频                                                 :ARCHIVE:
 - State "DONE"       from "NEXT"       [2026-12-19 Sat 01:14]
 [2026-12-18 Fri 23:28]
+
+* NEXT 使用 chezmoi 管理 dotfiles
+:LOGBOOK:
+CLOCK: [2026-12-19 Sat 17:20]
+:END:
+[2026-12-19 Sat 17:49]
+[[file:~/Documents/workspace/orgfiles/refile.org::*调研 ai 视频][调研 ai 视频]]

@@ -3,7 +3,7 @@
 #+SEQ_TODO: TODO(t) NEXT(n) | DONE(d!)
 #+SEQ_TODO: WAITING(w@/!) HOLD(h@/!) | CANCELLED(c@)
 #+FILETAGS: refile
-* DONE 借书 时间民族音乐                                            :ARCHIVE:
+* DONE 借书 时间民族音乐  
 DEADLINE: <2026-12-16 Wed 13:30>
 
 - State "DONE"       from "TODO"       [2026-12-16 Wed 14:36]
@@ -15,9 +15,6 @@ CLOCK: [2026-12-17 Thu 17:24]--[2026-12-17 Thu 17:27] =>  0:03
 :END:
 
 [2026-12-15 Tue 00:00]
-* DONE 学 lazyvim 的快捷键
-- State "DONE"       from "NEXT"       [2026-12-17 Thu 17:23]
-[2026-12-15 Tue 23:29]
 * TODO 不入流的文体｜关于「盘古之白」和「直角引号」 | ed :CLIP:
 [2026-12-16 Wed 15:35]
 https://eddy.lu/posts/pangu/#%e4%b8%ba%e4%bb%80%e4%b9%88%e6%88%91%e8%a6%81%e5%86%99%e8%bf%99%e7%af%87%e6%97%a0%e8%81%8a%e7%9a%84%e6%96%87%e7%ab%a0
@@ -25,7 +22,7 @@ https://eddy.lu/posts/pangu/#%e4%b8%ba%e4%bb%80%e4%b9%88%e6%88%91%e8%a6%81%e5%86
 #+begin_quote
 随着创作者经济的兴起和区块链技术的催化，任何人都可以 permissionless 的自由创作属于他们的狗屎（包括本 blog）。至此，新时代的中文世界的网络文体再无约束，因为大陆人有一套自己的标点符号规则，而台湾也有其延续至今的规则，任何一套规则再无「对错」之分，因
 #+end_quote
-* DONE 阅读 org 卡片                                            :org:ARCHIVE:
+* DONE 阅读 org 卡片                                            :org:
 - State "DONE"       from "NEXT"       [2026-12-17 Thu 15:36]
 - Note taken on [2026-12-16 Wed 22:19] \\
   感觉没干什么, 时间过得好快
@@ -33,14 +30,6 @@ https://eddy.lu/posts/pangu/#%e4%b8%ba%e4%bb%80%e4%b9%88%e6%88%91%e8%a6%81%e5%86
 CLOCK: [2026-12-16 Wed 21:31]--[2026-12-16 Wed 22:16] =>  0:45
 :END:
 [2026-12-16 Wed 21:31]
-
-* DONE 迁移博客到 hugo
-- State "DONE"       from "NEXT"       [2026-12-17 Thu 17:23]
-:LOGBOOK:
-CLOCK: [2026-12-17 Thu 15:47]--[2026-12-17 Thu 17:23] =>  1:36
-:END:
-[2026-12-16 Wed 22:14]
-[[https://gohugo.io/][hugo]]
 
 * TODO Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded | Hacker News :CLIP:
 [2026-12-18 Fri 01:57]
@@ -59,13 +48,5 @@ Code is cheap, ideas are scarce, long term persistence aka trust is the rarest r
 * TODO [[https://emacs-china.org/t/topic/5355/7][重新思考了一下 orgmode 文学编程 - Org-mode - Emacs China]] :CLIP:
 [2026-12-18 Fri 15:52]
 
-* DONE 调研 ai 视频                                                 :ARCHIVE:
-- State "DONE"       from "NEXT"       [2026-12-19 Sat 01:14]
-[2026-12-18 Fri 23:28]
 
-* NEXT 使用 chezmoi 管理 dotfiles
-:LOGBOOK:
-CLOCK: [2026-12-19 Sat 17:20]--[2026-12-19 Sat 18:16] =>  0:56
-:END:
-[2026-12-19 Sat 17:49]
 

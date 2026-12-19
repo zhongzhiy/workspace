@@ -1,5 +1,6 @@
 #+TITLE: Journal 2026-12
 #+CATEGORY: journal
+#+TAGS: journal
 * Thursday, 2026-12-10
 :PROPERTIES:
 :CREATED:  20261210
@@ -34,6 +35,18 @@
 :PROPERTIES:
 :CREATED:  20261217
 :END:
+** 17:24 在课上迁移了博客
+*** DONE 迁移博客到 hugo
+- State "DONE"       from "NEXT"       [2026-12-17 Thu 17:23]
+:LOGBOOK:
+CLOCK: [2026-12-17 Thu 15:47]--[2026-12-17 Thu 17:23] =>  1:36
+:END:
+[2026-12-16 Wed 22:14]
+[[https://gohugo.io/][hugo]]
+** 17:30 看了看 lazyvim 的快捷键 
+*** DONE 学 lazyvim 的快捷键
+- State "DONE"       from "NEXT"       [2026-12-17 Thu 17:23]
+[2026-12-15 Tue 23:29]
 ** 21:48 我感觉我钢琴课要挂了, 练习了一周, 一个曲子都不能流畅弹 着红头绳, 我就想, 反正是选修课, 挂了,换一个课就是了, 都是老师不好好教, 上课讲一点点, 就自己练习, 都不知道怎么练, 指法什么的, 只能感觉到巨大的挫折感, 都是老师的问题, 我本来就是学钢琴消遣的, 结果给我整怎么大压力, 最近期末课程那么多, 还不得不浪费时间到练习琴上
 ** 今天把博客迁移到了 hugo, 这下可以直接用 org 写博客了
 * Friday, 2026-12-18
@@ -60,5 +73,21 @@ CLOCK: [2026-12-18 Fri 15:36]--[2026-12-18 Fri 17:00] =>  1:24
 2. 验证与留档：
    • 无头 Neovim 验证通过（退出码 0，无报错，ok=true，各项配置均正确加载）。
    • 已在 ~/Documents/system-changelog/CHANGELOG.md:10-15
+
+** 23:00 DONE 调研 ai 视频 
+- State "DONE"       from "NEXT"       [2026-12-19 Sat 01:14]
+[2026-12-18 Fri 23:28]
+* Saturday, 2026-12-19
+:PROPERTIES:
+:CREATED:  20261219
+:END:
+
+** 20:13 今天下午到晚上整理了系统 dotfiles, 准备在宿舍的那个笔记本也同步过去
+*** DONE 使用 chezmoi 管理 dotfiles
+:LOGBOOK:
+CLOCK: [2026-12-19 Sat 19:05]--[2026-12-19 Sat 20:12] =>  1:07
+CLOCK: [2026-12-19 Sat 17:20]--[2026-12-19 Sat 18:16] =>  0:56
+:END:
+[2026-12-19 Sat 17:49]
 
 

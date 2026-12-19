@@ -1,0 +1,12 @@
+:PROPERTIES:
+:ID:       ca7610cd-5855-4d85-9bd9-51c8e84fdc21
+:END:
+#+title: go 接口隐式实现
+
+go 的接口是隐式实现的, 如果不经常, 以后修改的时候可能破坏了接口的实现, 所有需要 *编译期接口实现检查*
+
+例如: 
+#+BEGIN_SRC go
+  // 检查 GORMArtcleDAO 是否实现了 ArticleDAO
+  var _ ArticleDAO = (*GORMArticleDAO)(nil)
+#+END_SRC

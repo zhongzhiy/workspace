@@ -1,0 +1,5 @@
+:PROPERTIES:
+:ID:       aa80a53b-c53a-4f69-8289-2da627328215
+:END:
+#+title: go
+

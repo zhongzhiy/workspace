@@ -1,0 +1,7 @@
+:PROPERTIES:
+:ID:       edddddd9-047f-496c-87c7-4aaee1300ba0
+:END:
+#+title: 使用 chezmoi
+#+filetags: :ref:draft:
+
+在完成 [[id:4b7dfbce-90b7-4096-89f7-c06977b97789][chezmoi 配置]] 后怎么在其他计算机中应用配置

@@ -3,6 +3,7 @@
 :END:
 #+title: org Q and A
 #+filetags: :ref:
+#+STARTUP: overview
 
 * Q: 给代码块添加名字 
 - 内部标识: 在代码块上使用 =#+NAME: name= , 这个名字可以直接在其他地方引用 
@@ -227,4 +228,5 @@ tree -L 2 --noreport ~/Work/tries/2026-11-17-webook/note
 | ~:noweb yes~      | 导出展开               |
 | ~:noweb tangle~   | 导出不展开             |
 | ~:tangle file.go~ | 生成完整文件在指定位置 |
-
+* Q: 有模糊匹配项但我想直接用输入词新建
+=Alt+Ender=

@@ -230,3 +230,8 @@ tree -L 2 --noreport ~/Work/tries/2026-11-17-webook/note
 | ~:tangle file.go~ | 生成完整文件在指定位置 |
 * Q: 有模糊匹配项但我想直接用输入词新建
 =Alt+Ender=
+* Q: 关闭折叠所有代码块/抽屉
+- =Org hide_block_all= 一键折叠全文所有 =#+begin_...= 代码块/引用块
+- =Org hide_drawer_all= 一键折叠全文所有 =:PROPERTIES: / :LOGBOOK:= 抽屉
+* Q: 隐藏顶部黏性标题栏
+=Org context_toggle=

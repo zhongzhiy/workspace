@@ -235,3 +235,13 @@ tree -L 2 --noreport ~/Work/tries/2026-11-17-webook/note
 - =Org hide_drawer_all= 一键折叠全文所有 =:PROPERTIES: / :LOGBOOK:= 抽屉
 * Q: 隐藏顶部黏性标题栏
 =Org context_toggle=
+* Q: org 中缩进内容
+
+** 不用缩进的
+- 标题不用缩进
+- 标题下方的正文
+- 抽屉和计划不用缩进
+- 直接挂在标题下的块和表格
+** 必须缩进的情况
+- 嵌套子列表(一般两个空格)
+- 挂在列表内部的多段正文 / 代码块 / 图片(必须缩进到列表正文的起始位置)

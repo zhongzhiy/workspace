@@ -90,5 +90,8 @@ CLOCK: [2026-12-19 Sat 19:05]--[2026-12-19 Sat 20:12] =>  1:07
 CLOCK: [2026-12-19 Sat 17:20]--[2026-12-19 Sat 18:16] =>  0:56
 :END:
 [2026-12-19 Sat 17:49]
+** 22:17 让 gemini neon 帮我把笔记本的休眠问题修复了, 原来是之前 ai 误诊了
+[[Documents/system-changelog/2026-12-19-sleep-s0ix-bi
+tland-wmi-troubleshooting.md][修改总结]]
 
 

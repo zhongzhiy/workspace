@@ -104,6 +104,7 @@ CLOCK: [2026-12-16 Wed 22:46]--[2026-12-17 Thu 01:54] =>  3:08
 *** NEXT L21 Watch : Post Function
 SCHEDULED: <2026-12-16 Wed>
 :LOGBOOK:
+CLOCK: [2026-12-19 Sat 20:20]
 CLOCK: [2026-12-18 Fri 22:10]--[2026-12-18 Fri 22:30] =>  0:20
 :END:
 
@@ -185,13 +186,12 @@ CLOCK: [2026-12-15 Tue 20:38]--[2026-12-15 Tue 21:14] =>  0:36
 ** TODO 备考编译原理
 * habit
 ** NEXT Anki 复习
-SCHEDULED: <2026-12-19 Sat .+1d>
+SCHEDULED: <2026-12-17 Thu .+1d>
 :PROPERTIES:
 :REPEAT_TO_STATE: NEXT
 :STYLE:    habit
-:LAST_REPEAT: [2026-12-18 Fri 23:11]
+:LAST_REPEAT: [2026-12-16 Wed 22:46]
 :END:
-- State "DONE"       from "NEXT"       [2026-12-18 Fri 23:11]
 - State "DONE"       from "NEXT"       [2026-12-16 Wed 22:46]
 - State "DONE"       from "NEXT"       [2026-12-15 Tue 00:39]
 :LOGBOOK:

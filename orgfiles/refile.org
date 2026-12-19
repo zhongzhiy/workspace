@@ -65,7 +65,7 @@ Code is cheap, ideas are scarce, long term persistence aka trust is the rarest r
 
 * NEXT 使用 chezmoi 管理 dotfiles
 :LOGBOOK:
-CLOCK: [2026-12-19 Sat 17:20]
+CLOCK: [2026-12-19 Sat 17:20]--[2026-12-19 Sat 18:16] =>  0:56
 :END:
 [2026-12-19 Sat 17:49]
 

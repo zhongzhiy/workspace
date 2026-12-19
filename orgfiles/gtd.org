@@ -101,14 +101,14 @@ CLOCK: [2026-12-16 Wed 22:46]--[2026-12-17 Thu 01:54] =>  3:08
 :END:
 - [X] Part 1
 - [X] Part 2
-*** NEXT L21 Watch : Post Function
+*** NEXT L21 Watch : Post Function [%]
 SCHEDULED: <2026-12-16 Wed>
 :LOGBOOK:
 CLOCK: [2026-12-19 Sat 20:20]--[2026-12-19 Sat 22:27] =>  2:07
 CLOCK: [2026-12-18 Fri 22:10]--[2026-12-18 Fri 22:30] =>  0:20
 :END:
 
-- [ ] Part 1
+- [X] Part 1
 - [ ] Part 2
 ** TODO 学习计算机网络, 备战考试 [3%]
 DEADLINE: <2026-12-28 Mon -3d>

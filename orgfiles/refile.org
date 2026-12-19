@@ -68,4 +68,4 @@ Code is cheap, ideas are scarce, long term persistence aka trust is the rarest r
 CLOCK: [2026-12-19 Sat 17:20]
 :END:
 [2026-12-19 Sat 17:49]
-[[file:~/Documents/workspace/orgfiles/refile.org::*调研 ai 视频][调研 ai 视频]]
+

@@ -3,3 +3,11 @@
 :END:
 #+title: chezmoi 配置
 
+使用 chezmoi 管理本机的 dotfiles, 方便在不同的机器上同步配置文件。
+
+使用 age 作为加密软件, key 放在 =~/.config/chezmoi/key.txt=
+
+* 生成 age 密钥对 
+#+BEGIN_SRC lang
+
+#+END_SRC

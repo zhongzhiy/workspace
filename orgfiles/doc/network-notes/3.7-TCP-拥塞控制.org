@@ -14,9 +14,32 @@ $rate = \frac{Congwindow}{RTT}$
 - Congwindow 的大小由网络的拥塞程度决定, 网络拥塞时减小窗口, 网络不拥塞时增大窗口
   - 超时: Congwin 降为 1MSS, 进入 SS 阶段然后倍增 Congwin, 从而进入 CA 阶段
   - 收到 3 个冗余 ACK: Congwin 降为 Congwin/2, 进入 CA 阶段
-    - SS 阶段: 加倍增加(每个RTT)
+ - SS 阶段: 加倍增加(每个RTT)
     - CA 阶段: 线性增加(每个RTT)
 ** 联合控制方法:
 一次可以发送的字节数 = min(拥塞窗口, 接收方窗口)
 
 这样同时考虑到拥塞控制和流量控制
+* TCP 拥塞控制策略
+- 慢启动
+- AIMD: 线性增, 乘性减少
+- 超时事件后的保守策略
+** TCP 慢启动
+- 刚建立, CongWin = 1 MSS, 每收到一个 ACK, CongWin 增加 1 MSS, 指数级别加速
+
+  | 事件                         | 状态       | TCP发送端行为                                                 | 解释                   |
+  |------------------------------+------------+---------------------------------------------------------------+------------------------|
+  | 以前没有收到ACK的data被ACKed | 慢启动(SS) | CongWin = CongWin + MSS If (CongWin > Threshold) 状态变成“CA” | 每一个RTT CongWin 加倍 |
+  |                              |            |                                                               |                        |
+   
+   以前没有收到 拥塞避 CongWin = CongWin+MSS * 加性增加，每一个RTT对
+ACK的data 免(CA) (MSS/CongWin) CongWin 加一个 1 MSS
+被ACKed
+通过收到3个重 SS or Threshold = CongWin/2, 快速重传，实现乘性的减.
+复的ACK，发现 CA CongWin = Threshold+3, CongWin 没有变成1
+丢失的事件 状态变成“CA' MSS.
+超时 SS or Threshold = CongWin/2, 进入slow start
+CA CongWin = 1 MSS,
+状态变成“SS”
+重复的 ACK SS or 对被ACKed 的segment, 鼾 CongWin and Threshold
+CA 加重复ACK的计数 不变 Transport Layer 3-134

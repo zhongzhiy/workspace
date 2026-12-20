@@ -1,0 +1,5 @@
+:PROPERTIES:
+:ID:       d545527e-6a88-46de-9900-b06510dd95c8
+:END:
+#+title: 原子性
+

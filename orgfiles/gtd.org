@@ -110,11 +110,8 @@ CLOCK: [2026-12-18 Fri 22:10]--[2026-12-18 Fri 22:30] =>  0:20
 
 - [X] Part 1
 - [ ] Part 2
-** TODO 学习计算机网络, 备战考试 [3%]
+** TODO 学习计算机网络, 备战考试 [6%]
 DEADLINE: <2026-12-28 Mon -3d>
-:LOGBOOK:
-:END:
-
 *** DONE 3.5 面向连接的传输：TCP                                    :ARCHIVE:
 SCHEDULED: <2026-12-15 Tue>
 - State "DONE"       from "NEXT"       [2026-12-18 Fri 01:04]
@@ -125,10 +122,17 @@ CLOCK: [2026-12-12 Sat 20:35]--[2026-12-12 Sat 22:54] =>  2:19
 CLOCK: [2026-12-12 Sat 19:53]--[2026-12-12 Sat 19:54] =>  0:01
 :END:
 
-*** NEXT 3.6 拥塞控制原理
+*** DONE 3.6 拥塞控制原理
 SCHEDULED: <2026-12-18 Fri>
-*** TODO 3.7 TCP拥塞
+- State "DONE"       from "NEXT"       [2026-12-20 Sun 15:58]
+:LOGBOOK:
+CLOCK: [2026-12-20 Sun 15:03]--[2026-12-20 Sun 15:58] =>  0:55
+:END:
+*** NEXT 3.7 TCP拥塞
 SCHEDULED: <2026-12-18 Fri>
+:LOGBOOK:
+CLOCK: [2026-12-20 Sun 15:59]--[2026-12-20 Sun 16:40] =>  0:41
+:END:
 *** TODO 4.1导论
 SCHEDULED: <2026-12-19 Sat>
 *** TODO 4.2 路由器组成

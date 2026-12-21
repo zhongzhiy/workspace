@@ -2,4 +2,9 @@
 :ID:       840f4e8e-952a-4d68-87ec-896d4d2eb652
 :END:
 #+title: note
+* 作笔记的误区
+- [[id:7c17337a-efb3-41df-8625-ea6ad6fd66d0][记录过多笔记]]
+- [[id:4da8aa4c-360c-4df3-9577-0bc42c8ef56d][内容过多]]
+- 
+
 

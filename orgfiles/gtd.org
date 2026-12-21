@@ -8,18 +8,19 @@
 #+STARTUP:content
 
 * project
-** TODO [#A] 学习 go 初级工程师训练营 [100%]
+** TODO [#A] 学习 go 初级工程师训练营 [55%]
 #+BEGIN: clocktable :scope subtree :maxlevel 3
-#+CAPTION: Clock summary at [2026-12-18 Fri 21:28]
+#+CAPTION: Clock summary at [2026-12-21 Mon 23:43]
 | Headline                                     | Time  |       |      |
 |----------------------------------------------+-------+-------+------|
-| *Total time*                                   | *19:26* |       |      |
+| *Total time*                                   | *23:36* |       |      |
 |----------------------------------------------+-------+-------+------|
-| \_  学习 go 初级工程师训练营 [80%]           |       | 19:26 |      |
+| \_  学习 go 初级工程师训练营 [100%]          |       | 23:36 |      |
 | \_    L17 Watch : Wechat API [100%]          |       |       | 3:48 |
 | \_    L18 Watch : Integate Config module...  |       |       | 3:59 |
 | \_    L19 Watch : Integrate log module(1)... |       |       | 3:24 |
-| \_    L20 Watch : Integrateate log...        |       |       | 8:15 |
+| \_    L20 Watch : Integrateate log...        |       |       | 8:58 |
+| \_    L21 Watch : Post Function [100%]       |       |       | 3:27 |
 #+END:
 :PROPERTIES:
 :CATEGORY: GO
@@ -101,17 +102,20 @@ CLOCK: [2026-12-16 Wed 22:46]--[2026-12-17 Thu 01:54] =>  3:08
 :END:
 - [X] Part 1
 - [X] Part 2
-*** DONE L21 Watch : Post Function [100%]
+*** NEXT L21 Watch : Post Function [100%]
 SCHEDULED: <2026-12-16 Wed>
-- State "DONE"       from "NEXT"       [2026-12-21 Mon 23:43]
 :LOGBOOK:
 CLOCK: [2026-12-21 Mon 22:43]--[2026-12-21 Mon 23:43] =>  1:00
 CLOCK: [2026-12-19 Sat 20:20]--[2026-12-19 Sat 22:27] =>  2:07
 CLOCK: [2026-12-18 Fri 22:10]--[2026-12-18 Fri 22:30] =>  0:20
 :END:
-
 - [X] Part 1
 - [X] Part 2
+**** 动手实现
+*** TODO L22 Watch : Post Function 2 [%]
+*** TODO L23 Watch : Post Imcrease Function 1 [%]
+*** TODO L24 Watch : Post Imcrease Function 2 [%]
+*** TODO L25 Watch : interface check and cache [%]
 ** TODO 学习计算机网络, 备战考试 [12%]
 DEADLINE: <2026-12-28 Mon -3d>
 *** DONE 3.5 面向连接的传输：TCP                                    :ARCHIVE:

@@ -26,3 +26,8 @@ $rate = \frac{Congwindow}{RTT}$
 - 超时事件后的保守策略
 ** TCP 慢启动
 - 刚建立, CongWin = 1 MSS, 每收到一个 ACK, CongWin 增加 1 MSS, 指数级别加速
+** TCP 公平性
+两个主机分享一个瓶颈带宽, 基本是公平的
+
+两个带宽最开始是不公平的, 但是会逐渐收敛到公平的状态
+[[file:diagrams/sketch-20261221-183510.png]]

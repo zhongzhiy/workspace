@@ -110,7 +110,7 @@ CLOCK: [2026-12-18 Fri 22:10]--[2026-12-18 Fri 22:30] =>  0:20
 
 - [X] Part 1
 - [ ] Part 2
-** TODO 学习计算机网络, 备战考试 [9%]
+** TODO 学习计算机网络, 备战考试 [12%]
 DEADLINE: <2026-12-28 Mon -3d>
 *** DONE 3.5 面向连接的传输：TCP                                    :ARCHIVE:
 SCHEDULED: <2026-12-15 Tue>
@@ -138,10 +138,17 @@ SCHEDULED: <2026-12-18 Fri>
 CLOCK: [2026-12-21 Mon 18:26]--[2026-12-21 Mon 18:51] =>  0:25
 CLOCK: [2026-12-20 Sun 15:59]--[2026-12-20 Sun 16:40] =>  0:41
 :END:
-*** NEXT 4.1导论
+*** DONE 4.1导论
 SCHEDULED: <2026-12-19 Sat>
-*** TODO 4.2 路由器组成
+- State "DONE"       from "NEXT"       [2026-12-21 Mon 19:19]
+:LOGBOOK:
+CLOCK: [2026-12-21 Mon 18:57]--[2026-12-21 Mon 19:19] =>  0:22
+:END:
+*** NEXT 4.2 路由器组成
 SCHEDULED: <2026-12-19 Sat>
+:LOGBOOK:
+CLOCK: [2026-12-21 Mon 19:20]--[2026-12-21 Mon 19:44] =>  0:24
+:END:
 *** TODO 4.3 IP Internet Protocol
 SCHEDULED: <2026-12-20 Sun>
 *** TODO 4.4 通用转发和SDN
@@ -172,17 +179,19 @@ SCHEDULED: <2026-12-20 Sun>
 *** TODO 9.2 命名数据网络（上）
 *** TODO 9.3 命名数据网络（下）
 ** NEXT 练习钢琴, 备战考试 [50%]
-DEADLINE: <2026-12-29 Tue 12:20 -3d> SCHEDULED: <2026-12-19 Sat 19:00-21:00 +1d>
+DEADLINE: <2026-12-29 Tue 12:20 -3d> SCHEDULED: <2026-12-20 Sun 19:00-21:00 +1d>
 :PROPERTIES:
 :STYLE:    habit
 :REPEAT_TO_STATE: NEXT
-:LAST_REPEAT: [2026-12-18 Fri 15:32]
+:LAST_REPEAT: [2026-12-21 Mon 21:14]
 :END:
+- State "DONE"       from "NEXT"       [2026-12-21 Mon 21:14]
 - State "DONE"       from "NEXT"       [2026-12-18 Fri 15:32]
 - State "DONE"       from "NEXT"       [2026-12-17 Thu 21:25]
 - State "DONE"       from "NEXT"       [2026-12-16 Wed 21:23]
 - State "DONE"       from "NEXT"       [2026-12-15 Tue 22:56]
 :LOGBOOK:
+CLOCK: [2026-12-21 Mon 20:14]--[2026-12-21 Mon 21:00] =>  0:46
 CLOCK: [2026-12-17 Thu 19:40]--[2026-12-17 Thu 21:10] =>  1:30
 CLOCK: [2026-12-17 Thu 19:32]--[2026-12-17 Thu 21:25] =>  1:53
 CLOCK: [2026-12-16 Wed 19:52]--[2026-12-16 Wed 21:18] => 1:26
@@ -232,6 +241,7 @@ SCHEDULED: <2026-12-20 Sun .+1w>
 :REPEAT_TO_STATE: NEXT
 :END:
 ** NEXT 冥想 30 min
+SCHEDULED: <2026-12-21 Mon ++1d>
 :PROPERTIES:
 :REPEAT_TO_STATE: NEXT
 :STYLE:    habit

@@ -8,7 +8,7 @@
 #+STARTUP:content
 
 * project
-** TODO [#A] 学习 go 初级工程师训练营 [80%]
+** TODO [#A] 学习 go 初级工程师训练营 [100%]
 #+BEGIN: clocktable :scope subtree :maxlevel 3
 #+CAPTION: Clock summary at [2026-12-18 Fri 21:28]
 | Headline                                     | Time  |       |      |
@@ -101,15 +101,17 @@ CLOCK: [2026-12-16 Wed 22:46]--[2026-12-17 Thu 01:54] =>  3:08
 :END:
 - [X] Part 1
 - [X] Part 2
-*** NEXT L21 Watch : Post Function [%]
+*** DONE L21 Watch : Post Function [100%]
 SCHEDULED: <2026-12-16 Wed>
+- State "DONE"       from "NEXT"       [2026-12-21 Mon 23:43]
 :LOGBOOK:
+CLOCK: [2026-12-21 Mon 22:43]--[2026-12-21 Mon 23:43] =>  1:00
 CLOCK: [2026-12-19 Sat 20:20]--[2026-12-19 Sat 22:27] =>  2:07
 CLOCK: [2026-12-18 Fri 22:10]--[2026-12-18 Fri 22:30] =>  0:20
 :END:
 
 - [X] Part 1
-- [ ] Part 2
+- [X] Part 2
 ** TODO 学习计算机网络, 备战考试 [12%]
 DEADLINE: <2026-12-28 Mon -3d>
 *** DONE 3.5 面向连接的传输：TCP                                    :ARCHIVE:

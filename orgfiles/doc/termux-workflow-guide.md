@@ -8,7 +8,7 @@
 
 | 用途 | 手机端生效路径 | Chezmoi 源码路径 | 说明 |
 |---|---|---|---|
-| 一键分享剪藏 | `~/bin/termux-url-opener` | `bin/executable_termux-url-opener` | 安卓任意 App 分享到 Termux 自动写入 `~/org/refile.org` |
+| 一键分享剪藏 | `~/bin/termux-url-opener` & `~/bin/termux-file-editor` | `bin/executable_termux-*` | 分享链接或文本/文件到 Termux 自动写入 `~/org/refile.org`（`.org` 直接用 `nvim` 打开） |
 | 原生弹窗快记 | `~/.local/bin/termux-capture` | `dot_local/bin/executable_termux-capture` | 调用 `termux-dialog` 弹窗输入并写入 `~/org/refile.org` |
 | Workspace Git 同步 | `~/.local/bin/termux-orgsync` | `dot_local/bin/executable_termux-orgsync` | 带锁、自动 commit + rebase + push |
 | 桌面通知兼容层 | `~/.local/bin/notify-send` | `dot_local/bin/executable_notify-send` | 对接 `termux-notification`，让 `org.nvim` 番茄钟发安卓通知 |
@@ -23,21 +23,23 @@
 
 ### 1. 怎么用
 1. 在浏览器、微信、Telegram、知乎等任意 App 中点 **分享** → 选择 **Termux**。
-2. Termux 会自动把分享的链接或文本传给 `~/bin/termux-url-opener`，无需进入终端交互：
-   - **分享的是网页链接（`http://` / `https://`）**：自动尝试抓取网页 `<title>`（3 秒超时兜底），格式化为：
+2. Termux 会按分享内容类型自动分发给两个入口（均无需终端交互）：
+   - **纯链接（`http://` / `https://`）** → `~/bin/termux-url-opener`：自动尝试抓取网页 `<title>`（3 秒超时兜底），格式化为：
      ```org
      * TODO [[https://example.com][网页标题]] :CLIP:
      [2026-12-23 Wed 01:45]
      ```
-   - **分享的是纯文本或多行摘录**：首行作为标题，正文放进引用块：
-     ```org
-     * TODO 摘录首行... :CLIP:
-     [2026-12-23 Wed 01:45]
+   - **纯文本摘录或文件** → `~/bin/termux-file-editor`：
+     - 普通文本/多行摘录自动转发给剪藏脚本，首行作为标题，正文放进引用块：
+       ```org
+       * TODO 摘录首行... :CLIP:
+       [2026-12-23 Wed 01:45]
 
-     #+begin_quote
-     完整摘录内容
-     #+end_quote
-     ```
+       #+begin_quote
+       完整摘录内容
+       #+end_quote
+       ```
+     - 若分享的是 `.org` 文件，直接用 `nvim` 打开；若分享图片/PDF 等二进制文件，则自动在 `refile.org` 记录一条 `[[file:...]]` 链接。
 3. 写入完成后自动弹出安卓系统通知 **「Org 已剪藏」**。
 
 ### 2. 如何自定义格式

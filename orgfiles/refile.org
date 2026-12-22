@@ -49,6 +49,12 @@ Code is cheap, ideas are scarce, long term persistence aka trust is the rarest r
 [2026-12-18 Fri 15:52]
 * NEXT 给手机安装发行版
 :LOGBOOK:
-CLOCK: [2026-12-21 Mon 21:16]
+CLOCK: [2026-12-21 Mon 21:16]--[2026-12-21 Mon 22:43] =>  1:27
 :END:
 [2026-12-21 Mon 00:00]
+* TODO 给手机终端安装桌面
+[2026-12-22 Tue 14:09]
+[[file:~/Documents/workspace/orgfiles/gtd.org::*动手实现][动手实现]]
+* TODO 买个键盘
+[2026-12-22 Tue 14:10]
+[[file:~/Documents/workspace/orgfiles/gtd.org::*动手实现][动手实现]]

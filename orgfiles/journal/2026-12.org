@@ -124,5 +124,48 @@ Android 内核 (Linux 6.6 aarch64)
 #+END_example
 *** 步骤:
 - 下载镜像 =ArchLinuxARM-aarch64-latest.tar.gz=, 解压到 =/打他/local/arch=
-- 
+- 安装 =ruri= 
+  #+BEGIN_SRC sh
+  bash -c "$(curl -sL https://get.ruri.zip/ruri)"
+chmod +x ruri
+mv ruri "$PREFIX/bin/"
+  #+END_SRC
+- 使用 =ruri= 启动 =Arch=:
+  #+BEGIN_SRC sh
+  ruri -v
+  tsudo env -u LD_PRELOAD ruri -u \
+  -m /data/data/com.termux/files/usr/tmp /tmp \
+  -m /sdcard /mnt/sdcard \
+  /data/local/arch /bin/bash --login
+  #+END_SRC
+  (说明：-u 开启 unshare 命名空间隔离，退出后自动清理挂载点；env -u LD_PRELOAD 防止 Termux 的预加载库干扰 Arch 里的 glibc。)
+*** 解决 Android 内核的两个特有坑（必做）
+1. 联网权限（aid_inet 组）：
+  Android 内核默认启用 =CONFIG_ANDROID_PARANOID_NETWORK=, 只有属于 =GID 3003= 的进程才允许创建网络 =socket=. 在 Arch 里建完普通用户后必须执行：
+  #+begin_src sh
+  groupadd -g 3003 aid_inet
+  groupadd -g 3004 aid_net_raw
+  usermod -aG aid_inet,aid_net_raw <你的用户名>
+  #+end_src
+  然后手动写入 =/etc/resolv.conf=（如 =nameserver 223.5.5.5= ），不要用 =systemd-resolved= (=chroot= 里没有 =systemd PID 1= )。
+2. 初始化 pacman：
+   #+begin_src sh
+  pacman-key --init
+  pacman-key --populate archlinuxarm
+  # 把 /etc/pacman.d/mirrorlist 换成清华/中科大 archlinuxarm 源
+  pacman -Syu
+  #+end_src
+-----
 *** 使用 tsu 提权
+*** 使用 X11 桌面
+**** 启动 X11
+#+BEGIN_SRC sh
+termux-x11 :0 & # 启动 x11 server 使用 :0 显示器
+#+END_SRC
+**** arch 侧
+#+BEGIN_SRC sh
+  export DISPLAY=:0 # 转发音频和视频
+  export PULSE_SERVER=127.0.0.1
+#+END_SRC
+
+

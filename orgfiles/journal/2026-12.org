@@ -106,3 +106,23 @@ tland-wmi-troubleshooting.md][修改总结]]
 :CREATED:  20261221
 :END:
 ** 18:22 今天在床上玩了一下午手机, 就刷视频, 仿佛被吞噬了一样, 无法停止, 这就是算法, 被算法剥夺注意力, 自控力后的样子
+* Tuesday, 2026-12-22
+:PROPERTIES:
+:CREATED:  20261222
+:END:
+** 23:53 给手机安装 arch
+在已 Root（KernelSU）的 Android 手机上用 chroot 跑 Arch Linux ARM + Termux:X11 跑桌面架构:
+#+BEGIN_example 
+Android 内核 (Linux 6.6 aarch64)
+ ├── Termux (Android 侧)
+ │    ├── Termux:X11 App（高帧率原生 X Server，监听 /tmp/.X11-unix/X0）
+ │    └── PulseAudio（音频服务，监听 127.0.0.1）
+ └── Arch Linux ARM (chroot / ruri 容器，位于 /data/local/arch)
+      ├── 共享 Termux 的 tmp 目录 → DISPLAY=:0 直连画面
+      ├── PULSE_SERVER=127.0.0.1 → 直连音频
+      └── 完整 glibc + pacman + 桌面/CLI 工具（XFCE / i3 / Firefox / VS Code 等）
+#+END_example
+*** 步骤:
+- 下载镜像 =ArchLinuxARM-aarch64-latest.tar.gz=, 解压到 =/打他/local/arch=
+- 
+*** 使用 tsu 提权

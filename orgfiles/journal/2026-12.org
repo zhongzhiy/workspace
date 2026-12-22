@@ -168,4 +168,3 @@ termux-x11 :0 & # 启动 x11 server 使用 :0 显示器
   export PULSE_SERVER=127.0.0.1
 #+END_SRC
 
-

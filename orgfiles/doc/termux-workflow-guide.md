@@ -152,6 +152,8 @@ cat $PREFIX/tmp/termux-orgsync.log
 - `ox`：启动 `termux-x11` + `XFCE4` 桌面，退出桌面自动清理进程和锁文件
 - `brc`：编辑手机专属 Bash 配置（`~/.config/bash/termux.bash`）
 - `chezmoi update`：从 GitHub 拉取最新三端配置
+- `mus+ + Q/K` 隐藏显示按键栏
+- `mus+ + E` `ESC`
 
 ### 2. 避坑提醒
 1. **手机专属 Shell 配置写在 `~/.config/bash/termux.bash`**，不要写在 `~/.bashrc` 末尾（`~/.bashrc` 在手机上读完头部就会跳进 `termux.bash` 并 `return`）。

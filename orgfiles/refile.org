@@ -47,9 +47,8 @@ Code is cheap, ideas are scarce, long term persistence aka trust is the rarest r
 
 * TODO [[https://emacs-china.org/t/topic/5355/7][重新思考了一下 orgmode 文学编程 - Org-mode - Emacs China]] :CLIP:
 [2026-12-18 Fri 15:52]
-* CANCELLED 给手机安装发行版                                      :CANCELLED:
-- State "CANCELLED"  from "NEXT"       [2026-12-22 Tue 16:10] \\
-  不用, 够了
+* DONE 给手机安装发行版
+- State "DONE"       from "NEXT"       [2026-12-23 Wed 01:50]
 :LOGBOOK:
 CLOCK: [2026-12-21 Mon 21:16]--[2026-12-21 Mon 22:43] =>  1:27
 :END:
@@ -61,3 +60,8 @@ CLOCK: [2026-12-21 Mon 21:16]--[2026-12-21 Mon 22:43] =>  1:27
 - State "DONE"       from "NEXT"       [2026-12-22 Tue 16:10]
 [2026-12-22 Tue 14:10]
 [[file:~/Documents/workspace/orgfiles/gtd.org::*动手实现][动手实现]]
+* TODO https://mp.weixin.qq.com/s/IBp2dJE1UBAGzW90O4fdsQ :CLIP:
+[2026-12-23 Wed 01:52]
+
+* TODO tototot
+[2026-12-23 Wed 01:56]

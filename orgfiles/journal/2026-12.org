@@ -111,6 +111,8 @@ tland-wmi-troubleshooting.md][修改总结]]
 :CREATED:  20261222
 :END:
 ** 23:53 给手机安装 arch
+- Note taken on [2026-12-23 Wed 01:44] \\
+  搞到现在...
 在已 Root（KernelSU）的 Android 手机上用 chroot 跑 Arch Linux ARM + Termux:X11 跑桌面架构:
 #+BEGIN_example 
 Android 内核 (Linux 6.6 aarch64)

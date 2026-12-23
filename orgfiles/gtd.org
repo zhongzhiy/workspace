@@ -10,17 +10,17 @@
 * project
 ** TODO [#A] 学习 go 初级工程师训练营 [55%]
 #+BEGIN: clocktable :scope subtree :maxlevel 3
-#+CAPTION: Clock summary at [2026-12-21 Mon 23:43]
-| Headline                                     | Time  |       |      |
-|----------------------------------------------+-------+-------+------|
-| *Total time*                                   | *23:36* |       |      |
-|----------------------------------------------+-------+-------+------|
-| \_  学习 go 初级工程师训练营 [100%]          |       | 23:36 |      |
-| \_    L17 Watch : Wechat API [100%]          |       |       | 3:48 |
-| \_    L18 Watch : Integate Config module...  |       |       | 3:59 |
-| \_    L19 Watch : Integrate log module(1)... |       |       | 3:24 |
-| \_    L20 Watch : Integrateate log...        |       |       | 8:58 |
-| \_    L21 Watch : Post Function [100%]       |       |       | 3:27 |
+#+CAPTION: Clock summary at [2026-12-23 Wed 16:28]
+| Headline                                     | Time    |         |      |
+|----------------------------------------------+---------+---------+------|
+| *Total time*                                   | *1d 3:22* |         |      |
+|----------------------------------------------+---------+---------+------|
+| \_  学习 go 初级工程师训练营 [55%]           |         | 1d 3:22 |      |
+| \_    L17 Watch : Wechat API [100%]          |         |         | 3:48 |
+| \_    L18 Watch : Integate Config module...  |         |         | 3:59 |
+| \_    L19 Watch : Integrate log module(1)... |         |         | 3:24 |
+| \_    L20 Watch : Integrateate log...        |         |         | 8:58 |
+| \_    L21 Watch : Post Function [100%]       |         |         | 7:13 |
 #+END:
 :PROPERTIES:
 :CATEGORY: GO
@@ -75,9 +75,6 @@ CLOCK: [2026-12-14 Mon 23:37]--[2026-12-14 Mon 23:40] =>  0:03
 :END:
 - [X] Part 1
 - [X] Part 2
-
-**** NEXT L19: Part 1
-**** TODO L19: Part 2
 *** DONE L20 Watch : Integrateate log module(2) [100%]              :ARCHIVE:
 #+BEGIN: clocktable :scope subtree 
 #+CAPTION: Clock summary at [2026-12-18 Fri 22:15]
@@ -204,7 +201,6 @@ DEADLINE: <2026-12-29 Tue 12:20 -3d> SCHEDULED: <2026-12-20 Sun 19:00-21:00 +1d>
 - State "DONE"       from "NEXT"       [2026-12-15 Tue 22:56]
 :LOGBOOK:
 CLOCK: [2026-12-21 Mon 20:14]--[2026-12-21 Mon 21:00] =>  0:46
-CLOCK: [2026-12-17 Thu 19:40]--[2026-12-17 Thu 21:10] =>  1:30
 CLOCK: [2026-12-17 Thu 19:32]--[2026-12-17 Thu 21:25] =>  1:53
 CLOCK: [2026-12-16 Wed 19:52]--[2026-12-16 Wed 21:18] => 1:26
 CLOCK: [2026-12-14 Mon 19:21]--[2026-12-14 Mon 21:01] => 1:40

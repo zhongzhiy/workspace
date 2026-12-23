@@ -110,6 +110,7 @@ CLOCK: [2026-12-18 Fri 22:10]--[2026-12-18 Fri 22:30] =>  0:20
 - [X] Part 2
 **** 动手实现
 :LOGBOOK:
+CLOCK: [2026-12-23 Wed 17:05]--[2026-12-23 Wed 17:30] =>  0:25
 CLOCK: [2026-12-22 Tue 22:59]--[2026-12-22 Tue 23:46] =>  0:47
 CLOCK: [2026-12-22 Tue 18:58]--[2026-12-22 Tue 19:49] =>  0:51
 CLOCK: [2026-12-22 Tue 15:17]--[2026-12-22 Tue 17:02] =>  1:45
@@ -210,6 +211,9 @@ CLOCK: [2026-12-15 Tue 20:38]--[2026-12-15 Tue 21:14] =>  0:36
 - [ ] 弦子舞
 
 ** TODO 备考编译原理
+** NEXT 写 *时间民族音乐* 讲稿和 PPT
+SCHEDULED: <2026-12-24 Thu>
+[[https://www.bilibili.com/video/BV1dy4y1M7cE/?trackid=web_related_0.router-related-2479604-9kkcc.1798024934107.105&vd_source=953ed9c88ca9a2031bf250a5919089bc][管风琴]]
 * habit
 ** NEXT Anki 复习
 SCHEDULED: <2026-12-17 Thu .+1d>

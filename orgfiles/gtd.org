@@ -102,6 +102,7 @@ CLOCK: [2026-12-16 Wed 22:46]--[2026-12-17 Thu 01:54] =>  3:08
 *** NEXT L21 Watch : Post Function [100%]
 SCHEDULED: <2026-12-16 Wed>
 :LOGBOOK:
+CLOCK: [2026-12-23 Wed 21:43]--[2026-12-23 Wed 22:12] =>  0:29
 CLOCK: [2026-12-21 Mon 22:43]--[2026-12-21 Mon 23:43] =>  1:00
 CLOCK: [2026-12-19 Sat 20:20]--[2026-12-19 Sat 22:27] =>  2:07
 CLOCK: [2026-12-18 Fri 22:10]--[2026-12-18 Fri 22:30] =>  0:20
@@ -161,8 +162,11 @@ SCHEDULED: <2026-12-19 Sat>
 CLOCK: [2026-12-23 Wed 19:47]--[2026-12-23 Wed 20:09] =>  0:22
 CLOCK: [2026-12-21 Mon 19:20]--[2026-12-21 Mon 19:44] =>  0:24
 :END:
-*** TODO 4.3 IP Internet Protocol
+*** NEXT 4.3 IP Internet Protocol
 SCHEDULED: <2026-12-20 Sun>
+:LOGBOOK:
+CLOCK: [2026-12-23 Wed 23:34]--[2026-12-24 Thu 00:59] =>  1:25
+:END:
 *** TODO 4.4 通用转发和SDN
 *** TODO 5.1 导论
 *** TODO 5.2 路由选择算法
@@ -252,10 +256,12 @@ CLOCK: [2026-12-16 Wed 00:33]--[2026-12-16 Wed 01:34] =>  1:01
 使用 =reset_checkbox_state_subtree= 清空
 
 ** NEXT 每周 review GTD
-SCHEDULED: <2026-12-20 Sun .+1w>
+SCHEDULED: <2026-12-30 Wed .+1w>
 :PROPERTIES:
 :REPEAT_TO_STATE: NEXT
+:LAST_REPEAT: [2026-12-23 Wed 23:34]
 :END:
+- State "DONE"       from "NEXT"       [2026-12-23 Wed 23:34]
 ** NEXT 冥想 30 min
 SCHEDULED: <2026-12-21 Mon ++1d>
 :PROPERTIES:

@@ -245,3 +245,7 @@ tree -L 2 --noreport ~/Work/tries/2026-11-17-webook/note
 ** 必须缩进的情况
 - 嵌套子列表(一般两个空格)
 - 挂在列表内部的多段正文 / 代码块 / 图片(必须缩进到列表正文的起始位置)
+* Q: 带 refile 日程
+=<leader>oad=
+使用 =r= =refile=
+或按 =m= 批量标记 + =B= 批量移动/归档

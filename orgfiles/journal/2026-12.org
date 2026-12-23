@@ -169,4 +169,9 @@ termux-x11 :0 & # 启动 x11 server 使用 :0 显示器
   export DISPLAY=:0 # 转发音频和视频
   export PULSE_SERVER=127.0.0.1
 #+END_SRC
+* Wednesday, 2026-12-23
+:PROPERTIES:
+:CREATED:  20261223
+:END:
+** 14:57 终于会用 =chezmoi= 来同步和修改配置了， 把宿舍的电脑也配置上来， 我的折叠键盘也到了， 还挺好看的
 

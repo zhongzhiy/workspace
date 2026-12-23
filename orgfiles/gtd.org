@@ -120,7 +120,7 @@ CLOCK: [2026-12-22 Tue 14:08]--[2026-12-22 Tue 14:31] =>  0:23
 *** TODO L23 Watch : Post Imcrease Function 1 [%]
 *** TODO L24 Watch : Post Imcrease Function 2 [%]
 *** TODO L25 Watch : interface check and cache [%]
-** TODO 学习计算机网络, 备战考试 [12%]
+** TODO 学习计算机网络, 备战考试 [15%]
 DEADLINE: <2026-12-28 Mon -3d>
 *** DONE 3.5 面向连接的传输：TCP                                    :ARCHIVE:
 SCHEDULED: <2026-12-15 Tue>
@@ -154,9 +154,11 @@ SCHEDULED: <2026-12-19 Sat>
 :LOGBOOK:
 CLOCK: [2026-12-21 Mon 18:57]--[2026-12-21 Mon 19:19] =>  0:22
 :END:
-*** NEXT 4.2 路由器组成
+*** DONE 4.2 路由器组成
 SCHEDULED: <2026-12-19 Sat>
+- State "DONE"       from "NEXT"       [2026-12-23 Wed 19:47]
 :LOGBOOK:
+CLOCK: [2026-12-23 Wed 19:47]--[2026-12-23 Wed 20:09] =>  0:22
 CLOCK: [2026-12-21 Mon 19:20]--[2026-12-21 Mon 19:44] =>  0:24
 :END:
 *** TODO 4.3 IP Internet Protocol
@@ -215,6 +217,7 @@ CLOCK: [2026-12-15 Tue 20:38]--[2026-12-15 Tue 21:14] =>  0:36
 ** NEXT 写 *时间民族音乐* 讲稿和 PPT
 SCHEDULED: <2026-12-24 Thu>
 [[https://www.bilibili.com/video/BV1dy4y1M7cE/?trackid=web_related_0.router-related-2479604-9kkcc.1798024934107.105&vd_source=953ed9c88ca9a2031bf250a5919089bc][管风琴]]
+[[https://www.bilibili.com/video/BV1awRGYaEDP/?vd_source=953ed9c88ca9a2031bf250a5919089bc][配乐]]
 * habit
 ** NEXT Anki 复习
 SCHEDULED: <2026-12-17 Thu .+1d>

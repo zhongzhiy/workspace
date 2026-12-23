@@ -3,34 +3,6 @@
 #+SEQ_TODO: TODO(t) NEXT(n) | DONE(d!)
 #+SEQ_TODO: WAITING(w@/!) HOLD(h@/!) | CANCELLED(c@)
 #+FILETAGS: refile
-* DONE 借书 时间民族音乐  
-DEADLINE: <2026-12-16 Wed 13:30>
-
-- State "DONE"       from "TODO"       [2026-12-16 Wed 14:36]
-[2026-12-15 Tue 00:00]
-
-* NEXT 搞用 ai 写小说
-:LOGBOOK:
-CLOCK: [2026-12-17 Thu 17:24]--[2026-12-17 Thu 17:27] =>  0:03
-:END:
-
-[2026-12-15 Tue 00:00]
-* TODO 不入流的文体｜关于「盘古之白」和「直角引号」 | ed :CLIP:
-[2026-12-16 Wed 15:35]
-https://eddy.lu/posts/pangu/#%e4%b8%ba%e4%bb%80%e4%b9%88%e6%88%91%e8%a6%81%e5%86%99%e8%bf%99%e7%af%87%e6%97%a0%e8%81%8a%e7%9a%84%e6%96%87%e7%ab%a0
-
-#+begin_quote
-随着创作者经济的兴起和区块链技术的催化，任何人都可以 permissionless 的自由创作属于他们的狗屎（包括本 blog）。至此，新时代的中文世界的网络文体再无约束，因为大陆人有一套自己的标点符号规则，而台湾也有其延续至今的规则，任何一套规则再无「对错」之分，因
-#+end_quote
-* DONE 阅读 org 卡片                                            :org:
-- State "DONE"       from "NEXT"       [2026-12-17 Thu 15:36]
-- Note taken on [2026-12-16 Wed 22:19] \\
-  感觉没干什么, 时间过得好快
-:LOGBOOK:
-CLOCK: [2026-12-16 Wed 21:31]--[2026-12-16 Wed 22:16] =>  0:45
-:END:
-[2026-12-16 Wed 21:31]
-
 * TODO Romacs: Emacs in Rust, 180x Faster and Finally Multi-threaded | Hacker News :CLIP:
 [2026-12-18 Fri 01:57]
 https://news.ycombinator.com/item?id=50823234
@@ -47,19 +19,5 @@ Code is cheap, ideas are scarce, long term persistence aka trust is the rarest r
 
 * TODO [[https://emacs-china.org/t/topic/5355/7][重新思考了一下 orgmode 文学编程 - Org-mode - Emacs China]] :CLIP:
 [2026-12-18 Fri 15:52]
-* DONE 给手机安装发行版
-- State "DONE"       from "NEXT"       [2026-12-23 Wed 01:50]
-:LOGBOOK:
-CLOCK: [2026-12-21 Mon 21:16]--[2026-12-21 Mon 22:43] =>  1:27
-:END:
-[2026-12-21 Mon 00:00]
-* DONE 给手机终端安装桌面
-- State "DONE"       from "NEXT"       [2026-12-23 Wed 02:10]
-[2026-12-22 Tue 14:09]
-* DONE 买个键盘
-- State "DONE"       from "NEXT"       [2026-12-22 Tue 16:10]
-[2026-12-22 Tue 14:10]
-[[file:~/Documents/workspace/orgfiles/gtd.org::*动手实现][动手实现]]
-[2026-12-23 Wed 01:52]
 * TODO [[https://blog.effie.co/%E5%8F%A6%E7%B1%BB%E6%88%90%E7%98%BE%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E7%94%9F%E4%BA%A7%E5%8A%9B%E8%89%B2%E6%83%85/][另类成瘾（二）：生产力色情 – Effie Blog]] :CLIP:
 [2026-12-23 Wed 16:31]

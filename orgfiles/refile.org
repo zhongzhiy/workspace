@@ -1,8 +1,0 @@
-#+TITLE: refile
-#+AUTHOR: zhiyong zhong
-#+SEQ_TODO: TODO(t) NEXT(n) | DONE(d!)
-#+SEQ_TODO: WAITING(w@/!) HOLD(h@/!) | CANCELLED(c@)
-#+FILETAGS: :REFILE:
-
-*高频清理*
-

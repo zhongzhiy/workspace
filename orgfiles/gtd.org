@@ -8,7 +8,7 @@
 #+STARTUP:content
 
 * project
-** TODO [#A] 学习 go 初级工程师训练营 [55%]
+** TODO [#A] 学习 go 初级工程师训练营 [44%]
 #+BEGIN: clocktable :scope subtree :maxlevel 3
 #+CAPTION: Clock summary at [2026-12-23 Wed 16:28]
 | Headline                                     | Time    |         |      |
@@ -100,7 +100,7 @@ CLOCK: [2026-12-16 Wed 22:46]--[2026-12-17 Thu 01:54] =>  3:08
 - [X] Part 1
 - [X] Part 2
 *** NEXT L21 Watch : Post Function [100%]
-SCHEDULED: <2026-12-16 Wed>
+DEADLINE: <2026-12-24 Thu> SCHEDULED: <2026-12-16 Wed>
 :LOGBOOK:
 CLOCK: [2026-12-23 Wed 21:43]--[2026-12-23 Wed 22:12] =>  0:29
 CLOCK: [2026-12-21 Mon 22:43]--[2026-12-21 Mon 23:43] =>  1:00
@@ -117,11 +117,12 @@ CLOCK: [2026-12-22 Tue 18:58]--[2026-12-22 Tue 19:49] =>  0:51
 CLOCK: [2026-12-22 Tue 15:17]--[2026-12-22 Tue 17:02] =>  1:45
 CLOCK: [2026-12-22 Tue 14:08]--[2026-12-22 Tue 14:31] =>  0:23
 :END:
-*** TODO L22 Watch : Post Function 2 [%]
+*** NEXT L22 Watch : Post Function 2 [%]
+SCHEDULED: <2026-12-25 Fri>
 *** TODO L23 Watch : Post Imcrease Function 1 [%]
 *** TODO L24 Watch : Post Imcrease Function 2 [%]
 *** TODO L25 Watch : interface check and cache [%]
-** TODO 学习计算机网络, 备战考试 [15%]
+** TODO 学习计算机网络, 备战考试 [18%]
 DEADLINE: <2026-12-28 Mon -3d>
 *** DONE 3.5 面向连接的传输：TCP                                    :ARCHIVE:
 SCHEDULED: <2026-12-15 Tue>
@@ -162,15 +163,21 @@ SCHEDULED: <2026-12-19 Sat>
 CLOCK: [2026-12-23 Wed 19:47]--[2026-12-23 Wed 20:09] =>  0:22
 CLOCK: [2026-12-21 Mon 19:20]--[2026-12-21 Mon 19:44] =>  0:24
 :END:
-*** NEXT 4.3 IP Internet Protocol
-SCHEDULED: <2026-12-20 Sun>
+*** DONE 4.3 IP Internet Protocol
+DEADLINE: <2026-12-24 Thu 14:45> SCHEDULED: <2026-12-20 Sun>
+- State "DONE"       from "NEXT"       [2026-12-24 Thu 14:59]
 :LOGBOOK:
+CLOCK: [2026-12-24 Thu 13:45]--[2026-12-24 Thu 15:00] =>  1:15
 CLOCK: [2026-12-23 Wed 23:34]--[2026-12-24 Thu 00:59] =>  1:25
 :END:
 *** TODO 4.4 通用转发和SDN
+DEADLINE: <2026-12-24 Thu 15:30> SCHEDULED: <2026-12-24 Thu>
 *** TODO 5.1 导论
+SCHEDULED: <2026-12-24 Thu>
 *** TODO 5.2 路由选择算法
+SCHEDULED: <2026-12-24 Thu>
 *** TODO 5.3 自治系统内部的路由选择
+SCHEDULED: <2026-12-25 Fri>
 *** TODO 5.4 ISP之间的路由选择：BGP
 *** TODO 5.5 SDN控制平面
 *** TODO 5.6 总结

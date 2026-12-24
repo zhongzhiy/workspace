@@ -40,3 +40,12 @@ Code is cheap, ideas are scarce, long term persistence aka trust is the rarest r
 [2026-12-18 Fri 15:52]
 * TODO [[https://blog.effie.co/%E5%8F%A6%E7%B1%BB%E6%88%90%E7%98%BE%EF%BC%88%E4%BA%8C%EF%BC%89%EF%BC%9A%E7%94%9F%E4%BA%A7%E5%8A%9B%E8%89%B2%E6%83%85/][另类成瘾（二）：生产力色情 – Effie Blog]] :CLIP:
 [2026-12-23 Wed 16:31]
+* TODO The Blood programming language | Hacker News                    :CLIP:
+[2026-12-23 Wed 21:58]
+https://news.ycombinator.com/item?id=51013015
+
+#+begin_quote
+100% 有机非大语言模型手工打造匠心算法
+#+end_quote
+* TODO [[https://news.ycombinator.com/item?id=51028704][Ask HN: Books where one page holds what took you years to learn? | Hacker News]] :CLIP:
+[2026-12-24 Thu 13:42]

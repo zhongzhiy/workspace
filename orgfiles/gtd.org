@@ -125,6 +125,7 @@ SCHEDULED: <2026-12-25 Fri>
 *** TODO L23 Watch : Post Imcrease Function 1 [%]
 *** TODO L24 Watch : Post Imcrease Function 2 [%]
 *** TODO L25 Watch : interface check and cache [%]
+** NEXT 写一个 go 中间件
 ** TODO 学习计算机网络, 备战考试 [21%]
 DEADLINE: <2026-12-28 Mon -3d>
 *** DONE 3.5 面向连接的传输：TCP                                    :ARCHIVE:
@@ -247,15 +248,17 @@ CLOCK: [2026-12-24 Thu 19:03]
 [[https://www.bilibili.com/video/BV1awRGYaEDP/?vd_source=953ed9c88ca9a2031bf250a5919089bc][配乐]]
 * habit
 ** NEXT Anki 复习
-SCHEDULED: <2026-12-17 Thu .+1d>
+SCHEDULED: <2026-12-25 Fri .+1d>
 :PROPERTIES:
 :REPEAT_TO_STATE: NEXT
 :STYLE:    habit
-:LAST_REPEAT: [2026-12-16 Wed 22:46]
+:LAST_REPEAT: [2026-12-24 Thu 23:30]
 :END:
+- State "DONE"       from "NEXT"       [2026-12-24 Thu 23:30]
 - State "DONE"       from "NEXT"       [2026-12-16 Wed 22:46]
 - State "DONE"       from "NEXT"       [2026-12-15 Tue 00:39]
 :LOGBOOK:
+CLOCK: [2026-12-24 Thu 23:25]--[2026-12-24 Thu 23:30] =>  0:05
 CLOCK: [2026-12-18 Fri 22:30]--[2026-12-18 Fri 23:11] =>  0:41
 CLOCK: [2026-12-16 Wed 22:20]--[2026-12-16 Wed 22:46] =>  0:26
 CLOCK: [2026-12-14 Mon 23:40]--[2026-12-15 Tue 00:39] =>  0:59

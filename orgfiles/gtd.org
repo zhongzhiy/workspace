@@ -126,7 +126,7 @@ SCHEDULED: <2026-12-25 Fri>
 *** TODO L24 Watch : Post Imcrease Function 2 [%]
 *** TODO L25 Watch : interface check and cache [%]
 ** NEXT 写一个 go 中间件
-** TODO 学习计算机网络, 备战考试 [21%]
+** TODO 学习计算机网络, 备战考试 [24%]
 DEADLINE: <2026-12-28 Mon -3d>
 *** DONE 3.5 面向连接的传输：TCP                                    :ARCHIVE:
 SCHEDULED: <2026-12-15 Tue>
@@ -180,13 +180,15 @@ DEADLINE: <2026-12-24 Thu 15:30> SCHEDULED: <2026-12-24 Thu>
 :LOGBOOK:
 CLOCK: [2026-12-24 Thu 15:00]--[2026-12-24 Thu 15:19] =>  0:19
 :END:
-*** NEXT 5.1 导论
+*** DONE 5.1 导论
 SCHEDULED: <2026-12-24 Thu>
+- State "DONE"       from "NEXT"       [2026-12-24 Thu 23:34]
 :LOGBOOK:
+CLOCK: [2026-12-24 Thu 23:31]--[2026-12-24 Thu 23:34] =>  0:03
 CLOCK: [2026-12-24 Thu 16:02]--[2026-12-24 Thu 16:08] =>  0:06
 :END:
-*** TODO 5.2 路由选择算法
-SCHEDULED: <2026-12-24 Thu>
+*** NEXT 5.2 路由选择算法
+DEADLINE: <2026-12-25 Fri> SCHEDULED: <2026-12-24 Thu>
 *** TODO 5.3 自治系统内部的路由选择
 SCHEDULED: <2026-12-25 Fri>
 *** TODO 5.4 ISP之间的路由选择：BGP

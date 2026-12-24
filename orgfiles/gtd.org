@@ -234,8 +234,14 @@ CLOCK: [2026-12-15 Tue 20:38]--[2026-12-15 Tue 21:14] =>  0:36
 - [ ] 弦子舞
 
 ** TODO 备考编译原理
+DEADLINE: <2027-01-10 Sun -3d>
+** TODO 操作系统
+DEADLINE: <2027-01-12 Tue -3d>
 ** NEXT 写 *时间民族音乐* 讲稿和 PPT
-SCHEDULED: <2026-12-24 Thu>
+DEADLINE: <2026-12-30 Wed> SCHEDULED: <2026-12-24 Thu>
+:LOGBOOK:
+CLOCK: [2026-12-24 Thu 19:03]
+:END:
 [[https://www.bilibili.com/video/BV1dy4y1M7cE/?trackid=web_related_0.router-related-2479604-9kkcc.1798024934107.105&vd_source=953ed9c88ca9a2031bf250a5919089bc][管风琴]]
 [[https://www.bilibili.com/video/BV1awRGYaEDP/?vd_source=953ed9c88ca9a2031bf250a5919089bc][配乐]]
 * habit

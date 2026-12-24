@@ -122,7 +122,7 @@ SCHEDULED: <2026-12-25 Fri>
 *** TODO L23 Watch : Post Imcrease Function 1 [%]
 *** TODO L24 Watch : Post Imcrease Function 2 [%]
 *** TODO L25 Watch : interface check and cache [%]
-** TODO 学习计算机网络, 备战考试 [18%]
+** TODO 学习计算机网络, 备战考试 [21%]
 DEADLINE: <2026-12-28 Mon -3d>
 *** DONE 3.5 面向连接的传输：TCP                                    :ARCHIVE:
 SCHEDULED: <2026-12-15 Tue>
@@ -170,8 +170,12 @@ DEADLINE: <2026-12-24 Thu 14:45> SCHEDULED: <2026-12-20 Sun>
 CLOCK: [2026-12-24 Thu 13:45]--[2026-12-24 Thu 15:00] =>  1:15
 CLOCK: [2026-12-23 Wed 23:34]--[2026-12-24 Thu 00:59] =>  1:25
 :END:
-*** TODO 4.4 通用转发和SDN
+*** DONE 4.4 通用转发和SDN
 DEADLINE: <2026-12-24 Thu 15:30> SCHEDULED: <2026-12-24 Thu>
+- State "DONE"       from "TODO"       [2026-12-24 Thu 15:19]
+:LOGBOOK:
+CLOCK: [2026-12-24 Thu 15:00]--[2026-12-24 Thu 15:19] =>  0:19
+:END:
 *** TODO 5.1 导论
 SCHEDULED: <2026-12-24 Thu>
 *** TODO 5.2 路由选择算法

@@ -99,8 +99,9 @@ CLOCK: [2026-12-16 Wed 22:46]--[2026-12-17 Thu 01:54] =>  3:08
 :END:
 - [X] Part 1
 - [X] Part 2
-*** NEXT L21 Watch : Post Function [100%]
+*** WAITING L21 Watch : Post Function [100%]                :ARCHIVE:WAITING:
 DEADLINE: <2026-12-24 Thu> SCHEDULED: <2026-12-16 Wed>
+- State "DONE"       from "NEXT"       [2026-12-24 Thu 23:20]
 :LOGBOOK:
 CLOCK: [2026-12-24 Thu 16:08]--[2026-12-24 Thu 17:13] =>  1:05
 CLOCK: [2026-12-23 Wed 21:43]--[2026-12-23 Wed 22:12] =>  0:29

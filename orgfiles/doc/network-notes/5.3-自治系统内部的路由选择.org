@@ -1,0 +1,11 @@
+[[id:c0467aa6-d3cc-4584-80e9-9b7cc054c4dc][three Buddhist ways to watch the TV]]
+
+
+* RIP 协议
+
+* OSPF
+** 使用 LS 算法
+- 安全
+- 允许有多个代价相同的存在
+- 允许多个代价
+- 允许层次化

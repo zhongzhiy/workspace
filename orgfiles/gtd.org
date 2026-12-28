@@ -8,19 +8,19 @@
 #+STARTUP:content
 
 * project
-** TODO [#A] 学习 go 初级工程师训练营 [44%]
+** TODO 学习 go 初级工程师训练营 [44%]
 #+BEGIN: clocktable :scope subtree :maxlevel 3
-#+CAPTION: Clock summary at [2026-12-23 Wed 16:28]
+#+CAPTION: Clock summary at [2026-12-27 Sun 00:32]
 | Headline                                     | Time    |         |      |
 |----------------------------------------------+---------+---------+------|
-| *Total time*                                   | *1d 3:22* |         |      |
+| *Total time*                                   | *1d 5:41* |         |      |
 |----------------------------------------------+---------+---------+------|
-| \_  学习 go 初级工程师训练营 [55%]           |         | 1d 3:22 |      |
+| \_  学习 go 初级工程师训练营 [44%]           |         | 1d 5:41 |      |
 | \_    L17 Watch : Wechat API [100%]          |         |         | 3:48 |
 | \_    L18 Watch : Integate Config module...  |         |         | 3:59 |
 | \_    L19 Watch : Integrate log module(1)... |         |         | 3:24 |
 | \_    L20 Watch : Integrateate log...        |         |         | 8:58 |
-| \_    L21 Watch : Post Function [100%]       |         |         | 7:13 |
+| \_    L21 Watch : Post Function [100%]       |         |         | 9:32 |
 #+END:
 :PROPERTIES:
 :CATEGORY: GO
@@ -126,8 +126,11 @@ SCHEDULED: <2026-12-25 Fri>
 *** TODO L24 Watch : Post Imcrease Function 2 [%]
 *** TODO L25 Watch : interface check and cache [%]
 ** NEXT 写一个 go 中间件
-** TODO 学习计算机网络, 备战考试 [24%]
+** TODO 学习计算机网络, 备战考试 [94%]
 DEADLINE: <2026-12-28 Mon -3d>
+:LOGBOOK:
+CLOCK: [2026-12-27 Sun 15:20]--[2026-12-27 Sun 15:32] =>  0:12
+:END:
 *** DONE 3.5 面向连接的传输：TCP                                    :ARCHIVE:
 SCHEDULED: <2026-12-15 Tue>
 - State "DONE"       from "NEXT"       [2026-12-18 Fri 01:04]
@@ -187,33 +190,55 @@ SCHEDULED: <2026-12-24 Thu>
 CLOCK: [2026-12-24 Thu 23:31]--[2026-12-24 Thu 23:34] =>  0:03
 CLOCK: [2026-12-24 Thu 16:02]--[2026-12-24 Thu 16:08] =>  0:06
 :END:
-*** NEXT 5.2 路由选择算法
+*** DONE 5.2 路由选择算法
 DEADLINE: <2026-12-25 Fri> SCHEDULED: <2026-12-24 Thu>
-*** TODO 5.3 自治系统内部的路由选择
-SCHEDULED: <2026-12-25 Fri>
-*** TODO 5.4 ISP之间的路由选择：BGP
+- State "DONE"       from "NEXT"       [2026-12-26 Sat 16:51]
+:LOGBOOK:
+CLOCK: [2026-12-26 Sat 15:53]--[2026-12-26 Sat 16:51] =>  0:58
+:END:
+*** DONE 5.3 自治系统内部的路由选择
+- State "DONE"       from "NEXT"       [2026-12-26 Sat 19:10]
+:LOGBOOK:
+CLOCK: [2026-12-26 Sat 18:59]--[2026-12-26 Sat 19:10] =>  0:11
+:END:
+DADLINE: <2026-12-25 Fri> SCHEDULED: <2026-12-25 Fri>
+*** DONE 5.4 ISP之间的路由选择：BGP
+DEADLINE: <2026-12-25 Fri>
+- State "DONE"       from "NEXT"       [2026-12-26 Sat 20:11]
+:LOGBOOK:
+CLOCK: [2026-12-26 Sat 19:10]--[2026-12-26 Sat 20:11] =>  1:01
+:END:
 *** TODO 5.5 SDN控制平面
-*** TODO 5.6 总结
-*** TODO 6.1 引论和服务
-*** TODO 6.2 差错检测和纠正
-*** TODO 6.3 多点访协议
-*** TODO 6.4 LANs
-*** TODO 6.5 链路虚拟化
-*** TODO 6.6 数据中心网络
-*** TODO 6.7 A day in the life of web request
-*** TODO 8 概述
-*** TODO 8.1 什么是网络安全
-*** TODO 8.2 加密原理
-*** TODO 8.3 认证
-*** TODO 8.4 报文完整性
-*** TODO 8.5 密钥分发和证书
-*** TODO 8.6 各个层次的安全性
-*** TODO 8.7 防火墙
-*** TODO 8.8 攻击和对策
-*** TODO 8.9 总结
-*** TODO 9.1 软件定义网络
-*** TODO 9.2 命名数据网络（上）
-*** TODO 9.3 命名数据网络（下）
+*** DONE 5.6 总结
+- State "DONE"       from "NEXT"       [2026-12-27 Sun 15:20]
+*** DONE 6.1 引论和服务
+- State "DONE"       from "NEXT"       [2026-12-26 Sat 23:24]
+:LOGBOOK:
+CLOCK: [2026-12-26 Sat 23:09]--[2026-12-26 Sat 23:24] =>  0:15
+CLOCK: [2026-12-26 Sat 22:20]--[2026-12-26 Sat 22:26] =>  0:06
+:END:
+*** DONE 6.2 差错检测和纠正
+- State "DONE"       from "NEXT"       [2026-12-26 Sat 23:36]
+:LOGBOOK:
+CLOCK: [2026-12-26 Sat 23:24]--[2026-12-26 Sat 23:36] =>  0:12
+:END:
+*** DONE 6.3 多点访协议
+- State "DONE"       from "NEXT"       [2026-12-27 Sun 00:31]
+:LOGBOOK:
+CLOCK: [2026-12-26 Sat 23:36]--[2026-12-27 Sun 00:31] =>  0:55
+:END:
+*** DONE 6.4 LANs
+- State "DONE"       from "NEXT"       [2026-12-27 Sun 15:20]
+:LOGBOOK:
+CLOCK: [2026-12-27 Sun 14:31]--[2026-12-27 Sun 14:39] =>  0:08
+CLOCK: [2026-12-27 Sun 13:24]--[2026-12-27 Sun 13:35] =>  0:11
+CLOCK: [2026-12-27 Sun 10:45]--[2026-12-27 Sun 11:38] =>  0:53
+:END:
+*** DONE 6.7 A day in the life of web request
+- State "DONE"       from "NEXT"       [2026-12-27 Sun 15:20]
+:LOGBOOK:
+CLOCK: [2026-12-27 Sun 14:39]--[2026-12-27 Sun 15:20] =>  0:41
+:END:
 ** NEXT 练习钢琴, 备战考试 [50%]
 DEADLINE: <2026-12-29 Tue 12:20 -3d> SCHEDULED: <2026-12-20 Sun 19:00-21:00 +1d>
 :PROPERTIES:
@@ -238,14 +263,11 @@ CLOCK: [2026-12-15 Tue 20:38]--[2026-12-15 Tue 21:14] =>  0:36
 - [ ] 弦子舞
 
 ** TODO 备考编译原理
-DEADLINE: <2027-01-10 Sun -3d>
+DEADLINE: <2027-01-14 Thu -3d>
 ** TODO 操作系统
 DEADLINE: <2027-01-12 Tue -3d>
 ** NEXT 写 *时间民族音乐* 讲稿和 PPT
 DEADLINE: <2026-12-30 Wed> SCHEDULED: <2026-12-24 Thu>
-:LOGBOOK:
-CLOCK: [2026-12-24 Thu 19:03]
-:END:
 [[https://www.bilibili.com/video/BV1dy4y1M7cE/?trackid=web_related_0.router-related-2479604-9kkcc.1798024934107.105&vd_source=953ed9c88ca9a2031bf250a5919089bc][管风琴]]
 [[https://www.bilibili.com/video/BV1awRGYaEDP/?vd_source=953ed9c88ca9a2031bf250a5919089bc][配乐]]
 * habit
@@ -296,4 +318,5 @@ SCHEDULED: <2026-12-21 Mon ++1d>
 :REPEAT_TO_STATE: NEXT
 :STYLE:    habit
 :END:
+
 

@@ -1,0 +1,25 @@
+:PROPERTIES:
+:ID:       547ebd96-6526-466b-8b7c-efce0d67d904
+:END:
+#+title: move files
+#+filetags: :ref:draft:
+
+
+* 使用 =fd= 命令移动最近的文件
+  #+BEGIN_SRC sh
+    #fd [选项] [匹配模式] [搜索路径]
+    fd -d 1 --changed-within 1h . ~/Downloads -X mv -t ./
+#+END_SRC
+* 移动最近 5 个文件
+#+BEGIN_SRC sh
+  # 1 每个一行 t 按照时间排序
+  ls -1t ~/Downloads | head -n 5 | xargs -I {} mv ~/Downloads/{} ./
+#+END_SRC
+* 正则/排除文件移动
+#+BEGIN_SRC sh
+  fd -d 1 '计算机' -E '座位表' ~/downloads -X mv -t ./
+#+END_SRC
+* 交互式挑选移动
+#+BEGIN_SRC sh
+  \ls -1t ~/Downloads | fzf -m | xargs -r -d '\n' -I {} mv -v ~/Downloads/{} ./
+#+END_SRC

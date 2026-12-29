@@ -126,8 +126,9 @@ SCHEDULED: <2026-12-25 Fri>
 *** TODO L24 Watch : Post Imcrease Function 2 [%]
 *** TODO L25 Watch : interface check and cache [%]
 ** NEXT 写一个 go 中间件
-** TODO 学习计算机网络, 备战考试 [94%]
+** DONE 学习计算机网络, 备战考试 [100%]                             :ARCHIVE:
 DEADLINE: <2026-12-28 Mon -3d>
+- State "DONE"       from "TODO"       [2026-12-29 Tue 13:23]
 :LOGBOOK:
 CLOCK: [2026-12-27 Sun 15:20]--[2026-12-27 Sun 15:32] =>  0:12
 :END:
@@ -208,7 +209,9 @@ DEADLINE: <2026-12-25 Fri>
 :LOGBOOK:
 CLOCK: [2026-12-26 Sat 19:10]--[2026-12-26 Sat 20:11] =>  1:01
 :END:
-*** TODO 5.5 SDN控制平面
+*** CANCELLED 5.5 SDN控制平面                                     :CANCELLED:
+- State "CANCELLED"  from "TODO"       [2026-12-29 Tue 13:24] \\
+  考完了
 *** DONE 5.6 总结
 - State "DONE"       from "NEXT"       [2026-12-27 Sun 15:20]
 *** DONE 6.1 引论和服务
@@ -240,7 +243,7 @@ CLOCK: [2026-12-27 Sun 10:45]--[2026-12-27 Sun 11:38] =>  0:53
 CLOCK: [2026-12-27 Sun 14:39]--[2026-12-27 Sun 15:20] =>  0:41
 :END:
 ** NEXT 练习钢琴, 备战考试 [50%]
-DEADLINE: <2026-12-29 Tue 12:20 -3d> SCHEDULED: <2026-12-20 Sun 19:00-21:00 +1d>
+DEADLINE: <2027-01-04 Mon 12:20 -3d> SCHEDULED: <2026-12-20 Sun 19:00-21:00 +1d>
 :PROPERTIES:
 :STYLE:    habit
 :REPEAT_TO_STATE: NEXT

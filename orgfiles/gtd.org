@@ -271,6 +271,10 @@ DEADLINE: <2027-01-14 Thu -3d>
 DEADLINE: <2027-01-12 Tue -3d>
 ** NEXT 写 *时间民族音乐* 讲稿和 PPT
 DEADLINE: <2026-12-30 Wed> SCHEDULED: <2026-12-24 Thu>
+:LOGBOOK:
+CLOCK: [2026-12-29 Tue 15:18]
+CLOCK: [2026-12-29 Tue 15:17]--[2026-12-29 Tue 15:18] =>  0:01
+:END:
 [[https://www.bilibili.com/video/BV1dy4y1M7cE/?trackid=web_related_0.router-related-2479604-9kkcc.1798024934107.105&vd_source=953ed9c88ca9a2031bf250a5919089bc][管风琴]]
 [[https://www.bilibili.com/video/BV1awRGYaEDP/?vd_source=953ed9c88ca9a2031bf250a5919089bc][配乐]]
 * habit

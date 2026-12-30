@@ -25,6 +25,17 @@
 :PROPERTIES:
 :CATEGORY: GO
 :END:
+*** TODO 优化原版
+1. 读链路防击穿 + 真实压测对比
+    • 给热门文章详情/热榜加上 singleflight 合并回源 + 空值缓存防穿透 + 本地缓存（Ristretto/LRU）。
+    • 在本机 Docker（限制如 2C4G）用 k6 或 vegeta 压测 100/200 并发，记录加缓存与 singleflight 前后的 QPS、P95/P99 延迟、MySQL 查询 QPS 下降幅度。
+2. Kafka 消费端「批量聚合 + 幂等 + 故障验证」
+    • 别只写“用 Kafka 异步解耦计数”。改造成：消费端按批次聚合（如每 100 条或 500ms 合并一次写库）+ 基于 (user_id, biz_id) 唯一约束/去重防重复点赞 + 死信重试。
+    • 做一次故障回放测试：故意重复投递 1,000 条点赞消息或中途强杀消费者进程，验证最终计数 0 误差、0 重复记录，把这组验证结果写进简历。
+3. 用 pprof + EXPLAIN 做一次真实性能调优
+    • 压测时跑一次 Go 的 pprof（CPU / Heap）和 MySQL EXPLAIN，抓一个真实瓶颈（比如深分页改游标分页、缺少覆盖索引回表、
+    高频 JSON 序列化/对象分配、连接池参数过小），把「发现的问题 → 定位工具 → 优化前后数据」写出一句，面试官看到这种细节会瞬间相信这项目真是你
+    做的。
 
 *** DONE L17 Watch : Wechat API [100%] :ATTACH:ARCHIVE:
 :PROPERTIES:

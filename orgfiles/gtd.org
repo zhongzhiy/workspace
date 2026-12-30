@@ -286,8 +286,9 @@ CLOCK: [2026-12-15 Tue 20:38]--[2026-12-15 Tue 21:14] =>  0:36
 DEADLINE: <2027-01-14 Thu -3d>
 ** TODO 操作系统
 DEADLINE: <2027-01-12 Tue -3d>
-** NEXT 写 *时间民族音乐* 讲稿和 PPT
+** DONE 写 *时间民族音乐* 讲稿和 PPT                                :ARCHIVE:
 DEADLINE: <2026-12-30 Wed> SCHEDULED: <2026-12-24 Thu>
+- State "DONE"       from "NEXT"       [2026-12-31 Thu 00:33]
 :LOGBOOK:
 CLOCK: [2026-12-29 Tue 15:18]--[2026-12-29 Tue 17:14] =>  1:56
 CLOCK: [2026-12-29 Tue 15:17]--[2026-12-29 Tue 15:18] =>  0:01
@@ -313,13 +314,15 @@ CLOCK: [2026-12-14 Mon 23:40]--[2026-12-15 Tue 00:39] =>  0:59
 :END:
 
 ** NEXT 每周复盘记账到 hledger [0/5]
-SCHEDULED: <2026-12-23 Wed .+1w>
+SCHEDULED: <2027-01-07 Thu .+1w>
 :PROPERTIES:
 :REPEAT_TO_STATE: NEXT
-:LAST_REPEAT: [2026-12-16 Wed 01:34]
+:LAST_REPEAT: [2026-12-31 Thu 01:08]
 :END:
+- State "DONE"       from "NEXT"       [2026-12-31 Thu 01:08]
 - State "DONE"       from "NEXT"       [2026-12-16 Wed 01:34]
 :LOGBOOK:
+CLOCK: [2026-12-31 Thu 00:34]--[2026-12-31 Thu 01:08] =>  0:34
 CLOCK: [2026-12-16 Wed 00:33]--[2026-12-16 Wed 01:34] =>  1:01
 :END:
 - [ ] 中国银行

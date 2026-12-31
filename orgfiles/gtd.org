@@ -143,7 +143,7 @@ SCHEDULED: <2026-12-31 Thu>
 :Effort:   3:00
 :END:
 :LOGBOOK:
-CLOCK: [2026-12-31 Thu 14:10]
+CLOCK: [2026-12-31 Thu 14:10]--[2026-12-31 Thu 15:03] =>  0:53
 :END:
 *** TODO Milestone 2: 分片并发 + 定时清理 (=shard.go= / =cache.go=)
 *** TODO Milestone 3: 内置防击穿 =singleflight= (=singleflight.go=)
@@ -352,10 +352,12 @@ SCHEDULED: <2026-12-30 Wed .+1w>
 :END:
 - State "DONE"       from "NEXT"       [2026-12-23 Wed 23:34]
 ** NEXT 冥想 30 min
-SCHEDULED: <2026-12-21 Mon ++1d>
+SCHEDULED: <2027-01-01 Fri ++1d>
 :PROPERTIES:
 :REPEAT_TO_STATE: NEXT
 :STYLE:    habit
+:LAST_REPEAT: [2026-12-31 Thu 14:11]
 :END:
 
 
+- State "DONE"       from "NEXT"       [2026-12-31 Thu 14:11]

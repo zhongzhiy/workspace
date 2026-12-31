@@ -143,6 +143,7 @@ SCHEDULED: <2026-12-31 Thu>
 :Effort:   3:00
 :END:
 :LOGBOOK:
+CLOCK: [2026-12-31 Thu 15:04]
 CLOCK: [2026-12-31 Thu 14:10]--[2026-12-31 Thu 15:03] =>  0:53
 :END:
 *** TODO Milestone 2: 分片并发 + 定时清理 (=shard.go= / =cache.go=)

@@ -137,6 +137,17 @@ SCHEDULED: <2026-12-25 Fri>
 *** TODO L24 Watch : Post Imcrease Function 2 [%]
 *** TODO L25 Watch : interface check and cache [%]
 ** TODO shardcache 项目
+*** NEXT Milestone 1: 泛型 LRU + 惰性 TTL (=lru.go=)
+SCHEDULED: <2026-12-31 Thu>
+:PROPERTIES:
+:Effort:   3:00
+:END:
+:LOGBOOK:
+CLOCK: [2026-12-31 Thu 14:10]
+:END:
+*** TODO Milestone 2: 分片并发 + 定时清理 (=shard.go= / =cache.go=)
+*** TODO Milestone 3: 内置防击穿 =singleflight= (=singleflight.go=)
+*** TODO Milestone 4: 基准测试、剖析与简历数据 (=bench_test.go= & =README.md=)
 ** CANCELLED 写一个 go 中间件                             :CANCELLED:ARCHIVE:
 - State "CANCELLED"  from "NEXT"       [2026-12-30 Wed 22:11] \\
   切换项目

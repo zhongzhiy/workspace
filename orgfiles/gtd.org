@@ -149,6 +149,43 @@ CLOCK: [2026-12-31 Thu 14:10]--[2026-12-31 Thu 15:03] =>  0:53
 *** TODO Milestone 2: 分片并发 + 定时清理 (=shard.go= / =cache.go=)
 *** TODO Milestone 3: 内置防击穿 =singleflight= (=singleflight.go=)
 *** TODO Milestone 4: 基准测试、剖析与简历数据 (=bench_test.go= & =README.md=)
+** NEXT 练习钢琴, 备战考试 [50%]
+DEADLINE: <2027-01-04 Mon 12:20 -3d> SCHEDULED: <2026-12-20 Sun 19:00-21:00 +1d>
+:PROPERTIES:
+:STYLE:    habit
+:REPEAT_TO_STATE: NEXT
+:LAST_REPEAT: [2026-12-21 Mon 21:14]
+:END:
+- State "DONE"       from "NEXT"       [2026-12-21 Mon 21:14]
+- State "DONE"       from "NEXT"       [2026-12-18 Fri 15:32]
+- State "DONE"       from "NEXT"       [2026-12-17 Thu 21:25]
+- State "DONE"       from "NEXT"       [2026-12-16 Wed 21:23]
+- State "DONE"       from "NEXT"       [2026-12-15 Tue 22:56]
+:LOGBOOK:
+CLOCK: [2026-12-29 Tue 19:30]--[2026-12-29 Tue 21:00] =>  1:30
+CLOCK: [2026-12-23 Wed 20:17]--[2026-12-23 Wed 21:06] =>  0:49
+CLOCK: [2026-12-21 Mon 20:14]--[2026-12-21 Mon 21:00] =>  0:46
+CLOCK: [2026-12-17 Thu 19:32]--[2026-12-17 Thu 21:25] =>  1:53
+CLOCK: [2026-12-16 Wed 19:52]--[2026-12-16 Wed 21:18] => 1:26
+CLOCK: [2026-12-14 Mon 19:21]--[2026-12-14 Mon 21:01] => 1:40
+CLOCK: [2026-12-15 Tue 20:38]--[2026-12-15 Tue 21:14] =>  0:36
+:END:
+- [X] 扎红头绳
+- [ ] 弦子舞
+
+** TODO 备考编译原理
+DEADLINE: <2027-01-14 Thu -3d>
+** TODO 操作系统
+DEADLINE: <2027-01-12 Tue -3d>
+** DONE 写 *时间民族音乐* 讲稿和 PPT                                :ARCHIVE:
+DEADLINE: <2026-12-30 Wed> SCHEDULED: <2026-12-24 Thu>
+- State "DONE"       from "NEXT"       [2026-12-31 Thu 00:33]
+:LOGBOOK:
+CLOCK: [2026-12-29 Tue 15:18]--[2026-12-29 Tue 17:14] =>  1:56
+CLOCK: [2026-12-29 Tue 15:17]--[2026-12-29 Tue 15:18] =>  0:01
+:END:
+[[https://www.bilibili.com/video/BV1dy4y1M7cE/?trackid=web_related_0.router-related-2479604-9kkcc.1798024934107.105&vd_source=953ed9c88ca9a2031bf250a5919089bc][管风琴]]
+[[https://www.bilibili.com/video/BV1awRGYaEDP/?vd_source=953ed9c88ca9a2031bf250a5919089bc][配乐]]
 ** CANCELLED 写一个 go 中间件                             :CANCELLED:ARCHIVE:
 - State "CANCELLED"  from "NEXT"       [2026-12-30 Wed 22:11] \\
   切换项目
@@ -271,43 +308,6 @@ CLOCK: [2026-12-27 Sun 10:45]--[2026-12-27 Sun 11:38] =>  0:53
 :LOGBOOK:
 CLOCK: [2026-12-27 Sun 14:39]--[2026-12-27 Sun 15:20] =>  0:41
 :END:
-** NEXT 练习钢琴, 备战考试 [50%]
-DEADLINE: <2027-01-04 Mon 12:20 -3d> SCHEDULED: <2026-12-20 Sun 19:00-21:00 +1d>
-:PROPERTIES:
-:STYLE:    habit
-:REPEAT_TO_STATE: NEXT
-:LAST_REPEAT: [2026-12-21 Mon 21:14]
-:END:
-- State "DONE"       from "NEXT"       [2026-12-21 Mon 21:14]
-- State "DONE"       from "NEXT"       [2026-12-18 Fri 15:32]
-- State "DONE"       from "NEXT"       [2026-12-17 Thu 21:25]
-- State "DONE"       from "NEXT"       [2026-12-16 Wed 21:23]
-- State "DONE"       from "NEXT"       [2026-12-15 Tue 22:56]
-:LOGBOOK:
-CLOCK: [2026-12-29 Tue 19:30]--[2026-12-29 Tue 21:00] =>  1:30
-CLOCK: [2026-12-23 Wed 20:17]--[2026-12-23 Wed 21:06] =>  0:49
-CLOCK: [2026-12-21 Mon 20:14]--[2026-12-21 Mon 21:00] =>  0:46
-CLOCK: [2026-12-17 Thu 19:32]--[2026-12-17 Thu 21:25] =>  1:53
-CLOCK: [2026-12-16 Wed 19:52]--[2026-12-16 Wed 21:18] => 1:26
-CLOCK: [2026-12-14 Mon 19:21]--[2026-12-14 Mon 21:01] => 1:40
-CLOCK: [2026-12-15 Tue 20:38]--[2026-12-15 Tue 21:14] =>  0:36
-:END:
-- [X] 扎红头绳
-- [ ] 弦子舞
-
-** TODO 备考编译原理
-DEADLINE: <2027-01-14 Thu -3d>
-** TODO 操作系统
-DEADLINE: <2027-01-12 Tue -3d>
-** DONE 写 *时间民族音乐* 讲稿和 PPT                                :ARCHIVE:
-DEADLINE: <2026-12-30 Wed> SCHEDULED: <2026-12-24 Thu>
-- State "DONE"       from "NEXT"       [2026-12-31 Thu 00:33]
-:LOGBOOK:
-CLOCK: [2026-12-29 Tue 15:18]--[2026-12-29 Tue 17:14] =>  1:56
-CLOCK: [2026-12-29 Tue 15:17]--[2026-12-29 Tue 15:18] =>  0:01
-:END:
-[[https://www.bilibili.com/video/BV1dy4y1M7cE/?trackid=web_related_0.router-related-2479604-9kkcc.1798024934107.105&vd_source=953ed9c88ca9a2031bf250a5919089bc][管风琴]]
-[[https://www.bilibili.com/video/BV1awRGYaEDP/?vd_source=953ed9c88ca9a2031bf250a5919089bc][配乐]]
 * habit
 ** NEXT Anki 复习
 SCHEDULED: <2026-12-25 Fri .+1d>

@@ -134,10 +134,12 @@ CLOCK: [2026-12-22 Tue 14:08]--[2026-12-22 Tue 14:31] =>  0:23
 *** NEXT L22 Watch : Post Function 2 [50%]
 SCHEDULED: <2026-12-25 Fri>
 :PROPERTIES:
-:Effort:   1:00
+:Effort:   2:00
+:POMODOROS: 1
 :END:
 :LOGBOOK:
-CLOCK: [2027-01-01 Fri 15:32]--[2027-01-01 Fri 15:32] =>  0:00
+CLOCK: [2027-01-01 Fri 16:11]
+CLOCK: [2027-01-01 Fri 15:32]--[2027-01-01 Fri 15:57] =>  0:25
 CLOCK: [2026-12-31 Thu 23:09]--[2026-12-31 Thu 23:52] =>  0:43
 CLOCK: [2026-12-31 Thu 21:27]--[2026-12-31 Thu 21:55] =>  0:28
 :END:
@@ -162,6 +164,9 @@ CLOCK: [2026-12-31 Thu 14:10]--[2026-12-31 Thu 15:03] =>  0:53
 :END:
 *** TODO Milestone 2: 分片并发 + 定时清理 (=shard.go= / =cache.go=)
 SCHEDULED: <2027-01-01 Fri>
+:PROPERTIES:
+:Effort:   2:00
+:END:
 *** TODO Milestone 3: 内置防击穿 =singleflight= (=singleflight.go=)
 *** TODO Milestone 4: 基准测试、剖析与简历数据 (=bench_test.go= & =README.md=)
 ** NEXT 练习钢琴, 备战考试 [50%]

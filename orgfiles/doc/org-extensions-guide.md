@@ -12,7 +12,7 @@
 | 扩展 | 快捷键 | 命令 |
 | :--- | :--- | :--- |
 | 周回顾 (`review`) | `<Space>oW` | `:Org review [step\|restart]` |
-| 番茄钟 (`pomodoro`) | `<Space>ozs`（开始） | `:Org pomodoro [start\|pause\|resume\|stop\|skip\|status]` |
+| 番茄钟 (`pomodoro`) | `<Space>ozs`（开始） | `:Org pomodoro [start\|pause\|resume\|stop\|skip\|status]` / `:Org Pomo <分钟>` |
 | 热力图 (`heatmap`) | `<Space>oVh` | `:Org heatmap [clock\|closed\|habit] [tag\|file]` |
 
 ---
@@ -78,7 +78,22 @@
 * **手动开启下一轮**：已开启 `auto_start_work = false`。休息结束时会通过桌面通知（`notify-send`）提醒你，等你手动按 `<Space>ozs` 再开始下一个番茄，避免意外打断。
 * **跨会话持久化**：运行中的番茄状态保存在 `stdpath("state")/org/pomodoro.json`，重启 Neovim 后会自动续上。
 
-### 3. 状态栏显示（可选）
+### 3. 临时调节番茄时长（自定义命令）
+
+由 `~/.config/nvim/lua/config/org_pomo.lua` 提供（支持 `:Org Pomo`、`:Org pomo` 与 `:OrgPomo` 三种等价写法）：
+
+| 命令 | 作用 |
+| :--- | :--- |
+| `:Org Pomo 45` | 将当前 Neovim 会话的工作时长临时设为 `45` 分钟（短休保持不变），随后按 `<Space>ozs` 生效 |
+| `:Org Pomo 45 start` | 设为 `45` 分钟并在当前标题上**立即开始**番茄钟 |
+| `:Org Pomo 50 10` | 同时将工作设为 `50` 分钟、短休设为 `10` 分钟（末尾也可附加 `start`） |
+| `:Org Pomo` | 查看当前工作 / 短休 / 长休时长 |
+| `:Org Pomo reset` | 恢复为默认时长（`25` 分钟工作 / `5` 分钟短休） |
+
+* 临时调整仅作用于当前 Neovim 会话，**不会中途改变正在运行中的这一轮**，从下一轮开始（或带 `start` 立即开启）生效。
+* 如需永久修改默认时长，请直接调整 `~/.config/nvim/lua/plugins/org.lua` 中 `extensions.pomodoro` 的 `work` / `short_break` / `long_break`。
+
+### 4. 状态栏显示（可选）
 
 * 当前 `lualine-transparent.lua` 还没有把番茄钟组件挂进 lualine。
 * 如果希望在底部状态栏实时看到 `🍅 24:13 (1)`，可以在 lualine 配置的 `lualine_x` 中插入：

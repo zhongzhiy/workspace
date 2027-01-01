@@ -5,3 +5,5 @@
 #+FILETAGS: :REFILE:
 
 *高频清理*
+* TODO 买 ChatGPT
+[2027-01-01 Fri 00:00]

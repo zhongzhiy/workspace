@@ -131,16 +131,17 @@ CLOCK: [2026-12-22 Tue 18:58]--[2026-12-22 Tue 19:49] =>  0:51
 CLOCK: [2026-12-22 Tue 15:17]--[2026-12-22 Tue 17:02] =>  1:45
 CLOCK: [2026-12-22 Tue 14:08]--[2026-12-22 Tue 14:31] =>  0:23
 :END:
-*** NEXT L22 Watch : Post Function 2 [%]
+*** NEXT L22 Watch : Post Function 2 [50%]
 SCHEDULED: <2026-12-25 Fri>
 :PROPERTIES:
 :Effort:   1:00
 :END:
 :LOGBOOK:
+CLOCK: [2027-01-01 Fri 15:32]--[2027-01-01 Fri 15:32] =>  0:00
 CLOCK: [2026-12-31 Thu 23:09]--[2026-12-31 Thu 23:52] =>  0:43
 CLOCK: [2026-12-31 Thu 21:27]--[2026-12-31 Thu 21:55] =>  0:28
 :END:
-- [ ] Part 1
+- [X] Part 1
 - [ ] Part 2
 *** TODO L23 Watch : Post Imcrease Function 1 [%]
 SCHEDULED: <2027-01-01 Fri>
@@ -236,7 +237,7 @@ SCHEDULED: <2027-01-08 Fri .+1w>
 :END:
 - State "DONE"       from "NEXT"       [2027-01-01 Fri 15:20]
 :LOGBOOK:
-CLOCK: [2027-01-01 Fri 15:18]--[2027-01-01 Fri 15:20] =>  0:02
+CLOCK: [2027-01-01 Fri 15:18]--[2027-01-01 Fri 15:30] =>  0:12
 :END:
 - State "DONE"       from "NEXT"       [2026-12-23 Wed 23:34]
 ** NEXT 冥想 30 min

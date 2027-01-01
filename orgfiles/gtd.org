@@ -163,6 +163,7 @@ SCHEDULED: <2026-12-31 Thu>
 :END:
 - State "DONE"       from "NEXT"       [2027-01-01 Fri 21:33]
 :LOGBOOK:
+CLOCK: [2027-01-02 Sat 00:03]--[2027-01-02 Sat 00:44] =>  0:41
 CLOCK: [2027-01-01 Fri 19:37]--[2027-01-01 Fri 20:55] =>  1:18
 CLOCK: [2026-12-31 Thu 15:04]--[2026-12-31 Thu 15:28] =>  0:24
 CLOCK: [2026-12-31 Thu 14:10]--[2026-12-31 Thu 15:03] =>  0:53
@@ -174,6 +175,14 @@ SCHEDULED: <2027-01-01 Fri>
 :END:
 *** TODO Milestone 3: 内置防击穿 =singleflight= (=singleflight.go=)
 *** TODO Milestone 4: 基准测试、剖析与简历数据 (=bench_test.go= & =README.md=)
+** TODO 背八股
+*** TODO golang 八股
+**** NEXT GC
+:LOGBOOK:
+CLOCK: [2027-01-02 Sat 00:45]--[2027-01-02 Sat 00:55] =>  0:10
+:END:
+*** TODO golang 代码题
+**** NEXT 开启100个协程依次打印
 ** TODO 练习钢琴, 备战考试 [50%]
 DEADLINE: <2027-01-04 Mon 12:20 -3d> SCHEDULED: <2027-01-02 Sat 19:00-21:00 .+1d>
 :PROPERTIES:

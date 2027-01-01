@@ -8,7 +8,7 @@
 #+STARTUP:content
 
 * project
-** TODO 学习 go 初级工程师训练营 [44%]
+** TODO 学习 go 初级工程师训练营 [50%]
 #+BEGIN: clocktable :scope subtree :maxlevel 3
 #+CAPTION: Clock summary at [2026-12-27 Sun 00:32]
 | Headline                                     | Time    |         |      |
@@ -131,13 +131,15 @@ CLOCK: [2026-12-22 Tue 18:58]--[2026-12-22 Tue 19:49] =>  0:51
 CLOCK: [2026-12-22 Tue 15:17]--[2026-12-22 Tue 17:02] =>  1:45
 CLOCK: [2026-12-22 Tue 14:08]--[2026-12-22 Tue 14:31] =>  0:23
 :END:
-*** NEXT L22 Watch : Post Function 2 [50%]
+*** DONE L22 Watch : Post Function 2 [100%]                         :ARCHIVE:
 SCHEDULED: <2026-12-25 Fri>
 :PROPERTIES:
 :Effort:   2:00
 :POMODOROS: 2
 :END:
+- State "DONE"       from "NEXT"       [2027-01-01 Fri 17:16]
 :LOGBOOK:
+CLOCK: [2027-01-01 Fri 16:52]--[2027-01-01 Fri 17:16] =>  0:24
 CLOCK: [2027-01-01 Fri 16:24]--[2027-01-01 Fri 16:46] =>  0:22
 CLOCK: [2027-01-01 Fri 16:11]--[2027-01-01 Fri 16:14] =>  0:03
 CLOCK: [2027-01-01 Fri 15:32]--[2027-01-01 Fri 15:57] =>  0:25
@@ -145,8 +147,8 @@ CLOCK: [2026-12-31 Thu 23:09]--[2026-12-31 Thu 23:52] =>  0:43
 CLOCK: [2026-12-31 Thu 21:27]--[2026-12-31 Thu 21:55] =>  0:28
 :END:
 - [X] Part 1
-- [ ] Part 2
-*** TODO L23 Watch : Post Imcrease Function 1 [%]
+- [X] Part 2
+*** NEXT L23 Watch : Post Imcrease Function 1 [%]
 SCHEDULED: <2027-01-01 Fri>
 :PROPERTIES:
 :Effort:   2:00

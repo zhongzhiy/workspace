@@ -2,6 +2,7 @@
 :ID:       0e793f3d-1e1b-4579-8aae-7d0333d2702b
 :END:
 #+title: quine
+#+filetags: :ref:
 
 核心是 *数据* 和 *代码* 分离:
 - 数据: 整个代码
@@ -14,10 +15,25 @@
   func main() {
   	fmt.Printf(s, 96, s, 96)
   }
-  const s := `package main
+  const s = `package main
   import "fmt"
   func main() {
   	fmt.Printf("s, 96, s, 96")
   }
   const s := %c%s%c`
 #+END_SRC
+
+#+RESULTS:
+#+begin_example
+package main
+import "fmt"
+func main() {
+  fmt.Printf("s, 96, s, 96")
+}
+const s := `package main
+import "fmt"
+func main() {
+  fmt.Printf("s, 96, s, 96")
+}
+const s := %c%s%c`
+#+end_example

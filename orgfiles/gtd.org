@@ -156,12 +156,14 @@ SCHEDULED: <2027-01-01 Fri>
 *** TODO L24 Watch : Post Imcrease Function 2 [%]
 *** TODO L25 Watch : interface check and cache [%]
 ** TODO shardcache 项目
-*** NEXT Milestone 1: 泛型 LRU + 惰性 TTL (=lru.go=)
+*** DONE Milestone 1: 泛型 LRU + 惰性 TTL (=lru.go=)
 SCHEDULED: <2026-12-31 Thu>
 :PROPERTIES:
 :Effort:   3:00
 :END:
+- State "DONE"       from "NEXT"       [2027-01-01 Fri 21:33]
 :LOGBOOK:
+CLOCK: [2027-01-01 Fri 19:37]--[2027-01-01 Fri 20:55] =>  1:18
 CLOCK: [2026-12-31 Thu 15:04]--[2026-12-31 Thu 15:28] =>  0:24
 CLOCK: [2026-12-31 Thu 14:10]--[2026-12-31 Thu 15:03] =>  0:53
 :END:

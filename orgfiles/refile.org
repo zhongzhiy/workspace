@@ -5,11 +5,3 @@
 #+FILETAGS: :REFILE:
 
 *高频清理*
-* TODO [[https://news.ycombinator.com/item?id=51039205][Tell HN: Merry Christmas | Hacker News]] :CLIP:
-[2026-12-25 Fri 02:55]
-* NEXT 买咖啡
-:LOGBOOK:
-CLOCK: [2026-12-26 Sat 22:26]--[2026-12-26 Sat 23:00] =>  0:34
-:END:
-[2026-12-26 Sat 22:26]
-[[file:~/Documents/workspace/orgfiles/gtd.org::*6.1 引论和服务][6.1 引论和服务]]

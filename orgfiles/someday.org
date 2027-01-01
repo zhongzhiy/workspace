@@ -49,3 +49,5 @@ https://news.ycombinator.com/item?id=51013015
 #+end_quote
 * TODO [[https://news.ycombinator.com/item?id=51028704][Ask HN: Books where one page holds what took you years to learn? | Hacker News]] :CLIP:
 [2026-12-24 Thu 13:42]
+* TODO [[https://news.ycombinator.com/item?id=51039205][Tell HN: Merry Christmas | Hacker News]] :CLIP:
+[2026-12-25 Fri 02:55]

@@ -133,6 +133,9 @@ CLOCK: [2026-12-22 Tue 14:08]--[2026-12-22 Tue 14:31] =>  0:23
 :END:
 *** NEXT L22 Watch : Post Function 2 [%]
 SCHEDULED: <2026-12-25 Fri>
+:PROPERTIES:
+:Effort:   1:00
+:END:
 :LOGBOOK:
 CLOCK: [2026-12-31 Thu 23:09]--[2026-12-31 Thu 23:52] =>  0:43
 CLOCK: [2026-12-31 Thu 21:27]--[2026-12-31 Thu 21:55] =>  0:28
@@ -140,6 +143,10 @@ CLOCK: [2026-12-31 Thu 21:27]--[2026-12-31 Thu 21:55] =>  0:28
 - [ ] Part 1
 - [ ] Part 2
 *** TODO L23 Watch : Post Imcrease Function 1 [%]
+SCHEDULED: <2027-01-01 Fri>
+:PROPERTIES:
+:Effort:   2:00
+:END:
 *** TODO L24 Watch : Post Imcrease Function 2 [%]
 *** TODO L25 Watch : interface check and cache [%]
 ** TODO shardcache 项目
@@ -153,6 +160,7 @@ CLOCK: [2026-12-31 Thu 15:04]--[2026-12-31 Thu 15:28] =>  0:24
 CLOCK: [2026-12-31 Thu 14:10]--[2026-12-31 Thu 15:03] =>  0:53
 :END:
 *** TODO Milestone 2: 分片并发 + 定时清理 (=shard.go= / =cache.go=)
+SCHEDULED: <2027-01-01 Fri>
 *** TODO Milestone 3: 内置防击穿 =singleflight= (=singleflight.go=)
 *** TODO Milestone 4: 基准测试、剖析与简历数据 (=bench_test.go= & =README.md=)
 ** NEXT 练习钢琴, 备战考试 [50%]
@@ -357,6 +365,9 @@ SCHEDULED: <2026-12-30 Wed .+1w>
 :REPEAT_TO_STATE: NEXT
 :LAST_REPEAT: [2026-12-23 Wed 23:34]
 :END:
+:LOGBOOK:
+CLOCK: [2027-01-01 Fri 15:18]
+:END:
 - State "DONE"       from "NEXT"       [2026-12-23 Wed 23:34]
 ** NEXT 冥想 30 min
 SCHEDULED: <2027-01-01 Fri ++1d>
@@ -368,3 +379,10 @@ SCHEDULED: <2027-01-01 Fri ++1d>
 
 
 - State "DONE"       from "NEXT"       [2026-12-31 Thu 14:11]
+* DONE 买咖啡
+- State "DONE"       from "NEXT"       [2027-01-01 Fri 15:19]
+:LOGBOOK:
+CLOCK: [2026-12-26 Sat 22:26]--[2026-12-26 Sat 23:00] =>  0:34
+:END:
+[2026-12-26 Sat 22:26]
+[[file:~/Documents/workspace/orgfiles/gtd.org::*6.1 引论和服务][6.1 引论和服务]]

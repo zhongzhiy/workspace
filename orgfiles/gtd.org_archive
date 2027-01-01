@@ -1,0 +1,174 @@
+#    -*- mode: org -*-
+
+
+Archived entries from file /home/zzy/Documents/workspace/orgfiles/gtd.org
+
+
+* DONE 写 *时间民族音乐* 讲稿和 PPT                                 :ARCHIVE:
+DEADLINE: <2026-12-30 Wed> SCHEDULED: <2026-12-24 Thu>
+:PROPERTIES:
+:ARCHIVE_TIME: 2027-01-01 Fri 15:31
+:ARCHIVE_FILE: ~/Documents/workspace/orgfiles/gtd.org
+:ARCHIVE_OLPATH: project
+:ARCHIVE_CATEGORY: gtd
+:ARCHIVE_TODO: DONE
+:END:
+- State "DONE"       from "NEXT"       [2026-12-31 Thu 00:33]
+:LOGBOOK:
+CLOCK: [2026-12-29 Tue 15:18]--[2026-12-29 Tue 17:14] =>  1:56
+CLOCK: [2026-12-29 Tue 15:17]--[2026-12-29 Tue 15:18] =>  0:01
+:END:
+[[https://www.bilibili.com/video/BV1dy4y1M7cE/?trackid=web_related_0.router-related-2479604-9kkcc.1798024934107.105&vd_source=953ed9c88ca9a2031bf250a5919089bc][管风琴]]
+[[https://www.bilibili.com/video/BV1awRGYaEDP/?vd_source=953ed9c88ca9a2031bf250a5919089bc][配乐]]
+
+* CANCELLED 写一个 go 中间件                              :CANCELLED:ARCHIVE:
+:PROPERTIES:
+:ARCHIVE_TIME: 2027-01-01 Fri 15:31
+:ARCHIVE_FILE: ~/Documents/workspace/orgfiles/gtd.org
+:ARCHIVE_OLPATH: project
+:ARCHIVE_CATEGORY: gtd
+:ARCHIVE_TODO: CANCELLED
+:END:
+- State "CANCELLED"  from "NEXT"       [2026-12-30 Wed 22:11] \\
+  切换项目
+:LOGBOOK:
+CLOCK: [2026-12-30 Wed 14:45]--[2026-12-30 Wed 14:46] =>  0:01
+:END:
+
+* DONE 学习计算机网络, 备战考试 [100%]                              :ARCHIVE:
+DEADLINE: <2026-12-28 Mon -3d>
+:PROPERTIES:
+:ARCHIVE_TIME: 2027-01-01 Fri 15:31
+:ARCHIVE_FILE: ~/Documents/workspace/orgfiles/gtd.org
+:ARCHIVE_OLPATH: project
+:ARCHIVE_CATEGORY: gtd
+:ARCHIVE_TODO: DONE
+:END:
+- State "DONE"       from "TODO"       [2026-12-29 Tue 13:23]
+:LOGBOOK:
+CLOCK: [2026-12-27 Sun 15:20]--[2026-12-27 Sun 15:32] =>  0:12
+:END:
+** DONE 3.5 面向连接的传输：TCP                                     :ARCHIVE:
+SCHEDULED: <2026-12-15 Tue>
+- State "DONE"       from "NEXT"       [2026-12-18 Fri 01:04]
+:LOGBOOK:
+CLOCK: [2026-12-17 Thu 23:26]--[2026-12-18 Fri 01:03] =>  1:37
+CLOCK: [2026-12-16 Wed 14:56]--[2026-12-16 Wed 15:40] =>  0:44
+CLOCK: [2026-12-12 Sat 20:35]--[2026-12-12 Sat 22:54] =>  2:19
+CLOCK: [2026-12-12 Sat 19:53]--[2026-12-12 Sat 19:54] =>  0:01
+:END:
+
+** DONE 3.6 拥塞控制原理
+SCHEDULED: <2026-12-18 Fri>
+- State "DONE"       from "NEXT"       [2026-12-20 Sun 15:58]
+:LOGBOOK:
+CLOCK: [2026-12-20 Sun 15:03]--[2026-12-20 Sun 15:58] =>  0:55
+:END:
+** DONE 3.7 TCP拥塞
+SCHEDULED: <2026-12-18 Fri>
+:PROPERTIES:
+:POMODOROS: 1
+:END:
+- State "DONE"       from "NEXT"       [2026-12-21 Mon 18:53]
+:LOGBOOK:
+CLOCK: [2026-12-21 Mon 18:26]--[2026-12-21 Mon 18:51] =>  0:25
+CLOCK: [2026-12-20 Sun 15:59]--[2026-12-20 Sun 16:40] =>  0:41
+:END:
+** DONE 4.1导论
+SCHEDULED: <2026-12-19 Sat>
+- State "DONE"       from "NEXT"       [2026-12-21 Mon 19:19]
+:LOGBOOK:
+CLOCK: [2026-12-21 Mon 18:57]--[2026-12-21 Mon 19:19] =>  0:22
+:END:
+** DONE 4.2 路由器组成
+SCHEDULED: <2026-12-19 Sat>
+- State "DONE"       from "NEXT"       [2026-12-23 Wed 19:47]
+:LOGBOOK:
+CLOCK: [2026-12-23 Wed 19:47]--[2026-12-23 Wed 20:09] =>  0:22
+CLOCK: [2026-12-21 Mon 19:20]--[2026-12-21 Mon 19:44] =>  0:24
+:END:
+** DONE 4.3 IP Internet Protocol
+DEADLINE: <2026-12-24 Thu 14:45> SCHEDULED: <2026-12-20 Sun>
+- State "DONE"       from "NEXT"       [2026-12-24 Thu 14:59]
+:LOGBOOK:
+CLOCK: [2026-12-24 Thu 13:45]--[2026-12-24 Thu 15:00] =>  1:15
+CLOCK: [2026-12-23 Wed 23:34]--[2026-12-24 Thu 00:59] =>  1:25
+:END:
+** DONE 4.4 通用转发和SDN
+DEADLINE: <2026-12-24 Thu 15:30> SCHEDULED: <2026-12-24 Thu>
+- State "DONE"       from "TODO"       [2026-12-24 Thu 15:19]
+:LOGBOOK:
+CLOCK: [2026-12-24 Thu 15:00]--[2026-12-24 Thu 15:19] =>  0:19
+:END:
+** DONE 5.1 导论
+SCHEDULED: <2026-12-24 Thu>
+- State "DONE"       from "NEXT"       [2026-12-24 Thu 23:34]
+:LOGBOOK:
+CLOCK: [2026-12-24 Thu 23:31]--[2026-12-24 Thu 23:34] =>  0:03
+CLOCK: [2026-12-24 Thu 16:02]--[2026-12-24 Thu 16:08] =>  0:06
+:END:
+** DONE 5.2 路由选择算法
+DEADLINE: <2026-12-25 Fri> SCHEDULED: <2026-12-24 Thu>
+- State "DONE"       from "NEXT"       [2026-12-26 Sat 16:51]
+:LOGBOOK:
+CLOCK: [2026-12-26 Sat 15:53]--[2026-12-26 Sat 16:51] =>  0:58
+:END:
+** DONE 5.3 自治系统内部的路由选择
+- State "DONE"       from "NEXT"       [2026-12-26 Sat 19:10]
+:LOGBOOK:
+CLOCK: [2026-12-26 Sat 18:59]--[2026-12-26 Sat 19:10] =>  0:11
+:END:
+DADLINE: <2026-12-25 Fri> SCHEDULED: <2026-12-25 Fri>
+** DONE 5.4 ISP之间的路由选择：BGP
+DEADLINE: <2026-12-25 Fri>
+- State "DONE"       from "NEXT"       [2026-12-26 Sat 20:11]
+:LOGBOOK:
+CLOCK: [2026-12-26 Sat 19:10]--[2026-12-26 Sat 20:11] =>  1:01
+:END:
+** CANCELLED 5.5 SDN控制平面                                      :CANCELLED:
+- State "CANCELLED"  from "TODO"       [2026-12-29 Tue 13:24] \\
+  考完了
+** DONE 5.6 总结
+- State "DONE"       from "NEXT"       [2026-12-27 Sun 15:20]
+** DONE 6.1 引论和服务
+- State "DONE"       from "NEXT"       [2026-12-26 Sat 23:24]
+:LOGBOOK:
+CLOCK: [2026-12-26 Sat 23:09]--[2026-12-26 Sat 23:24] =>  0:15
+CLOCK: [2026-12-26 Sat 22:20]--[2026-12-26 Sat 22:26] =>  0:06
+:END:
+** DONE 6.2 差错检测和纠正
+- State "DONE"       from "NEXT"       [2026-12-26 Sat 23:36]
+:LOGBOOK:
+CLOCK: [2026-12-26 Sat 23:24]--[2026-12-26 Sat 23:36] =>  0:12
+:END:
+** DONE 6.3 多点访协议
+- State "DONE"       from "NEXT"       [2026-12-27 Sun 00:31]
+:LOGBOOK:
+CLOCK: [2026-12-26 Sat 23:36]--[2026-12-27 Sun 00:31] =>  0:55
+:END:
+** DONE 6.4 LANs
+- State "DONE"       from "NEXT"       [2026-12-27 Sun 15:20]
+:LOGBOOK:
+CLOCK: [2026-12-27 Sun 14:31]--[2026-12-27 Sun 14:39] =>  0:08
+CLOCK: [2026-12-27 Sun 13:24]--[2026-12-27 Sun 13:35] =>  0:11
+CLOCK: [2026-12-27 Sun 10:45]--[2026-12-27 Sun 11:38] =>  0:53
+:END:
+** DONE 6.7 A day in the life of web request
+- State "DONE"       from "NEXT"       [2026-12-27 Sun 15:20]
+:LOGBOOK:
+CLOCK: [2026-12-27 Sun 14:39]--[2026-12-27 Sun 15:20] =>  0:41
+:END:
+
+* DONE 买咖啡
+:PROPERTIES:
+:ARCHIVE_TIME: 2027-01-01 Fri 15:31
+:ARCHIVE_FILE: ~/Documents/workspace/orgfiles/gtd.org
+:ARCHIVE_CATEGORY: gtd
+:ARCHIVE_TODO: DONE
+:END:
+- State "DONE"       from "NEXT"       [2027-01-01 Fri 15:19]
+:LOGBOOK:
+CLOCK: [2026-12-26 Sat 22:26]--[2026-12-26 Sat 23:00] =>  0:34
+:END:
+[2026-12-26 Sat 22:26]
+[[file:~/Documents/workspace/orgfiles/gtd.org::*6.1 引论和服务][6.1 引论和服务]]

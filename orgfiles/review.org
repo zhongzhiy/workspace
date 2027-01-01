@@ -11,6 +11,13 @@
 ** 2026-W53
 *** 2027-01-01 Friday
 **** Weekly review                                                   :review:
-[2027-01-01 Fri 15:18]
-- Inbox: 0 processed (0 refiled, 0 scheduled, 0 state changes, 0 deleted), 0 skipped
-- Clocked in the last 7 days: 12:47
+[2027-01-01 Fri 15:28]
+- Inbox: 4 processed (2 refiled, 0 scheduled, 2 state changes, 0 deleted), 0 skipped
+- Stuck projects: 31, Waiting for: 0, Overdue: 4, Coming up: 9, Someday / maybe: 0
+- Clocked in the last 7 days: 12:49
+***** 本周最大的收获?
+这周和一个台湾妹妹聊天很开心, 她很有情绪给的非常足, 但是我最近两天可能是太看重于此了, 有点每日期待, 等待她的回信, 这不是健康的关系, 希望我们关系长久, 健康地发展.
+
+我重新让 gemini 审视了我的项目简历, 问题还是挺多的, 这两天(元旦)好好补足一下.
+
+前几天钢琴考试没有去, 老师扬言要算我弃考, 我在 gemini 的建议下, 先道歉, 不争论, 争得老师的原谅, 老师给了我再次考试的机会. 这真的给我很多社交上的教学: "从对方角度出发, 先道歉, 而不是去争论".

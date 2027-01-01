@@ -173,7 +173,8 @@ SCHEDULED: <2027-01-01 Fri>
 *** TODO Milestone 3: 内置防击穿 =singleflight= (=singleflight.go=)
 *** TODO Milestone 4: 基准测试、剖析与简历数据 (=bench_test.go= & =README.md=)
 ** NEXT 练习钢琴, 备战考试 [50%]
-DEADLINE: <2027-01-04 Mon 12:20 -3d> SCHEDULED: <2026-12-20 Sun 19:00-21:00 +1d>
+DEADLINE: <2027-01-04 Mon 12:20 -3d> SCHEDULED: <2026-12-20 Sun 19:00-21:00 .+1d>
+SCHEDULED: <2027-01-01 Fri 20:00-22:00>
 :PROPERTIES:
 :STYLE:    habit
 :REPEAT_TO_STATE: NEXT

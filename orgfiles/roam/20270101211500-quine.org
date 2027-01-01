@@ -1,0 +1,23 @@
+:PROPERTIES:
+:ID:       0e793f3d-1e1b-4579-8aae-7d0333d2702b
+:END:
+#+title: quine
+
+核心是 *数据* 和 *代码* 分离:
+- 数据: 整个代码
+- 代码: 执行打印操作, 并且填充数据中的占位符
+
+
+#+BEGIN_SRC go
+  package main
+  import "fmt"
+  func main() {
+  	fmt.Printf(s, 96, s, 96)
+  }
+  const s := `package main
+  import "fmt"
+  func main() {
+  	fmt.Printf("s, 96, s, 96")
+  }
+  const s := %c%s%c`
+#+END_SRC

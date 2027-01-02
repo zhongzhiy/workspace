@@ -13,3 +13,5 @@ CLOCK: [2027-01-01 Fri 20:55]--[2027-01-01 Fri 21:40] =>  0:45
 :END:
 [2027-01-01 Fri 00:00]
 [[file:~/Documents/workspace/orgfiles/gtd.org::*Milestone 1: 泛型 LRU + 惰性 TTL (=lru.go=)][Milestone 1: 泛型 LRU + 惰性 TTL (=lru.go=)]]
+* TODO [[https://36kr.com/p/3444577174476163][哈佛研究：逃避无聊，就是在喂养焦虑-36氪]] :CLIP:
+[2027-01-02 Sat 23:21]
